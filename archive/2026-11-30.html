@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — November 30, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — November 30, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-11-30, ~06:10 MST / 08:10 ET · Coverage: Public/primary baseline completed (quotes and news scripts both returned clean data this morning — no repeat of Friday&#x27;s &quot;no current-session trade&quot; script gap). IBKR wire enrichment unavailable (no TWS/venv in this environment).</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>Korea&#x27;s chip stocks are having their best day in months — SK Hynix +11.4%, Samsung +7.0%, KOSPI through 5,200 for the first time in 11 sessions — on hopes for an enlarged government market-stabilization fund plus a broad US tech rebound. NVIDIA itself is bucking the rally, down in premarket, with its governance calendar sharpening into tomorrow.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>Huang&#x27;s closed-door House questioning tomorrow (Dec 1) is now confirmed as a three-committee session — Foreign Affairs, Intelligence, and the Select Committee on China — with House Intelligence Chair Jim Himes stating on the record that the panel will specifically question Huang about what information he may have shared with Alice Huang.</strong> This sharpens the stakes of a hearing already on the calendar (and already correctly tracked in <code>watchlist/tier1/NVDA.md</code>); it is not a new allegation, but it is a more concrete and more narrowly scoped line of questioning than the generic &quot;export-control oversight&quot; framing used in some recapitulated coverage. GC Tim Teter faces the same three committees Wednesday (Dec 2); the public Senate Banking hearing follows Thursday (Dec 3).</li>
+<li><strong>A broad AI-stack rally is extending into this week, with Korea&#x27;s leg of it tied to a specific, sourced catalyst rather than left unexplained:</strong> officials are reportedly weighing a larger market-stabilization fund (up from ~₩10.8T) alongside Friday&#x27;s US tech rebound. SK Hynix and Samsung are both sharply higher in a completed Seoul session; Taipei and Amsterdam are following; US premarket is mixed-to-higher — except NVIDIA, which is down premarket even as AVGO, TSM, MU, and the rest of the complex rally. No confirmed company-specific catalyst was found for NVDA&#x27;s divergence; it coincides with, but is not confirmed to be caused by, the sharpening governance calendar.</li>
+<li><strong>No thesis or prediction probability changes.</strong> Three secondary-sourced claims circulating this morning — an &quot;Alphabet cuts Broadcom TPU orders 20% for 2027&quot; report, a &quot;$4.3B CoreWeave loan ahead of a Nov. 30 investor call,&quot; and a &quot;Google pauses Belgium and Virginia data centers&quot; story — could not be verified against a primary source or CoreWeave&#x27;s own IR site in this pass and are excluded below; see Data Quality.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Huang&#x27;s Dec 1 House questioning sharpens to three committees, explicit focus on what he told Alice Huang</h3>
+<p>Multiple outlets (Axios, CNBC, TechCrunch timeline pieces, Malay Mail) confirm Tuesday&#x27;s closed-door session covers House Foreign Affairs, Intelligence, and the Select Committee on China jointly — consistent with the committee schedule already logged in <code>watchlist/tier1/NVDA.md</code> from the Foreign Affairs Committee&#x27;s own press release. House Intelligence Chair Jim Himes said on the record that lawmakers will question Huang about what information he may have shared with Alice Huang, the Megaspeed executive US intelligence has alleged was passing information to Beijing; lawmakers are separately probing reported chip-diversion/military-use concerns. NVIDIA&#x27;s general counsel Tim Teter faces the same three committees Wednesday (Dec 2), and the public Senate Banking Committee hearing with Huang follows Thursday (Dec 3) per Chairman Tim Scott&#x27;s November 12 letter. Nothing here is a new underlying fact — the Alice Huang matter has been reported since late October and is already reflected in P042&#x27;s resolved history — but the specificity of Thursday&#x27;s and this week&#x27;s questioning (a named line of inquiry, not generic oversight) raises the chance of a newsworthy exchange. No change to P056 (55%, S&amp;P CreditWatch) or P057 (15%, second sanction by 12/31); both remain pending on the hearings themselves, not on calendar confirmation. <a href="https://www.axios.com/2026/11/05/jensen-huang-nvidia-congress-china">Axios timeline</a> · <a href="https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress">Foreign Affairs Committee press release</a></p>
+</div>
+<div class="card card-neutral">
+<h3><span class="tag tag-neutral">neutral</span> Korea&#x27;s stabilization-fund hopes drive SK Hynix +11.4%, Samsung +7.0%; broad complex higher except NVDA</h3>
+<p>Seoul closed with SK Hynix up 11.4% to ₩1,237,000 and Samsung up 7.0% to ₩191,700, pushing the KOSPI above 5,200 for the first time in 11 sessions. Multiple outlets (Investing.com, invezz, FourWeekMBA) tie the move to a US chip-sector rebound plus reports that Korean regulators are weighing enlarging the existing ~₩10.8T ($8.1B) market-stabilization fund at a Monday meeting — a policy-driven, sourced catalyst rather than an unexplained move. Taipei (TSMC +4.59%) and Amsterdam (ASML +2.35%, live) are following higher, and US premarket shows AVGO +2.81%, TSM ADR +3.55%, MU +5.11%, with the rest of Tier 1/2 up modestly. NVIDIA is the outlier: -1.72% premarket. No confirmed company-specific catalyst explains the divergence; it is notable mainly because it breaks a pattern (over the past week NVDA has traded in the same direction as the broader complex) the day before its governance calendar sharpens. Read-through for the computational-abundance thesis: this is a sentiment/policy-flow rally, not new demand evidence — no probability change. <a href="https://in.investing.com/news/stock-market-news/why-is-kospi-stock-surging-today-93CH-5729596">Investing.com</a> · <a href="https://invezz.com/news/2026/11/30/sk-hynix-stock-surges-outperforms-samsung/">invezz</a></p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> CoreWeave, Nebius face reported Nasdaq-100 reconstitution risk after the neocloud selloff</h3>
+<p>Several outlets (Investor&#x27;s Business Daily, Yahoo Finance, TradingView, all 11/29-11/30) report that CoreWeave and Nebius — both added to the Nasdaq-100 in the June 2026 quarterly reshuffle — are now at risk of removal in the index&#x27;s next reconstitution review, given how far their market caps have fallen in the recent neocloud selloff. This is a mechanical index-flows risk (a market-cap ranking threshold), not a fundamental one, and none of the coverage in this pass gave the exact review date or current rank versus the index cutoff — flagged as a watch item for December, not a confirmed catalyst today. No thesis or prediction change.</p>
+</div>
+<div class="card">
+<h3>OpenRouter inference-volume tracking: Nebius continues normalizing off its post-Nov-18 peak</h3>
+<p>Nebius&#x27;s latest complete day (Nov 29): 571.7B tokens, down from 730.8B on Nov 26. Seven-day average 727.3B/day, roughly flat versus the Nov 27 baseline (742.4B/day), but WoW growth has decelerated sharply to +37.9% (from +161.4%) as the Nov 17-18 step-change rolls out of the comparison window — continuing, not reversing, the post-peak normalization already flagged. Model concentration is stable: DeepSeek V4.1 Flash 1017 at 69.5% of seven-day volume (69.4% on 11/27), Kimi K3.1 Pro at 11.6% (12.3% on 11/27). <a href="2026-11-30-openrouter-observation.md">Full observation</a> · <a href="https://openrouter.ai/provider/nebius">Nebius provider page</a>. OpenRouter-channel activity only, not total Nebius cloud demand or revenue — no thesis probability change.</p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Tomorrow, Dec 1 (closed-door)</td><td>House Foreign Affairs/Intelligence/China Select Committee question Huang</td><td>Explicit focus on information shared with Alice Huang; any leak of content or a walkout/refusal</td><td>NVDA governance / P057</td></tr>
+<tr><td>Dec 2 (closed-door)</td><td>Same three House committees question NVIDIA GC Tim Teter</td><td>Legal-exposure signal distinct from Huang&#x27;s own testimony</td><td>NVDA</td></tr>
+<tr><td>Dec 3</td><td>Senate Banking Committee public hearing, Huang</td><td>First public testimony since the Nov 23 reinstatement</td><td>NVDA / P056, P057</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td>NVDA · Nasdaq premarket (08:01 ET)</td><td class="metric">$147.90</td><td class="red">-1.72%</td><td>Diverges from the broad rally below; no confirmed catalyst, governance calendar sharpens tomorrow</td></tr>
+<tr><td>Broadcom</td><td>AVGO · Nasdaq premarket (08:00 ET)</td><td class="metric">$321.13</td><td class="green">+2.81%</td><td>Part of broad complex rally</td></tr>
+<tr><td>TSMC ADR</td><td>TSM · NYSE premarket (08:00 ET)</td><td class="metric">$365.90</td><td class="green">+3.55%</td><td>Same</td></tr>
+<tr><td>Microsoft</td><td>MSFT · Nasdaq premarket (08:01 ET)</td><td class="metric">$492.73</td><td class="red">-0.02%</td><td></td></tr>
+<tr><td>Alphabet</td><td>GOOG · Nasdaq premarket (08:01 ET)</td><td class="metric">$277.67</td><td class="green">+1.92%</td><td></td></tr>
+<tr><td>Meta</td><td>META · Nasdaq premarket (08:00 ET)</td><td class="metric">$636.01</td><td class="green">+1.12%</td><td></td></tr>
+<tr><td>Amazon</td><td>AMZN · Nasdaq premarket (08:00 ET)</td><td class="metric">$258.22</td><td class="green">+1.61%</td><td></td></tr>
+<tr><td>Micron</td><td>MU · Nasdaq premarket (08:01 ET)</td><td class="metric">$680.01</td><td class="green">+5.11%</td><td>Same broad rally</td></tr>
+<tr><td>Arista Networks</td><td>ANET · NYSE premarket (07:49 ET)</td><td class="metric">$178.96</td><td class="green">+2.42%</td><td></td></tr>
+<tr><td>Palantir</td><td>PLTR · Nasdaq premarket (08:00 ET)</td><td class="metric">$173.75</td><td class="green">+0.92%</td><td></td></tr>
+<tr><td>CoreWeave</td><td>CRWV · Nasdaq premarket (08:01 ET)</td><td class="metric">$44.55</td><td class="green">+0.91%</td><td>Reported Nasdaq-100 removal risk (see Overnight Developments)</td></tr>
+<tr><td>Nebius</td><td>NBIS · Nasdaq premarket (08:00 ET)</td><td class="metric">$90.93</td><td class="green">+1.64%</td><td>Same index-flow watch item</td></tr>
+<tr><td>SK Hynix</td><td>000660.KS · Seoul, closed 2026-11-30 15:32 KST</td><td class="metric">₩1,237,000</td><td class="green">+11.44%</td><td>Stabilization-fund hopes + broad chip rebound</td></tr>
+<tr><td>Samsung Electronics</td><td>005930.KS · Seoul, closed 2026-11-30 15:32 KST</td><td class="metric">₩191,700</td><td class="green">+7.04%</td><td>Same</td></tr>
+<tr><td>TSMC</td><td>2330.TW · Taipei, closed 2026-11-30 13:30 CST</td><td class="metric">NT$2,280</td><td class="green">+4.59%</td><td>Same broad rally</td></tr>
+<tr><td>ASML</td><td>ASML.AS · Amsterdam, live 2026-11-30 13:46 CET</td><td class="metric">€1,226</td><td class="green">+2.35%</td><td></td></tr>
+</tbody>
+</table>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<p>No thesis or prediction changes. P056 (S&amp;P CreditWatch downgrade, 55% subjective guess, resolving by 2027-02-24) and P057 (second Huang removal/sanction, 15% subjective guess, resolving 2026-12-31) remain pending; tomorrow&#x27;s hearing sharpening the specific line of questioning is a context note, not a trigger test.</p>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>2026-12-01 (closed-door)</td><td>House Foreign Affairs/Intelligence/China Select Committee question Huang</td><td>First direct questioning since reinstatement; focus on Alice Huang information-sharing</td></tr>
+<tr><td>2026-12-02 (closed-door)</td><td>Same three House committees question NVIDIA GC Tim Teter</td><td></td></tr>
+<tr><td>2026-12-03</td><td>Senate Banking Committee public hearing, Huang</td><td>Public export-control testimony; direct read on P056/P057</td></tr>
+<tr><td>2026-12-08</td><td>P036 (Navier-Stokes verification) resolution date</td><td>Check prediction log</td></tr>
+<tr><td>~2026-12-10</td><td>Commerce Secretary Lutnick Senate Banking hearing (date previously reported, not reconfirmed this pass)</td><td>Public testimony on export enforcement</td></tr>
+<tr><td>~2026-12-10</td><td>TSMC November monthly revenue</td><td>Comparison to October&#x27;s record NT$586.89B</td></tr>
+<tr><td>Mid-December</td><td>Nasdaq-100 quarterly reconstitution review</td><td>CRWV/NBIS reported removal risk given depressed market caps</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<ul>
+<li>Three secondary-sourced claims could not be verified this pass and are excluded from the sections above: (1) a Crypto Briefing report that Alphabet cut Broadcom TPU orders 20% for 2027 — no primary source found, and the only substantiated reporting on Google/Broadcom TPU share is a months-old, far more gradual Wedbush analyst projection (<span class="delta delta-down">95% → 65% ↓</span> share over two years, not a 2027 order cut); (2) a report of a &quot;$4.3B CoreWeave GPU-backed loan ahead of a Nov. 30 investor call&quot; — the closest confirmed story is a Bloomberg report from November 11 of a <em>proposed</em> $4B+ investment-grade loan arranged by Morgan Stanley/MUFG, not yet closed as of that date, and CoreWeave&#x27;s own IR site showed no matching press release or November 30 event when checked directly; (3) a Fortune report that Google paused data centers in Belgium and Virginia — could not be retrieved or corroborated in this pass.</li>
+<li>Polymarket H100/B200/B300 compute curve: live page access was not attempted via browser this pass; a search-indexed snapshot suggests the &quot;H100 end-of-2026&quot; contract clustering around $2.50-$3.00/GPU-hour, but its freshness could not be confirmed, so no new observation is published today rather than recycling November 26&#x27;s reading ($3.04/GPU-hour) as current.</li>
+<li>IBKR wire enrichment unavailable (no TWS/venv in this environment); public/primary baseline completed cleanly.</li>
+</ul>
+
+<footer>
+Generated from <code>2026-11-30-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
