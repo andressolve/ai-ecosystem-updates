@@ -11,18 +11,23 @@ permissions:
 concurrency:
   group: pages
   cancel-in-progress: false
-env:
-  PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
 jobs:
   upload:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      artifact_name: ${{ steps.artifact-name.outputs.name }}
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
+      - name: Name the artifact for this attempt
+        id: artifact-name
+        run: echo "name=github-pages-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v5
+        id: upload
         with:
-          name: ${{ env.PAGES_ARTIFACT }}
+          name: ${{ steps.artifact-name.outputs.name }}
           path: '.'
   deploy:
     needs: upload
@@ -35,22 +40,25 @@ jobs:
       - name: Wait for the uploaded artifact to become visible
         env:
           GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.upload.outputs.artifact_id }}
         run: |
+          if [[ ! "$ARTIFACT_ID" =~ ^[0-9]+$ ]]; then
+            echo "::error::The upload job did not return a Pages artifact ID."
+            exit 1
+          fi
           for attempt in {1..12}; do
-            artifact_id="$(gh api --method GET \
-              "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
-              -f name="$PAGES_ARTIFACT" \
-              --jq '.artifacts[] | select(.expired == false) | .id')" || artifact_id=
-            if [[ "$artifact_id" =~ ^[0-9]+$ ]]; then
-              echo "Found Pages artifact $artifact_id."
+            available="$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID" \
+              --jq '.expired == false')" || available=false
+            if [[ "$available" == true ]]; then
+              echo "Found Pages artifact $ARTIFACT_ID."
               exit 0
             fi
             sleep 5
           done
-          echo "::error::Pages artifact $PAGES_ARTIFACT was not visible after one minute."
+          echo "::error::Pages artifact $ARTIFACT_ID was missing or expired. Rerun all jobs to rebuild it."
           exit 1
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v5
         with:
-          artifact_name: ${{ env.PAGES_ARTIFACT }}
+          artifact_name: ${{ needs.upload.outputs.artifact_name }}
