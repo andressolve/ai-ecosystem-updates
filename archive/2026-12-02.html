@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 2, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 2, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-02, 06:10 PT / 09:10 ET · Coverage: Public/primary baseline completed (public quotes, public news discovery, dedicated company sweeps, OpenRouter, Polymarket, Silicon Data). IBKR wire enrichment not attempted this run — see Data Quality.</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>Jensen Huang&#x27;s closed-door House testimony concluded Tuesday night after roughly 12 hours under oath; Democrats and Republicans both describe him as backing away from his past blanket denial that NVIDIA chips reach China, while his own written statement still denies it &quot;to the best of my knowledge.&quot; No board action resulted. Separately, NVIDIA CFO Colette Kress&#x27;s new &quot;selective&quot; tone on neocloud financing is pulling CoreWeave, Nebius and IREN back down premarket, reversing part of Tuesday&#x27;s testimony-relief rally.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>Huang&#x27;s testimony produced a disputed characterization, not a clean admission.</strong> Rep. Meeks (D) says Huang &quot;admitted under oath that he now agrees that some NVIDIA chips had been diverted to China&quot;; Rep. Moolenaar (R) says Huang conceded &quot;there has been a lesson learned,&quot; reversing his prior public framing of diversion as &quot;fake news.&quot; Huang&#x27;s own prepared statement maintains NVIDIA &quot;has not sold restricted chips to any customer it believed was diverting&quot; and that Megaspeed &quot;did not divert chips to China, to the best of my knowledge.&quot; No board action, no transcript released yet. NVDA -1.33% premarket, continuing Tuesday&#x27;s partial giveback of the testimony-relief rally.</li>
+<li><strong>NVIDIA CFO signals new caution on neocloud financing — CoreWeave, Nebius, IREN give back part of Tuesday&#x27;s gains.</strong> Kress said Tuesday NVIDIA is being &quot;selective&quot; and scrutinizing project location, deployment timing, capital availability and customer demand before backing neocloud deals. CRWV -3.0%, NBIS -3.4% premarket.</li>
+<li><strong>No thesis or prediction probability changes.</strong> P057 (second Huang sanction by 12/31, held 15%) gets a context note only — the testimony tests the narrative around Huang&#x27;s conduct but did not produce board action.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Huang&#x27;s House testimony: lawmakers call it a reversal on chip diversion; Huang&#x27;s written statement maintains narrower denial</h3>
+<p>Huang testified under oath for roughly 12 hours Tuesday (Dec 1) in a closed-door session before the House Foreign Affairs Committee and the Select Committee on China, per CBS News reporting on lawmaker accounts (no transcript released yet). Rep. Gregory Meeks (D-NY) said it was the first time Huang &quot;admitted that there was&quot; some chip smuggling, and that Huang never invoked the Fifth Amendment or executive privilege but repeatedly said he &quot;didn&#x27;t remember a lot of things.&quot; Rep. John Moolenaar (R-MI) said Huang seemed &quot;very naive about the Chinese Communist Party,&quot; didn&#x27;t know where Megaspeed&#x27;s chips ended up — which Moolenaar called not credible given Megaspeed&#x27;s sales volume and Huang&#x27;s personal relationship with Alice Huang — but acknowledged diversion is a real issue and that &quot;there has been a lesson learned.&quot; Foreign Affairs Chair Brian Mast (R-FL) called this &quot;willful blindness&quot; at &quot;the crossroads of national security and his chips,&quot; and said the most frequent phrase he heard all day was &quot;I do not recall&quot; or &quot;I don&#x27;t know.&quot; Huang&#x27;s own prepared written statement, released Tuesday, is narrower than lawmakers&#x27; characterizations: NVIDIA &quot;has not sold restricted chips to any customer it believed was diverting or would divert chips to China,&quot; and Megaspeed &quot;did not divert chips to China, to the best of my knowledge.&quot; Mast said Huang was &quot;forthright&quot; that he believes NVIDIA should be allowed to sell Blackwell chips to China (currently prohibited) — a policy position, not a diversion admission. Separately, Rep. Ro Khanna (D-CA) said Huang testified that Vice President JD Vance &quot;played a central role&quot; in his November 23 reinstatement. NVIDIA GC Tim Teter has a separate closed-door House briefing today (Dec 2); Huang testifies publicly before the Senate Banking Committee Thursday (Dec 3) — both already on the calendar, not new triggers. No board action, no S&amp;P rating action, no 8-K. P057 (15%) and P056 (55%) both held; see prediction log for a context note. <a href="https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/">CBS News</a></p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> NVIDIA CFO signals new &quot;selectivity&quot; on neocloud financing; CoreWeave, Nebius, IREN give back part of Tuesday&#x27;s rally</h3>
+<p>NVIDIA CFO Colette Kress said at a Tuesday conference that NVIDIA is applying stricter standards to neocloud financing — scrutinizing project location, deployment timing, capital availability and customer demand — and that NVIDIA needs to be &quot;selective&quot; amid higher capital costs for AI firms. This is a tone shift, not a disclosed policy document or a new number beyond the already-logged Q3 FY27 figure (NVIDIA&#x27;s own neocloud agreements through 2032 totaled $32B, down 11% from $36B the prior quarter). CRWV, NBIS and IREN are all lower premarket Wednesday, a partial reversal of Tuesday&#x27;s rally (NBIS +8.72% to $103.64, CRWV +6.40% to $51.03, IREN +5.98% to $15.78) that itself followed relief that Huang&#x27;s testimony landed less damaging than feared. Logged to <code>watchlist/tier2/coreweave.md</code> and <code>watchlist/tier2/nebius.md</code>. <a href="https://www.tipranks.com/news/why-coreweave-nebius-and-iren-stocks-are-falling-in-pre-market-today-december-2">TipRanks</a></p>
+</div>
+<div class="card card-neutral">
+<h3><span class="tag tag-neutral">neutral</span> Amazon re:Invent 2026: new Trainium-generation chip, &quot;Ergo&quot; open-weight coding model, AWS chief says chips can&#x27;t stay on the shelf</h3>
+<p>Reuters, CNBC, Bloomberg, GeekWire and CoinDesk all reported overnight (Dec 1-2) on Amazon&#x27;s annual re:Invent conference: a faster custom AI chip (GeekWire&#x27;s headline names a &quot;Trainium3SR&quot; system), a new open-weight coding model called Ergo pitched as a challenger to Anthropic (whose models Amazon itself backs), and an AWS executive saying the company &quot;can&#x27;t keep [AI chips] on the shelf&quot; — a capacity-constrained-demand framing consistent with AWS CEO Matt Garman&#x27;s October remarks on cloud capacity being sold out through 2027. Separately, The Decoder reports Amazon is still planning to add two million NVIDIA processors by late 2028 even while building its own faster chips — custom silicon and NVIDIA GPU capacity continuing in parallel, not substituting. Full primary-source article text could not be independently fetched this pass (Google News redirect links did not resolve); treat the specifics as reported by multiple named outlets pending direct verification, not yet primary-sourced here. No prediction or probability change.</p>
+</div>
+<div class="card card-neutral">
+<h3><span class="tag tag-neutral">neutral</span> Cerebras shares jump 17% on the NVIDIA disaggregated-inference tie-up announced Monday</h3>
+<p>Cerebras stock rose as much as 17% Tuesday on the NVIDIA-Cerebras &quot;disaggregated inference&quot; collaboration announced Monday (GB300 for prefill, Cerebras CS-3 for token generation, coordinated by NVIDIA Dynamo) — already logged here Dec 1 as a technical/strategic signal with no financial terms disclosed. This is the market&#x27;s delayed reaction, not new information; no change to that entry&#x27;s assessment.</p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Today, Dec 2 (closed-door)</td><td>NVIDIA GC Tim Teter before House Foreign Affairs + China Select Committee</td><td>Legal-exposure signal distinct from Huang&#x27;s own testimony</td><td>NVDA</td></tr>
+<tr><td>Dec 3</td><td>Senate Banking Committee public hearing, Huang</td><td>First public (not closed-door) testimony since reinstatement</td><td>NVDA / P056, P057</td></tr>
+<tr><td>Dec 4 (Friday, reported)</td><td>Trump expected at TSMC Arizona; Gov. Hobbs reportedly skipping, sending running mate John Giles</td><td>Confirms pace of Arizona buildout; any remarks on export policy or the Huang matter</td><td>TSM</td></tr>
+<tr><td>Dec 8</td><td>P036 resolution window closes (independent verification of OpenAI&#x27;s claimed Navier-Stokes proof)</td><td>Currently 35%</td><td>Thesis-adjacent, not compute-demand</td></tr>
+<tr><td>~Dec 10</td><td>TSMC November monthly revenue; Lutnick Senate Banking hearing</td><td>Near-real-time demand signal; second data point on the export-control thread</td><td>TSM / NVDA</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td>NVDA · Nasdaq, premarket (09:04 ET)</td><td class="metric">$154.59</td><td class="red">-1.33%</td><td>Testimony fallout; see above</td></tr>
+<tr><td>Broadcom</td><td>AVGO · Nasdaq, premarket (09:04 ET)</td><td class="metric">$338.60</td><td class="red">-0.95%</td><td></td></tr>
+<tr><td>TSMC ADR</td><td>TSM · NYSE, premarket (09:04 ET)</td><td class="metric">$373.77</td><td class="red">-1.20%</td><td></td></tr>
+<tr><td>TSMC (primary)</td><td>2330.TW · Taiwan, closed (13:30 CST)</td><td class="metric">2,310 TWD</td><td class="green">+1.32%</td><td></td></tr>
+<tr><td>Microsoft</td><td>MSFT · Nasdaq, premarket (09:03 ET)</td><td class="metric">$478.37</td><td class="green">+0.61%</td><td></td></tr>
+<tr><td>Alphabet</td><td>GOOG · Nasdaq, premarket (09:04 ET)</td><td class="metric">$296.40</td><td class="red">-0.07%</td><td></td></tr>
+<tr><td>Meta</td><td>META · Nasdaq, premarket (09:04 ET)</td><td class="metric">$651.87</td><td class="green">+0.60%</td><td></td></tr>
+<tr><td>Amazon</td><td>AMZN · Nasdaq, premarket (09:04 ET)</td><td class="metric">$265.99</td><td class="green">+1.34%</td><td>re:Invent 2026 — see above</td></tr>
+<tr><td>SK Hynix (primary)</td><td>000660.KS · Seoul, closed (15:30 KST)</td><td class="metric">1,291,000 KRW</td><td class="green">+2.46%</td><td></td></tr>
+<tr><td>Samsung (primary)</td><td>005930.KS · Seoul, closed (15:30 KST)</td><td class="metric">195,500 KRW</td><td class="green">+1.19%</td><td></td></tr>
+<tr><td>ASML (primary)</td><td>ASML.AS · Amsterdam, live (14:49 CET)</td><td class="metric">1,212 EUR</td><td class="red">-0.31%</td><td></td></tr>
+<tr><td>Micron</td><td>MU · Nasdaq, premarket (09:03 ET)</td><td class="metric">$714.95</td><td class="red">-2.27%</td><td></td></tr>
+<tr><td>Arista Networks</td><td>ANET · NYSE, premarket (09:00 ET)</td><td class="metric">$192.00</td><td class="red">-1.90%</td><td></td></tr>
+<tr><td>Palantir</td><td>PLTR · Nasdaq, premarket (09:04 ET)</td><td class="metric">$180.35</td><td class="red">-0.11%</td><td></td></tr>
+<tr><td>CoreWeave</td><td>CRWV · Nasdaq, premarket (09:03 ET)</td><td class="metric">$49.50</td><td class="red">-3.00%</td><td>NVIDIA neocloud selectivity — see above</td></tr>
+<tr><td>Nebius</td><td>NBIS · Nasdaq, premarket (09:04 ET)</td><td class="metric">$100.10</td><td class="red">-3.42%</td><td>NVIDIA neocloud selectivity — see above</td></tr>
+</tbody>
+</table>
+<p><strong>GPU rental benchmarks (Silicon Data, as of Dec 1 print):</strong> H100 $3.10/GPU-hr (flat 1W, +4.7% 4W); B200 $7.48/GPU-hr (+7.8% 1W, +14.4% 4W); B300 $8.56/GPU-hr (+12.9% 1W, +13.4% 4W) — both B200 and B300 printed the top of their own 30-day range. <strong>Polymarket (Dec 2 read):</strong> H100 Dec-2026 PIRP $3.03/GPU-hr (range $2.82–$3.24); B200 PIRP $9.07/GPU-hr (range $8.57–$9.52). The two sources are within ~2% of each other on H100 spot. <a href="../2026/2026-12-02-silicon-data-rentals.md">Dated notes: Silicon Data</a> · <a href="../2026/2026-12-02-polymarket-compute-curve.md">Polymarket</a></p>
+<p><strong>OpenRouter (Nebius vs. peers, Dec 1 complete day):</strong> Nebius posted its steepest one-day drop of this tracking series — 245.9B tokens, down 63% from Nov 30&#x27;s 671.3B — and seven-day WoW growth turned negative (-14.8%) for the first time since tracking began Nov 26. This accelerates the already-logged post-spike normalization; not yet distinguishable from mean-reversion toward Nebius&#x27;s pre-Nov-17 baseline. OpenRouter-channel activity only, not total Token Factory demand or revenue. <a href="../2026/2026-12-02-openrouter-observation.md">Dated observation</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li>No thesis or prediction probability changes. P057 (second Huang sanction by 12/31, 15%) gets a context note on the testimony; no change to the 40/35/25 computational-abundance demand-regime weights.</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>Dec 2 (today)</td><td>Teter closed-door House briefing</td><td>Legal-exposure signal</td></tr>
+<tr><td>Dec 3</td><td>Huang public Senate Banking hearing</td><td>First public testimony since reinstatement</td></tr>
+<tr><td>Dec 4</td><td>Reported Trump visit to TSMC Arizona</td><td>Confirms Arizona buildout pace</td></tr>
+<tr><td>Dec 8</td><td>P036 resolution window (Navier-Stokes proof consensus)</td><td>Currently 35%</td></tr>
+<tr><td>~Dec 10</td><td>TSMC November revenue; Lutnick Senate Banking hearing</td><td>Near-real-time demand signal + second export-control witness</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment not attempted this run (optional enrichment only; public/primary baseline completed). Amazon re:Invent coverage (Trainium chip, Ergo model) is sourced to multiple outlet headlines in the public-news discovery feed; full article text could not be independently fetched this pass — treat specifics as reported pending direct verification.</p>
+
+<footer>
+Generated from <code>2026-12-02-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
