@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 4, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 4, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-04, 06:05 PT / 09:05 ET · Coverage: Public/primary baseline completed (public quotes, public news discovery, dedicated company sweeps, OpenRouter, Polymarket, Silicon Data). IBKR wire enrichment not attempted this run — see Data Quality.</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>A broad AI-stack selloff is underway this morning — NVDA -5.9%, CoreWeave -8.0%, SK Hynix and Samsung both down more than 6% in a completed Seoul session — triggered by a WSJ report that OpenAI&#x27;s revenue run rate stalled at roughly $50B through late November, on top of a bruising Wednesday Senate hearing in which Jensen Huang reversed his own prior public denial and conceded under oath that NVIDIA chips are being smuggled.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>OpenAI&#x27;s reported revenue stall is this morning&#x27;s dominant catalyst.</strong> WSJ reported OpenAI&#x27;s annualized run rate was roughly $50B at the end of November — level with the September figure already logged on this watchlist, and nearly 20% below OpenAI&#x27;s internal Q4 target. The flat run rate (not just the miss versus an internal target) is the more significant fact: two months with no reported growth in the metric. This is logged as disconfirming evidence for lab-level monetization, not yet a verdict on aggregate compute demand.</li>
+<li><strong>Huang&#x27;s first public admission that NVIDIA chips are being smuggled reverses 18 months of denial.</strong> At Thursday&#x27;s Senate Banking hearing, under direct questioning from Chairman Tim Scott, Huang said: &quot;Regretfully, I do believe that computers are being smuggled with our chips in it&quot; — a reversal of his May 2025 position (&quot;no evidence of any chip diversion&quot;). This is a credibility fact distinct from the export-control legal question itself, and it is the basis for today&#x27;s P056 upgrade (below).</li>
+<li><strong>P056 (S&amp;P downgrade risk) upgraded <span class="delta delta-up">55% → 60% ↑</span>; P057 (further board action) held at 15%</strong> — see Thesis/Prediction Deltas.</li>
+<li><strong>TSMC breaks ground on its Phoenix Phase 5 expansion today</strong>, with Trump attending — a demand-side data point unrelated to this morning&#x27;s financing-driven selloff.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-bear">
+<h3><span class="tag tag-bear">bear</span> OpenAI&#x27;s reported revenue stall triggers a global AI-stack selloff</h3>
+<p>The Wall Street Journal reported OpenAI&#x27;s annualized revenue run rate was approximately $50B at the end of November, citing people familiar with the matter — roughly flat versus the September figure CFO Sarah Friar disclosed November 10, and nearly 20% below OpenAI&#x27;s internal Q4 outlook. Coverage attributes the stall to a lukewarm reception for GPT-6.2 (rolled out November 17) and intensifying competition from Anthropic, but neither causal claim is independently confirmed here; Reuters said it could not independently verify the WSJ report, and no OpenAI response was found in coverage reviewed. The reaction has been outsized relative to the number itself: Nasdaq 100 futures fell roughly 2.2-2.5%, South Korea&#x27;s Kospi reportedly closed down 5%, and memory/semiconductor ETFs fell around 5%. This is logged to the computational-abundance thesis&#x27;s Disconfirming Evidence Tracker (already added December 3) and to the OpenAI watchlist&#x27;s revenue watch — both already reflect the underlying $50B figure; what&#x27;s new this morning is the magnitude of the market&#x27;s reaction, which is itself informative about how load-bearing lab monetization has become for AI-infrastructure valuations. No prediction directly resolves on this; the next checks are OpenAI&#x27;s recognized Q4 revenue and a comparable December exit run rate. <a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56">WSJ original</a> · <a href="https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff">CoinDesk on the selloff</a> · <a href="../../watchlist/tier3/openai.md#revenue-watch">OpenAI watchlist</a></p>
+</div>
+<div class="card card-bear">
+<h3><span class="tag tag-bear">bear</span> Huang reverses prior denial, concedes under oath NVIDIA chips are being smuggled; Senate Banking votes to threaten Lutnick with a subpoena</h3>
+<p>Huang testified publicly before the Senate Banking Committee Thursday (Dec 3), his first public appearance since the board&#x27;s November 23 reinstatement and distinct from Tuesday&#x27;s closed-door House session. Under direct questioning from Chairman Tim Scott, Huang conceded: &quot;Regretfully, I do believe that computers are being smuggled with our chips in it&quot; — reversing his May 2025 public claim of &quot;no evidence of any chip diversion.&quot; Asked whether any government official had previously raised smuggling with him, he said &quot;Not that I recall.&quot; Separately, Sen. Jim Banks pressed Huang on a non-public pledge tied to NVIDIA&#x27;s 2020 Mellanox acquisition — citing NVIDIA general counsel Tim Teeter&#x27;s account from a closed congressional interview of an understanding with Beijing not to onshore the acquired technology to the US; Huang called the pledge &quot;non-public&quot; rather than secret, framing it as a decision to keep Mellanox&#x27;s engineers in Israel to secure Chinese regulatory approval of the deal. Sen. Elizabeth Warren said Huang &quot;has repeatedly lied to the American people&quot; to justify chip sales to China, and the Committee voted to subpoena Commerce Secretary Howard Lutnick if he does not appear at a scheduled hearing (reported date inconsistent across outlets — previously logged as December 10, one account reported December 17; confirm before next citing). President Trump defended Huang on Truth Social during the hearing itself. Separate claims circulating on secondary aggregators (a revoked Los Alamos security clearance, an internal NVIDIA &quot;intelligence unit&quot; staffed by former US agents, two in-person Xi meetings) could not be corroborated against mainstream reporting in this pass and are not included as fact. No NVIDIA 8-K, no new board action, no S&amp;P rating action as of this brief. <a href="https://www.bnnbloomberg.ca/business/company-news/2026/12/03/jensen-huang-concedes-that-nvidia-chips-have-been-smuggled-as-part-of-complicated-supply-chain/">BNN Bloomberg</a> · <a href="https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/">Washington Post live updates</a> · <a href="https://cloudnews.tech/nvidias-top-lawyer-described-a-secret-pledge-to-beijing-over-mellanox-house-china-committee-chair-says/">Mellanox pledge reporting</a></p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Today (Dec 4)</td><td>Trump-led TSMC Phoenix Phase 5 groundbreaking, Arizona</td><td>Confirms Arizona buildout pace (reported 21,000+ jobs, part of TSMC&#x27;s $100B incremental US investment); demand-side counter-narrative to this morning&#x27;s financing-driven selloff</td><td>TSM</td></tr>
+<tr><td>Dec 8</td><td>P036 resolution window (independent verification of OpenAI&#x27;s claimed Navier-Stokes proof)</td><td>Currently 35%</td><td>Thesis-adjacent, not compute-demand</td></tr>
+<tr><td>~Dec 10</td><td>TSMC November monthly revenue</td><td>Near-real-time demand signal — directly relevant after this morning&#x27;s OpenAI-driven selloff</td><td>TSM</td></tr>
+<tr><td>Dec 10 or 17 (reported inconsistently)</td><td>Lutnick Senate Banking hearing</td><td>Second export-control witness; Committee has voted to subpoena if he doesn&#x27;t appear</td><td>NVDA / export controls</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td>NVDA · Nasdaq, premarket (09:05 ET)</td><td class="metric">$141.73</td><td class="red">-5.87%</td><td>OpenAI revenue stall + Senate hearing fallout — see above</td></tr>
+<tr><td>Broadcom</td><td>AVGO · Nasdaq, premarket (09:04 ET)</td><td class="metric">$330.25</td><td class="red">-4.02%</td><td></td></tr>
+<tr><td>TSMC ADR</td><td>TSM · NYSE, premarket (09:05 ET)</td><td class="metric">$361.00</td><td class="red">-4.00%</td><td>Phoenix Phase 5 groundbreaking today</td></tr>
+<tr><td>TSMC (primary)</td><td>2330.TW · Taiwan, closed (13:30 CST)</td><td class="metric">2,260 TWD</td><td class="red">-2.38%</td><td></td></tr>
+<tr><td>Microsoft</td><td>MSFT · Nasdaq, premarket (09:05 ET)</td><td class="metric">$457.32</td><td class="red">-2.10%</td><td></td></tr>
+<tr><td>Alphabet</td><td>GOOG · Nasdaq, premarket (09:05 ET)</td><td class="metric">$285.60</td><td class="red">-0.74%</td><td></td></tr>
+<tr><td>Meta</td><td>META · Nasdaq, premarket (09:04 ET)</td><td class="metric">$632.17</td><td class="green">+0.74%</td><td>Diverges from the broad selloff — no company-specific catalyst identified</td></tr>
+<tr><td>Amazon</td><td>AMZN · Nasdaq, premarket (09:05 ET)</td><td class="metric">$257.32</td><td class="red">-0.56%</td><td></td></tr>
+<tr><td>SK Hynix (primary)</td><td>000660.KS · Seoul, closed (15:30 KST)</td><td class="metric">1,253,000 KRW</td><td class="red">-6.28%</td><td>OpenAI revenue stall — see above</td></tr>
+<tr><td>Samsung (primary)</td><td>005930.KS · Seoul, closed (15:30 KST)</td><td class="metric">188,800 KRW</td><td class="red">-6.07%</td><td>OpenAI revenue stall — see above</td></tr>
+<tr><td>ASML (primary)</td><td>ASML.AS · Amsterdam, open (14:50 CET)</td><td class="metric">1,253 EUR</td><td class="red">-0.87%</td><td></td></tr>
+<tr><td>Micron</td><td>MU · Nasdaq, premarket (09:04 ET)</td><td class="metric">$722.21</td><td class="red">-5.11%</td><td>OpenAI revenue stall — see above</td></tr>
+<tr><td>Arista Networks</td><td>ANET · NYSE, premarket (09:02 ET)</td><td class="metric">$194.00</td><td class="red">-3.55%</td><td></td></tr>
+<tr><td>Palantir</td><td>PLTR · Nasdaq, premarket (09:05 ET)</td><td class="metric">$178.91</td><td class="red">-1.58%</td><td></td></tr>
+<tr><td>CoreWeave</td><td>CRWV · Nasdaq, premarket (09:04 ET)</td><td class="metric">$50.26</td><td class="red">-7.98%</td><td>OpenAI revenue stall — see above</td></tr>
+<tr><td>Nebius</td><td>NBIS · Nasdaq, premarket (09:04 ET)</td><td class="metric">$107.44</td><td class="red">-6.45%</td><td>OpenAI revenue stall — see above</td></tr>
+</tbody>
+</table>
+<p><strong>GPU rental benchmarks (Silicon Data, Dec 3 print):</strong> H100 $3.21/GPU-hr (+4.6% 1W, +8.1% 4W); B200 $7.68/GPU-hr (+9.4% 1W, +14.6% 4W); B300 $8.71/GPU-hr (+11.1% 1W, +15.2% 4W); A100 $1.75/GPU-hr (+6.7% 1W, +10.8% 4W) — all four extending the multi-week run of fresh highs, spot rental pricing showing no reaction yet to this morning&#x27;s equity selloff. Forward curve returned H100-only data again this pass (0-month spot $3.21, 1-month term/implied-forward $3.09/$3.18, 6-month $3.22/$3.02); 12- and 36-month tenors and the B200/A100 curves remained unavailable (JS-rendered chart). <strong>Polymarket (Dec 4 read, no time-of-day shown):</strong> H100 Dec-2026 contract still active (resolves Dec 31). Ornn H100 index $3.13/GPU-hr (+2% past week); PIRP $2.99/GPU-hr (middle-50% range $2.82-$3.18); volume $2.42M. B200 Dec-2026: Ornn B200 index $8.74/GPU-hr (-9.3% past week); PIRP $8.80/GPU-hr (range $8.42-$9.24); volume $3.16M. No B300 contract found on the landing page. The Ornn spot indices and Polymarket&#x27;s PIRP are not independent confirmations of each other; Silicon Data&#x27;s own spot index, running materially higher and still rising, uses a different methodology from Ornn&#x27;s.</p>
+<p><strong>OpenRouter (Nebius vs. peers, Dec 3 complete day):</strong> Nebius posted 349.9B tokens, up from Dec 2&#x27;s 246.0B (+42% day-over-day) but still well below the 7-day average of 477.6B; seven-day WoW remains -35.7% as the rolling window continues dropping late-November spike days. OpenRouter-channel activity only, not total Token Factory demand or revenue.</p>
+<p><strong>Ramp weekly API spending</strong></p>
+<img alt="Ramp weekly API spending index through 2026-11-27" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTExLTI3IiBkYXRhLW9wZW5haS1zaGFyZT0iMzUuMiUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIE5vdiAyNywgMjAyNiwgdG90YWwgc3BlbmRpbmcgd2FzIDQwMC4wIGluZGV4IHBvaW50cyBhbmQgT3BlbkFJIHNwZW5kaW5nIHdhcyAxNDAuOS48L2Rlc2M+CjxyZWN0IHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiByeD0iMTAiIGZpbGw9IiMxMzE4MjIiLz4KPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiI+Cjx0ZXh0IHg9IjI0IiB5PSIyOSIgZm9udC1zaXplPSIyMSIgZmlsbD0iI2U2ZTllZiI+UmFtcCB3ZWVrbHkgQVBJIHNwZW5kaW5nPC90ZXh0Pgo8dGV4dCB4PSIyNCIgeT0iNTEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkluZGV4LCB3ZWVrIGVuZGluZyBKYW4gOSwgMjAyNiB0b3RhbCA9IDEwMDwvdGV4dD4KPHRleHQgeD0iNzM2IiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+VGhyb3VnaCBOb3YgMjcsIDIwMjY8L3RleHQ+CjxsaW5lIHgxPSI1MyIgeDI9Ijc1IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KPHRleHQgeD0iODEiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5BbGwgcHJvdmlkZXJzPC90ZXh0Pgo8bGluZSB4MT0iMTY2IiB4Mj0iMTg4IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8dGV4dCB4PSIxOTQiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5PcGVuQUk8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI4Mi4wMCIgeTI9IjI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI0Mi4wMCIgeTI9IjI0Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyNDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjEwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMjAyLjAwIiB5Mj0iMjAyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjIwNi4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MjAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxNjIuMDAiIHkyPSIxNjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTY2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4zMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjEyMi4wMCIgeTI9IjEyMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIxMjYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjQwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iODIuMDAiIHkyPSI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSI4Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+NTAwPC90ZXh0Pgo8dGV4dCB4PSI1Mi4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5KYW4gOTwvdGV4dD4KPHRleHQgeD0iMjI2LjI2IiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkFwciAzPC90ZXh0Pgo8dGV4dCB4PSIzODYuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SnVuIDE5PC90ZXh0Pgo8dGV4dCB4PSI1NDUuNzQiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+U2VwIDQ8L3RleHQ+Cjx0ZXh0IHg9IjcyMC4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5Ob3YgMjc8L3RleHQ+CjxwYXRoIGQ9Ik01Mi4wMCwyNDIuMDAgTDY2LjUyLDIzNy43NSBMODEuMDQsMjM0LjA4IEw5NS41NywyMjcuMDkgTDExMC4wOSwyMjMuMDYgTDEyNC42MSwyMDYuNzkgTDEzOS4xMywyMDMuMTcgTDE1My42NSwxODUuODkgTDE2OC4xNywxODEuNTkgTDE4Mi43MCwxODIuMTEgTDE5Ny4yMiwxOTEuMDQgTDIxMS43NCwyMDAuNTEgTDIyNi4yNiwxOTguNjYgTDI0MC43OCwxOTguMzIgTDI1NS4zMCwxOTQuNDIgTDI2OS44MywxODcuNTMgTDI4NC4zNSwxNzguNTUgTDI5OC44NywxNzUuODcgTDMxMy4zOSwxNjEuOTUgTDMyNy45MSwxNjMuMjMgTDM0Mi40MywxNjkuOTcgTDM1Ni45NiwxNzIuNDggTDM3MS40OCwxNjcuNTIgTDM4Ni4wMCwxNzIuOTkgTDQwMC41MiwxNjcuMDkgTDQxNS4wNCwxNzAuOTIgTDQyOS41NywxNDUuOTkgTDQ0NC4wOSwxMjkuNTIgTDQ1OC42MSwxMjEuMDcgTDQ3My4xMywxMDcuMzkgTDQ4Ny42NSwxMTcuMjQgTDUwMi4xNywxMTYuOTUgTDUxNi43MCwxMTkuNzYgTDUzMS4yMiwxMjUuMDQgTDU0NS43NCwxMjQuMzAgTDU2MC4yNiwxMjkuMDggTDU3NC43OCwxMDcuNDkgTDU4OS4zMCwxMTEuODEgTDYwMy44MywxMjEuMDQgTDYxOC4zNSwxMjEuMjMgTDYzMi44NywxMjMuNjUgTDY0Ny4zOSwxMjIuNTQgTDY2MS45MSwxMDIuOTkgTDY3Ni40MywxMDMuMDUgTDY5MC45NiwxMTAuODEgTDcwNS40OCw5OC44NCBMNzIwLjAwLDEyMS45OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjIuOCIvPgo8Y2lyY2xlIGN4PSI3MjAiIGN5PSIxMjEuOTkiIHI9IjMuNSIgZmlsbD0iIzc3YjZmZiIvPgo8dGV4dCB4PSI3MjciIHk9IjEyNS45OSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+NDAwLjA8L3RleHQ+CjxwYXRoIGQ9Ik01Mi4wMCwyNjUuMTMgTDY2LjUyLDI2My4wOCBMODEuMDQsMjYxLjYyIEw5NS41NywyNTkuMDYgTDExMC4wOSwyNTguMTggTDEyNC42MSwyNTguMzcgTDEzOS4xMywyNTcuMjEgTDE1My42NSwyNTcuOTQgTDE2OC4xNywyNTguMzAgTDE4Mi43MCwyNTUuNzcgTDE5Ny4yMiwyNTUuNjQgTDIxMS43NCwyNTguMzYgTDIyNi4yNiwyNTguMDUgTDI0MC43OCwyNTguOTQgTDI1NS4zMCwyNTguMTQgTDI2OS44MywyNTYuNTkgTDI4NC4zNSwyNTAuNDAgTDI5OC44NywyNTEuMzcgTDMxMy4zOSwyNDcuNDEgTDMyNy45MSwyNDUuOTQgTDM0Mi40MywyNDguMDkgTDM1Ni45NiwyNTAuMTMgTDM3MS40OCwyNDguMjcgTDM4Ni4wMCwyNDcuMDcgTDQwMC41MiwyNDQuMzYgTDQxNS4wNCwyNTAuMjYgTDQyOS41NywyNDAuNTMgTDQ0NC4wOSwyMjUuMjQgTDQ1OC42MSwyMjIuNDMgTDQ3My4xMywyMjYuNDkgTDQ4Ny42NSwyMjkuNzUgTDUwMi4xNywyMjguNzAgTDUxNi43MCwyMjguOTYgTDUzMS4yMiwyMzIuOTYgTDU0NS43NCwyMzIuNDggTDU2MC4yNiwyMjEuODkgTDU3NC43OCwyMDUuODEgTDU4OS4zMCwyMDguOTQgTDYwMy44MywyMTUuNDggTDYxOC4zNSwyMTkuMTIgTDYzMi44NywyMjEuODkgTDY0Ny4zOSwyMjAuNTYgTDY2MS45MSwyMDkuNDQgTDY3Ni40MywyMDUuNjMgTDY5MC45NiwyMjEuMTMgTDcwNS40OCwyMTMuMzYgTDcyMC4wMCwyMjUuNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVlZTJiNSIgc3Ryb2tlLXdpZHRoPSIyLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8Y2lyY2xlIGN4PSI3MjAiIGN5PSIyMjUuNjIiIHI9IjMuNSIgZmlsbD0iIzVlZTJiNSIvPgo8dGV4dCB4PSI3MjciIHk9IjIyOS42MiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+MTQwLjk8L3RleHQ+CjwvZz48L3N2Zz4=" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-11-27. OpenAI accounted for 35.2% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li><strong>P056 <span class="delta delta-up">55% → 60% ↑</span></strong> — S&amp;P downgrade-risk probability upgraded on Huang&#x27;s on-the-record reversal of his prior public smuggling denial, a disclosure-credibility fact a governance-driven CreditWatch review would weigh. See prediction-log.md.</li>
+<li>P057 held at 15% — Huang&#x27;s smuggling concession is an export-control credibility fact, not the personal-conduct trigger this prediction tracks; Trump&#x27;s live defense during the hearing reinforces the political backing keeping board-action risk low.</li>
+<li>Computational-abundance thesis: &quot;Last reviewed&quot; updated to December 4. No change to the 40% bull / 35% base / 25% bear demand-regime weights — this morning&#x27;s selloff is the market&#x27;s reaction to already-logged disconfirming evidence (the December 3 OpenAI revenue entry), not independent new evidence.</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>Dec 4 (today)</td><td>Trump-led TSMC Phoenix Phase 5 groundbreaking</td><td>Confirms Arizona buildout pace</td></tr>
+<tr><td>Dec 8</td><td>P036 resolution window (Navier-Stokes proof consensus)</td><td>Currently 35%</td></tr>
+<tr><td>~Dec 10</td><td>TSMC November revenue</td><td>Near-real-time demand signal, now directly relevant to the OpenAI-driven selloff narrative</td></tr>
+<tr><td>Dec 10 or 17 (reported inconsistently)</td><td>Lutnick Senate Banking hearing</td><td>Second export-control witness; subpoena threat if he doesn&#x27;t appear</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment not attempted this run (TWS/venv unavailable in this environment; public/primary baseline completed). Silicon Data&#x27;s forward curve again returned H100-only data (0/1/6-month tenors); 12-/36-month tenors and the B200/A100 curves were not available via static fetch and are marked unavailable rather than estimated. Polymarket&#x27;s landing page did not surface a B300 contract this pass. Claims of a revoked Los Alamos clearance, an internal NVIDIA intelligence unit, and two Huang-Xi meetings appeared only on secondary aggregators and could not be corroborated against mainstream reporting; excluded from Overnight Developments pending verification. The Lutnick hearing/subpoena date is reported inconsistently across sources (previously logged December 10; one account today says appearance &quot;as scheduled&quot; December 17) and needs reconciling against a primary Senate Banking Committee notice before the next report that cites it.</p>
+
+<footer>
+Generated from <code>2026-12-04-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
