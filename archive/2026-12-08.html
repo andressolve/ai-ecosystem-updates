@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 8, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 8, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-08, 06:01 PT / 09:01 ET · Coverage: Public/primary baseline completed (public quotes, public news discovery, dedicated company sweeps, OpenRouter, Polymarket, Silicon Data). Microsoft&#x27;s blog post read directly from its primary URL. SEC EDGAR checked directly for CoreWeave filings. IBKR wire enrichment not attempted this run — see Data Quality.</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>Microsoft President Brad Smith published a white paper asking Congress to pass comprehensive AI safety legislation in the first half of 2027 — including cloud-provider know-your-customer rules for frontier-scale compute and an open question on whether there should be private-sector limits on the amount of compute used at the absolute frontier of model training. It is the first time a Tier 1 AI capex spender has put a potential frontier compute ceiling in writing.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>Microsoft&#x27;s December 8 &quot;AI safety can&#x27;t wait&quot; white paper is this morning&#x27;s one genuinely new, primary-sourced development.</strong> Read directly from Microsoft&#x27;s blog: Brad Smith asks Congress for bipartisan legislation by H1 2027 covering government evaluation-and-halt authority for frontier models, cloud KYC requirements, mandatory incident reporting, and international coordination modeled on aviation&#x27;s ICAO — plus a direct question about capping frontier training compute. Logged as a new computational-abundance disconfirming-tracker entry and a new prediction, <strong>P061 (18%)</strong>, on whether any of this becomes binding law by mid-2027.</li>
+<li><strong>December 9 is a confirmed triple-catalyst day:</strong> NVIDIA&#x27;s self-committed Form 10-Q extension deadline, Broadcom&#x27;s fiscal Q4 earnings (guided to $34.8B revenue / $21.7B AI chips), and the FOMC&#x27;s rate decision (2:00pm ET, press conference 2:30pm ET) all land tomorrow.</li>
+<li><strong>CoreWeave&#x27;s reported ~$3B financing (Reuters, WSJ; December 6–8 wire coverage) remains unconfirmed against primary sources for the second straight update cycle.</strong> SEC EDGAR shows no CoreWeave 8-K since November 10, 2026, and CoreWeave&#x27;s own investor-relations site shows no December release — see Data Quality.</li>
+<li>No new OpenAI revenue disclosure since the December 3–4 reporting of a ~$50B annualized run rate, roughly flat versus September; next checks remain recognized Q4 revenue and a comparable December exit run rate.</li>
+<li>Most of Tier 1 bounced modestly premarket (NVDA +0.96%, Meta +2.21%) after two sessions of declines; no new catalyst was identified for the reversal, so it is noted here without a dedicated card.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Microsoft asks Congress for AI safety legislation, raises the question of a frontier compute ceiling</h3>
+<p>Brad Smith, Microsoft&#x27;s President and Vice Chair, published a white paper and blog post on December 8 (read directly at the primary URL) asking Congress to &quot;pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027.&quot; The concrete proposals: (1) legal limits on specific dangerous capabilities, such as AI systems designed to break encryption, plus an open question — &quot;should there be private sector limits on the amount of compute used or other aspects of model training at the absolute frontier&quot;; (2) mandatory government evaluation of frontier models prior to release, with &quot;explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous,&quot; exempting open-weight and below-frontier models; (3) risk-based know-your-customer requirements for cloud providers granting access to frontier-scale compute; (4) mandatory reporting of defined critical incidents; and (5) international coordination modeled on the 1944 Chicago Convention/ICAO framework for aviation. Smith&#x27;s post does not propose a specific compute cap, a licensing regime, or a firm deadline for moving frontier compute to national labs — it raises the latter only as something &quot;to be considered,&quot; by analogy to nuclear power. No other Tier 1 hyperscaler has echoed this ask in the hours since publication.</p>
+<p>This is the first primary-sourced instance of a major AI capex spender putting a potential frontier-compute ceiling in writing, which is directly on-point for the computational abundance thesis&#x27;s named falsification condition (binding regulatory limits on frontier training compute). It is industry self-advocacy for future legislation, not a bill or sponsor commitment, and Congress has not passed comprehensive federal AI legislation despite several years of hearings (California&#x27;s state-level SB 53 passed instead, in September 2025). Logged to <code>theses/computational-abundance.md</code> and tracked as new prediction <strong>P061</strong>, probability 18%, resolving 2027-06-30. <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft blog, &quot;AI safety can&#x27;t wait&quot;</a></p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Dec 8–9</td><td>FOMC two-day meeting; decision Dec 9, 2:00pm ET, press conference 2:30pm ET</td><td>Rate path signal against an already-stressed AI-stack tape</td><td>Macro</td></tr>
+<tr><td><strong>Dec 9</strong></td><td>NVIDIA&#x27;s self-committed Form 10-Q Rule 12b-25 extension deadline</td><td>Resolves P060 (85%); a further delay would be a second, larger disclosure event</td><td>NVDA</td></tr>
+<tr><td>Dec 9, after close</td><td>Broadcom fiscal Q4 FY26 earnings (guided $34.8B revenue / $21.7B AI chips; consensus ~$34.9B)</td><td>Near-real-time AI-semiconductor demand read, same day as the NVDA filing deadline and FOMC</td><td>AVGO</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td>NVDA · Nasdaq, premarket (09:01 ET)</td><td class="metric">$132.13</td><td class="green">+0.96%</td><td>Form 10-Q extension deadline is tomorrow (P060)</td></tr>
+<tr><td>Broadcom</td><td>AVGO · Nasdaq, premarket (09:01 ET)</td><td class="metric">$311.61</td><td class="green">+0.45%</td><td>Reports fiscal Q4 earnings tomorrow after the close</td></tr>
+<tr><td>TSMC ADR</td><td>TSM · NYSE, premarket (09:01 ET)</td><td class="metric">$343.50</td><td class="green">+0.79%</td><td>November monthly revenue not yet published (expected ~Dec 10)</td></tr>
+<tr><td>TSMC (primary)</td><td>2330.TW · Taiwan, closed (13:30 CST)</td><td class="metric">2,130 TWD</td><td class="red">-0.47%</td><td></td></tr>
+<tr><td>Microsoft</td><td>MSFT · Nasdaq, premarket (09:00 ET)</td><td class="metric">$457.91</td><td class="red">-0.14%</td><td>Brad Smith&#x27;s AI safety white paper — see above</td></tr>
+<tr><td>Alphabet</td><td>GOOG · Nasdaq, premarket (09:00 ET)</td><td class="metric">$286.00</td><td class="green">+0.71%</td><td></td></tr>
+<tr><td>Meta</td><td>META · Nasdaq, premarket (09:01 ET)</td><td class="metric">$665.00</td><td class="green">+2.21%</td><td></td></tr>
+<tr><td>Amazon</td><td>AMZN · Nasdaq, premarket (09:01 ET)</td><td class="metric">$256.23</td><td class="green">+0.38%</td><td></td></tr>
+<tr><td>SK Hynix (primary)</td><td>000660.KS · Seoul, closed (15:30 KST)</td><td class="metric">1,270,000 KRW</td><td class="green">+2.92%</td><td></td></tr>
+<tr><td>Samsung (primary)</td><td>005930.KS · Seoul, closed (15:30 KST)</td><td class="metric">187,000 KRW</td><td class="green">+0.81%</td><td></td></tr>
+<tr><td>ASML (primary)</td><td>ASML.AS · Amsterdam, open (14:46 CET)</td><td class="metric">1,239 EUR</td><td class="green">+1.37%</td><td></td></tr>
+<tr><td>Micron</td><td>MU · Nasdaq, premarket (09:01 ET)</td><td class="metric">$686.70</td><td class="green">+1.27%</td><td></td></tr>
+<tr><td>Arista Networks</td><td>ANET · NYSE, premarket (08:40 ET)</td><td class="metric">$194.50</td><td class="green">+1.73%</td><td></td></tr>
+<tr><td>Palantir</td><td>PLTR · Nasdaq, premarket (09:00 ET)</td><td class="metric">$178.27</td><td class="green">+0.40%</td><td></td></tr>
+<tr><td>CoreWeave</td><td>CRWV · Nasdaq, premarket (09:01 ET)</td><td class="metric">$45.90</td><td class="green">+1.48%</td><td>Reported ~$3B financing remains unconfirmed — see Data Quality</td></tr>
+<tr><td>Nebius</td><td>NBIS · Nasdaq, premarket (09:01 ET)</td><td class="metric">$94.58</td><td class="green">+0.93%</td><td></td></tr>
+</tbody>
+</table>
+<p><strong>Silicon Data GPU rental benchmarks:</strong> unchanged from the December 7 print carried in yesterday&#x27;s brief — no new daily print was available at observation time. H100 $3.18/GPU-hr (+4.6% 1W, +5.6% 4W); B200 $7.65/GPU-hr (+6.1% 1W, +11.8% 4W); B300 $8.64/GPU-hr (+10.3% 1W, +12.5% 4W). Forward curve again returned H100-only data (0-month $3.18, 6-month term rate $3.18 / implied forward $2.99); A100 and B200 curves remained unavailable (loading via JavaScript, not present in the fetched page). <strong>Polymarket (Dec 8 read):</strong> H100 Dec-2026 — Ornn index $3.11/GPU-hr (+8.4% past week); PIRP (projected end-of-December price) $2.95, middle-50% range $2.83-$3.07; contract volume $3.5M since the market opened Nov 22. No B200 or B300 contract page was located this pass (marked unavailable, not estimated).</p>
+<p><strong>OpenRouter (Nebius vs. peers, Dec 7 complete day):</strong> Nebius posted 401.8B tokens; its 7-day average (302.9B) continues falling as the rolling window drops late-November spike days (WoW -57.2%). DeepInfra (-25.5%) and DeepSeek (-58.9%) also fell on a 7-day WoW basis; Together (+17.5%) and Fireworks (+23.0%) rose. OpenRouter-channel activity only, not total Token Factory demand or revenue.</p>
+<p><strong>Ramp weekly API spending</strong></p>
+<img alt="Ramp weekly API spending index through 2026-11-27" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTExLTI3IiBkYXRhLW9wZW5haS1zaGFyZT0iMzUuMiUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIE5vdiAyNywgMjAyNiwgdG90YWwgc3BlbmRpbmcgd2FzIDQwMC4wIGluZGV4IHBvaW50cyBhbmQgT3BlbkFJIHNwZW5kaW5nIHdhcyAxNDAuOS48L2Rlc2M+CjxyZWN0IHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiByeD0iMTAiIGZpbGw9IiMxMzE4MjIiLz4KPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiI+Cjx0ZXh0IHg9IjI0IiB5PSIyOSIgZm9udC1zaXplPSIyMSIgZmlsbD0iI2U2ZTllZiI+UmFtcCB3ZWVrbHkgQVBJIHNwZW5kaW5nPC90ZXh0Pgo8dGV4dCB4PSIyNCIgeT0iNTEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkluZGV4LCB3ZWVrIGVuZGluZyBKYW4gOSwgMjAyNiB0b3RhbCA9IDEwMDwvdGV4dD4KPHRleHQgeD0iNzM2IiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+VGhyb3VnaCBOb3YgMjcsIDIwMjY8L3RleHQ+CjxsaW5lIHgxPSI1MyIgeDI9Ijc1IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KPHRleHQgeD0iODEiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5BbGwgcHJvdmlkZXJzPC90ZXh0Pgo8bGluZSB4MT0iMTY2IiB4Mj0iMTg4IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8dGV4dCB4PSIxOTQiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5PcGVuQUk8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI4Mi4wMCIgeTI9IjI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI0Mi4wMCIgeTI9IjI0Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyNDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjEwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMjAyLjAwIiB5Mj0iMjAyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjIwNi4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MjAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxNjIuMDAiIHkyPSIxNjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTY2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4zMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjEyMi4wMCIgeTI9IjEyMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIxMjYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjQwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iODIuMDAiIHkyPSI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSI4Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+NTAwPC90ZXh0Pgo8dGV4dCB4PSI1Mi4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5KYW4gOTwvdGV4dD4KPHRleHQgeD0iMjI2LjI2IiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkFwciAzPC90ZXh0Pgo8dGV4dCB4PSIzODYuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SnVuIDE5PC90ZXh0Pgo8dGV4dCB4PSI1NDUuNzQiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+U2VwIDQ8L3RleHQ+Cjx0ZXh0IHg9IjcyMC4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5Ob3YgMjc8L3RleHQ+CjxwYXRoIGQ9Ik01Mi4wMCwyNDIuMDAgTDY2LjUyLDIzNy43NSBMODEuMDQsMjM0LjA4IEw5NS41NywyMjcuMDkgTDExMC4wOSwyMjMuMDYgTDEyNC42MSwyMDYuNzkgTDEzOS4xMywyMDMuMTcgTDE1My42NSwxODUuODkgTDE2OC4xNywxODEuNTkgTDE4Mi43MCwxODIuMTEgTDE5Ny4yMiwxOTEuMDQgTDIxMS43NCwyMDAuNTEgTDIyNi4yNiwxOTguNjYgTDI0MC43OCwxOTguMzIgTDI1NS4zMCwxOTQuNDIgTDI2OS44MywxODcuNTMgTDI4NC4zNSwxNzguNTUgTDI5OC44NywxNzUuODcgTDMxMy4zOSwxNjEuOTUgTDMyNy45MSwxNjMuMjMgTDM0Mi40MywxNjkuOTcgTDM1Ni45NiwxNzIuNDggTDM3MS40OCwxNjcuNTIgTDM4Ni4wMCwxNzIuOTkgTDQwMC41MiwxNjcuMDkgTDQxNS4wNCwxNzAuOTIgTDQyOS41NywxNDUuOTkgTDQ0NC4wOSwxMjkuNTIgTDQ1OC42MSwxMjEuMDcgTDQ3My4xMywxMDcuMzkgTDQ4Ny42NSwxMTcuMjQgTDUwMi4xNywxMTYuOTUgTDUxNi43MCwxMTkuNzYgTDUzMS4yMiwxMjUuMDQgTDU0NS43NCwxMjQuMzAgTDU2MC4yNiwxMjkuMDggTDU3NC43OCwxMDcuNDkgTDU4OS4zMCwxMTEuODEgTDYwMy44MywxMjEuMDQgTDYxOC4zNSwxMjEuMjMgTDYzMi44NywxMjMuNjUgTDY0Ny4zOSwxMjIuNTQgTDY2MS45MSwxMDIuOTkgTDY3Ni40MywxMDMuMDUgTDY5MC45NiwxMTAuODEgTDcwNS40OCw5OC44NCBMNzIwLjAwLDEyMS45OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjIuOCIvPgo8Y2lyY2xlIGN4PSI3MjAiIGN5PSIxMjEuOTkiIHI9IjMuNSIgZmlsbD0iIzc3YjZmZiIvPgo8dGV4dCB4PSI3MjciIHk9IjEyNS45OSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+NDAwLjA8L3RleHQ+CjxwYXRoIGQ9Ik01Mi4wMCwyNjUuMTMgTDY2LjUyLDI2My4wOCBMODEuMDQsMjYxLjYyIEw5NS41NywyNTkuMDYgTDExMC4wOSwyNTguMTggTDEyNC42MSwyNTguMzcgTDEzOS4xMywyNTcuMjEgTDE1My42NSwyNTcuOTQgTDE2OC4xNywyNTguMzAgTDE4Mi43MCwyNTUuNzcgTDE5Ny4yMiwyNTUuNjQgTDIxMS43NCwyNTguMzYgTDIyNi4yNiwyNTguMDUgTDI0MC43OCwyNTguOTQgTDI1NS4zMCwyNTguMTQgTDI2OS44MywyNTYuNTkgTDI4NC4zNSwyNTAuNDAgTDI5OC44NywyNTEuMzcgTDMxMy4zOSwyNDcuNDEgTDMyNy45MSwyNDUuOTQgTDM0Mi40MywyNDguMDkgTDM1Ni45NiwyNTAuMTMgTDM3MS40OCwyNDguMjcgTDM4Ni4wMCwyNDcuMDcgTDQwMC41MiwyNDQuMzYgTDQxNS4wNCwyNTAuMjYgTDQyOS41NywyNDAuNTMgTDQ0NC4wOSwyMjUuMjQgTDQ1OC42MSwyMjIuNDMgTDQ3My4xMywyMjYuNDkgTDQ4Ny42NSwyMjkuNzUgTDUwMi4xNywyMjguNzAgTDUxNi43MCwyMjguOTYgTDUzMS4yMiwyMzIuOTYgTDU0NS43NCwyMzIuNDggTDU2MC4yNiwyMjEuODkgTDU3NC43OCwyMDUuODEgTDU4OS4zMCwyMDguOTQgTDYwMy44MywyMTUuNDggTDYxOC4zNSwyMTkuMTIgTDYzMi44NywyMjEuODkgTDY0Ny4zOSwyMjAuNTYgTDY2MS45MSwyMDkuNDQgTDY3Ni40MywyMDUuNjMgTDY5MC45NiwyMjEuMTMgTDcwNS40OCwyMTMuMzYgTDcyMC4wMCwyMjUuNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVlZTJiNSIgc3Ryb2tlLXdpZHRoPSIyLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8Y2lyY2xlIGN4PSI3MjAiIGN5PSIyMjUuNjIiIHI9IjMuNSIgZmlsbD0iIzVlZTJiNSIvPgo8dGV4dCB4PSI3MjciIHk9IjIyOS42MiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+MTQwLjk8L3RleHQ+CjwvZz48L3N2Zz4=" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-11-27. OpenAI accounted for 35.2% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li><strong>New: P061 (18%)</strong> — Congress passes binding federal AI safety legislation by 2027-06-30 that includes frontier-model evaluation/halt authority, cloud KYC for frontier-scale compute, or any frontier training-compute limit. See prediction-log.md for full reasoning.</li>
+<li>Computational-abundance thesis: new disconfirming-tracker entry for Microsoft&#x27;s white paper, logged as a potential future regulatory ceiling on frontier compute (not current demand evidence). &quot;Last reviewed&quot; updated to December 8. No change to the 40% bull / 35% base / 25% bear demand-regime weights.</li>
+<li>No change to P056, P057, or P060 — no new primary-sourced NVIDIA governance fact surfaced since the December 7 brief; see Data Quality for unconfirmed wire reports.</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td><strong>Dec 9</strong></td><td>FOMC decision; NVIDIA&#x27;s Form 10-Q deadline; Broadcom fiscal Q4 earnings</td><td>Triple-catalyst day; resolves P060</td></tr>
+<tr><td>~Dec 10</td><td>TSMC November monthly revenue</td><td>Near-real-time supply-chain demand signal</td></tr>
+<tr><td>Dec 10</td><td>Huang&#x27;s classified House Intelligence Committee hearing (rescheduled from Dec 9)</td><td>Further export-control/national-security testimony</td></tr>
+<tr><td>Dec 10 or 17 (reported inconsistently)</td><td>Lutnick Senate Banking hearing</td><td>Second export-control witness; Committee has voted to subpoena if he doesn&#x27;t appear</td></tr>
+<tr><td>~Dec 11</td><td>Anthropic&#x27;s expected Russell 1000 fast-entry inclusion, if eligible</td><td>Passive-flow catalyst for ANT; Nasdaq-100 entry separately reported as possible Dec 21</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment not attempted this run (TWS/venv unavailable in this environment; public/primary baseline completed). CoreWeave&#x27;s reported ~$3 billion stock/warrant financing and a separate claim of an additional ~$3 billion Jane Street investment (Reuters, WSJ, Bloomberg wire headlines, Dec 6-8) could not be confirmed this pass: SEC EDGAR&#x27;s CoreWeave 8-K feed (current as of today) shows no filing since November 10, 2026, and CoreWeave&#x27;s own investor-relations news pages show no December 2026 release — treat as unconfirmed, not fact, for a second consecutive update cycle. A Reuters headline reporting a new NVIDIA investor lawsuit &quot;for damage caused by rehiring Huang&quot; could not be independently verified this pass; known, confirmed NVIDIA shareholder litigation on file is the Kistenmacher securities class action and the Vanegas derivative suit, both predating the November 23 reinstatement. Several Dec 1-3 reports of NVIDIA General Counsel Tim Teter&#x27;s closed-door testimony allegedly contradicting Huang (including a disputed characterization of a &quot;secret agreement&quot; with Beijing tied to the Mellanox acquisition) rest entirely on committee members&#x27; own characterizations (Rep. Moolenaar); no transcript text has been independently reviewed here. Silicon Data&#x27;s forward curve again returned H100-only data; the 12-/36-month tenors and the A100/B200 curves were not available via the fetched page and are marked unavailable rather than estimated. Polymarket&#x27;s B200 and B300 compute contracts were not located on this pass.</p>
+
+<footer>
+Generated from <code>2026-12-08-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
