@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 10, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 10, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-10, 06:10 PT / 09:10 ET · Coverage: Public/primary baseline completed (public quotes, public news discovery, dedicated company sweeps, OpenRouter, Polymarket, Silicon Data). NVIDIA&#x27;s 10-Q and 8-K, Broadcom&#x27;s 8-K earnings exhibit, TSMC&#x27;s 6-K, the FOMC&#x27;s own statement, and Samsung&#x27;s own newsroom release were each read directly from SEC EDGAR / the issuer&#x27;s own site rather than taken from secondary coverage. IBKR wire enrichment not attempted this run — see Data Quality.</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>NVIDIA&#x27;s 10-Q lands with a $118B guaranteed-exposure disclosure and a $1 CEO salary, Broadcom blows past every guided line, the Fed delivers a surprise rate hike instead of a cut, and Anthropic&#x27;s largest neocloud partner pauses construction over an unfilled $30B financing gap — the busiest 24 hours of both the governance saga and the AI-financing cycle landing on the same morning.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>NVIDIA&#x27;s Form 10-Q, filed December 9 within its Rule 12b-25 extension, resolves P060 YES.</strong> It discloses $118.0B in maximum guarantee exposure (the largest single piece: a $105B capped guarantee backing 20-year leases for an OpenAI affiliate&#x27;s 4.25GW Ohio data-center buildout) and flags Taiwan export-compliance fines as &quot;reasonably possible&quot; and &quot;could be material.&quot; A same-day Form 8-K cuts Huang&#x27;s base salary to $1 and bars new cash incentive or equity awards through fiscal 2028 — specific and severe enough that we are resolving <strong>P057 YES</strong> (a formal board sanction short of removal).</li>
+<li><strong>Broadcom beat every guided line</strong> (revenue $35.44B, AI semiconductor revenue $22.3B, +245% YoY) and guided Q1 FY2027 to $38.7B/$26.0B AI, authorizing a $20B buyback. But <strong>the FOMC surprised with a 25bp hike to 4.00-4.25%</strong> — its second hike in three meetings, not the cut yesterday&#x27;s setup implied — tightening financing conditions for a debt-heavy AI buildout the same morning a real crack in that financing chain surfaced.</li>
+<li><strong>Nscale (NVIDIA-backed) is pausing construction</strong> on the West Virginia data center underpinning its ~$45B, six-year Anthropic compute deal, citing a roughly $30B unfilled financing gap and a postponed IPO; Anthropic can terminate if financing isn&#x27;t closed by February 2027. CoreWeave and Nebius sold off in sympathy.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> NVIDIA&#x27;s 10-Q discloses $118B of guarantee exposure and Taiwan fine risk; a same-day 8-K cuts Huang&#x27;s pay to $1 — P060 and P057 both resolve YES</h3>
+<p>NVIDIA filed its Form 10-Q for the quarter ended October 25, 2026 on December 9 (SEC EDGAR accession 0001045810-26-000101, filed 16:41 ET), within the five-day Rule 12b-25 extension disclosed December 4. <strong>This resolves P060 YES.</strong></p>
+<p>Note 10 (Commitments and Contingencies) discloses NVIDIA&#x27;s aggregate guarantee exposure for the first time at a specific figure: <strong>$118.0 billion total maximum gross exposure</strong> — a $3.5B neocloud land/power/shell guarantee, a <strong>$105.0B capped guarantee</strong> to SB Energy Corp. covering land, power, and shell buildout for &quot;an affiliate of OpenAI Group PBC, or OpenAI&quot; under 20-year leases at SB Energy&#x27;s PORTS-Pike campus (Ohio, ~4.25GW IT load), and $9.5B of power/systems credit support. NVIDIA states it &quot;has not made any payments related to our guarantees&quot; to date — this is contingent exposure, not a booked liability, but the $118B figure is the first primary-source number resolving an open question this tracker has carried since an August 17 WSJ estimate put NVIDIA&#x27;s aggregate financing-backstop scope at &quot;under $120B.&quot; Separately, the filing states: &quot;We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations... we believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.&quot; The filing does not name the customer in that specific passage; press inference that this is Megaspeed is reasonable given the surrounding context (Megaspeed is discussed extensively elsewhere in the same note) but is not confirmed by the filing&#x27;s own text. A wire characterization that the filing &quot;removed worst-case outcomes&quot; language could not be verified — a full-text search of this 10-Q and the prior quarter&#x27;s found no instance of &quot;worst-case&quot; in either; treat that specific claim as unverified. On internal controls, the 10-Q confirms management&#x27;s disclosure controls were <strong>not effective</strong> as of October 25, 2026, and that PwC&#x27;s prior ICFR opinion (in the FY2026 10-K) and management&#x27;s Q1/Q2 FY27 disclosure-controls conclusions &quot;should no longer be relied upon&quot; — formalizing, in the actual 10-Q, what the December 4 Form 12b-25 had already previewed. No new PwC ICFR opinion appears (that only happens at the 10-K).</p>
+<p>A separate Form 8-K (accession 0001045810-26-000100, period of report December 7, filed December 9) discloses that NVIDIA&#x27;s Compensation Committee &quot;determined, and Mr. Huang agreed, to reduce his annual base salary to $1... and that he will not participate in any cash incentive plan... nor receive any new equity awards&quot; through the end of fiscal 2028. The same 8-K discloses Huang forfeited unvested equity valued at approximately $189 million upon his November 11 resignation (prior to the board&#x27;s November 23 reinstatement). <strong>We are resolving P057 YES on this fact:</strong> a multi-year compensation freeze — zero cash incentive, zero new equity, for NVIDIA&#x27;s CEO — imposed by the board in the same week as the Code of Conduct and ICFR findings is a formal sanction short of removal, consistent with the examples (demotion, mandatory oversight) the prediction itself listed when opened November 26. The filing&#x27;s own text does not explicitly state the pay cut is a disciplinary consequence of the relationship/conduct matter rather than a voluntary restructuring tied to the resignation-and-reinstatement sequence — flagging that interpretive gap for the record even as we resolve the prediction on the plain fact of a severe, board-imposed compensation sanction landing inside the window. <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">NVIDIA 10-Q, SEC EDGAR</a> · <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm">NVIDIA 8-K, SEC EDGAR</a></p>
+</div>
+<div class="card card-bull">
+<h3><span class="tag tag-bull">bull</span> Broadcom beats on every guided line, guides Q1 FY2027 above consensus, authorizes $20B buyback</h3>
+<p>Broadcom&#x27;s fiscal Q4 FY2026 results (quarter ended November 1, reported after the December 9 close): revenue $35.44B (beat the $34.8B guide/~$34.9B consensus); non-GAAP EPS $3.91 (beat the $3.83-3.89 consensus range); AI semiconductor revenue $22.3B, +245% YoY (beat the $21.7B guide). Full FY2026 revenue was $106.53B. Q1 FY2027 guidance: $38.7B total revenue, $26.0B AI semiconductor revenue. The board authorized up to $20B in buybacks through December 31, 2027. Note for the record: the press release does not contain a distinct new full-year FY2027 AI-revenue figure beyond the Q1 quarterly guide — the $115B FY2027/$230B FY2028 multi-year AI targets referenced in some coverage are the figures given on the prior (Q3) earnings call, not restated here. <a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm">Broadcom 8-K Exhibit 99.1, SEC EDGAR</a></p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> FOMC delivers a surprise 25bp hike to 4.00-4.25%, not the cut yesterday&#x27;s setup implied</h3>
+<p>The Fed&#x27;s December 8-9 meeting concluded with a 25bp hike to a 4.00-4.25% target range (from 3.75-4.00%), a 12-0 vote. This is the second hike in three meetings (following a September 16 hike and an October 28 hold), not a continuation of 2025&#x27;s cutting cycle. Statement language: &quot;economic activity is expanding at a strong pace,&quot; with inflation &quot;remain[ing] elevated.&quot; This directly affects the financing backdrop for a now-visibly debt-dependent AI infrastructure buildout (CoreWeave&#x27;s $9.5B+ package, Broadcom&#x27;s AI-chip lending facilities, and this morning&#x27;s Nscale financing gap below) — worth tracking as a cost-of-capital headwind layered on top of the sector&#x27;s existing financing-fragility thread (informal sub-thesis #5), independent of whether underlying compute demand itself is affected. <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">FOMC statement, federalreserve.gov</a></p>
+</div>
+<div class="card card-bear">
+<h3><span class="tag tag-bear">bear</span> Nscale pauses Anthropic West Virginia data center construction over a ~$30B financing gap</h3>
+<p>Nscale, the NVIDIA-backed neocloud, is executing what Bloomberg and The Information describe as a &quot;managed ramp-down&quot; of construction at its Monarch campus in Mason County, West Virginia — the anchor site for a previously-reported ~$45B, six-year Anthropic compute agreement (~460MW; the $45B figure traces to anonymously-sourced deal reporting from August, not a filed number, and some outlets cite $44.6B instead). Nscale says it needs roughly $30B in additional financing and is in discussions on a credit backstop with NVIDIA, compounded by a postponed IPO; per Nscale&#x27;s own IPO filing, it had not secured binding financing commitments for GPUs and infrastructure as of that filing. Nscale reportedly has until February 2027 to close financing or Anthropic can terminate the deal; Nscale expects financing in Q1 2027. Nscale separately dropped a planned $1.65B Anyscale acquisition around the same time — a corroborating signal of cash strain. Neither Nscale nor Anthropic has issued a full on-record statement locatable in primary form; this is sourced to two independent outlets (Bloomberg, The Information) rather than a company release. CoreWeave, Oracle, and Nebius all sold off in sympathy. This is the first concrete construction-level failure in the financing-fragility thread this tracker has followed since Q2 — prior entries described &quot;in talks&quot; structures or credit-market pricing differentials, not an actual halted project with a hard termination deadline. Logged to the computational-abundance disconfirming tracker. <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic">Bloomberg</a> · <a href="https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic">The Information</a></p>
+</div>
+<div class="card card-neutral">
+<h3><span class="tag tag-neutral">neutral</span> TSMC&#x27;s November revenue: NT$561.91B, +63.5% YoY, tracking toward the middle of Q4 guidance</h3>
+<p>TSMC&#x27;s own Form 6-K (filed December 10): November revenue NT$561,907 million, down 4.3% month-over-month from October&#x27;s record NT$586,890 million but up 63.5% year-over-year. January-November cumulative revenue is NT$5,047,524 million, +45.3% YoY. At TSMC&#x27;s own ~NT$31.8/USD guidance rate, October+November implies roughly $36.1B of the $52.3-54.3B Q4 guide, leaving December needing $16.2-18.2B — comfortably within reach given November&#x27;s implied ~$17.7B. Confirming-magnitude only; P010 (99%) and P031 (92%) are already near their ceilings and are not moved further. <a href="https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm">TSMC Form 6-K, SEC EDGAR</a></p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Today, 2:00pm ET</td><td>Huang&#x27;s classified House Intelligence Committee hearing</td><td>Closed-door; his third congressional hearing in two weeks</td><td>NVDA</td></tr>
+<tr><td>Friday, Dec 11, 11:59pm ET</td><td>Federal government funding lapse deadline</td><td>NDAA AI-chip export-control provisions (AI Overwatch Act, Chip Security Act, MATCH Act, Remote Access Security Act — folded into draft House/Senate NDAA text released Dec 8) ride on a Senate megabill combining NDAA + farm bill + a CR; the House&#x27;s own standalone CR excludes the NDAA entirely. China&#x27;s Commerce and Foreign Ministries have said they &quot;strongly&quot;/&quot;firmly&quot; oppose the provisions; no specific retaliatory measures have been announced despite some headlines framing it as a retaliation threat</td><td>Export-control policy, ASML/TSM/NVDA</td></tr>
+<tr><td>~Feb 2027</td><td>Nscale&#x27;s financing deadline</td><td>Anthropic can terminate the ~$45B Monarch (WV) compute deal if Nscale hasn&#x27;t closed ~$30B in financing by then</td><td>Anthropic / CoreWeave / Nebius (sympathy)</td></tr>
+<tr><td>Dec 17</td><td>Lutnick&#x27;s Senate Banking hearing</td><td>Confirmed date</td><td>NVDA</td></tr>
+<tr><td>Dec 17</td><td>Micron fiscal Q1 FY2027 earnings</td><td>Next hard memory-cycle data point</td><td>MU</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td>NVDA · Nasdaq, premarket (09:02 ET)</td><td class="metric">$132.08</td><td class="red">-0.56%</td><td>10-Q filed; $118B guarantee disclosure; Huang&#x27;s salary cut to $1 — see above</td></tr>
+<tr><td>Broadcom</td><td>AVGO · Nasdaq, premarket (09:03 ET)</td><td class="metric">$321.70</td><td class="green">+1.68%</td><td>Q4 beat, Q1 guide above consensus, $20B buyback — see above</td></tr>
+<tr><td>TSMC ADR</td><td>TSM · NYSE, premarket (09:03 ET)</td><td class="metric">$335.90</td><td class="red">-1.62%</td><td>November revenue +63.5% YoY — see above</td></tr>
+<tr><td>TSMC (primary)</td><td>2330.TW · Taiwan, closed (13:30 CST)</td><td class="metric">2,110 TWD</td><td class="red">-0.47%</td><td></td></tr>
+<tr><td>Microsoft</td><td>MSFT · Nasdaq, premarket (09:02 ET)</td><td class="metric">$453.31</td><td class="red">-1.00%</td><td>No company-specific news found</td></tr>
+<tr><td>Alphabet</td><td>GOOG · Nasdaq, premarket (09:02 ET)</td><td class="metric">$276.04</td><td class="red">-0.92%</td><td></td></tr>
+<tr><td>Meta</td><td>META · Nasdaq, premarket (09:02 ET)</td><td class="metric">$657.86</td><td class="green">+1.03%</td><td></td></tr>
+<tr><td>Amazon</td><td>AMZN · Nasdaq, premarket (09:02 ET)</td><td class="metric">$254.23</td><td class="red">-1.29%</td><td></td></tr>
+<tr><td>SK Hynix (primary)</td><td>000660.KS · Seoul, closed (15:30 KST)</td><td class="metric">1,268,000 KRW</td><td class="green">+3.17%</td><td>Tracking Broadcom&#x27;s post-close beat and Micron&#x27;s prior-session rally</td></tr>
+<tr><td>Samsung (primary)</td><td>005930.KS · Seoul, closed (15:30 KST)</td><td class="metric">186,900 KRW</td><td class="green">+2.47%</td><td>Formally signed $14.5B Modexus Solutions (data-center cooling) acquisition via Samsung&#x27;s own newsroom, Dec 9 — not just &quot;in talks&quot; as of yesterday&#x27;s brief; $267.35/share cash, Modexus debt ~$867M, 100% acquisition, not yet closed</td></tr>
+<tr><td>ASML (primary)</td><td>ASML.AS · Amsterdam, open (14:47 CET)</td><td class="metric">1,197 EUR</td><td class="red">-0.23%</td><td>NDAA&#x27;s MATCH Act provisions (see Today&#x27;s Setup) are the specific China-curb mechanism ASML has been warning about this week</td></tr>
+<tr><td>Micron</td><td>MU · Nasdaq, premarket (09:03 ET)</td><td class="metric">$726.45</td><td class="red">-1.71%</td><td>Reports fiscal Q1 earnings December 17</td></tr>
+<tr><td>Arista Networks</td><td>ANET · NYSE, premarket (08:52 ET)</td><td class="metric">$191.58</td><td class="red">-1.75%</td><td></td></tr>
+<tr><td>Palantir</td><td>PLTR · Nasdaq, premarket (09:02 ET)</td><td class="metric">$186.03</td><td class="red">-1.26%</td><td></td></tr>
+<tr><td>CoreWeave</td><td>CRWV · Nasdaq, premarket (09:02 ET)</td><td class="metric">$45.55</td><td class="red">-2.96%</td><td>Sympathetic selloff on the Nscale/Anthropic financing pause — see above</td></tr>
+<tr><td>Nebius</td><td>NBIS · Nasdaq, premarket (09:02 ET)</td><td class="metric">$96.70</td><td class="red">-3.41%</td><td>Same Nscale/Anthropic sympathy selloff</td></tr>
+</tbody>
+</table>
+<p><strong>Silicon Data GPU rental benchmarks (Dec 9 print, captured Dec 10):</strong> H100 $3.19/GPU-hr (flat vs. Dec 8&#x27;s $3.19; 1W +2.2%, 4W +4.2%); B200 $7.68/GPU-hr (flat; 1W +2.5%, 4W +12.3%); B300 $8.51/GPU-hr, down from Dec 8&#x27;s $8.64 — the first down print logged for B300 (1W -2.3%, 4W +11.0%). One data point; worth confirming before calling it a trend. Forward curve: only the H100 tab returned data (1-month implied forward $3.17/GPU-hr, 6-month $3.02/GPU-hr); A100/B200 tabs returned no figures this pass. <strong>Polymarket (Dec 10 read):</strong> H100 Dec-2026 contract — Ornn index $3.08/GPU-hr (+5.5% past week); PIRP (projected end-of-December price) $2.92, middle-50% range $2.83-$3.04; contract volume $3.85M (up from $3.69M yesterday). Still no B200 or B300 contract located.</p>
+<p><strong>OpenRouter (Nebius vs. peers, Dec 9 complete day):</strong> Collection completed cleanly (0 gaps); see <code>inbox/openrouter-tokens.md</code> for the full provider breakdown. No material share or concentration shift flagged this morning.</p>
+<p>No new OpenAI revenue disclosure since the December 3-4 reporting of a ~$50B annualized run rate, flat versus September. Separately, NVIDIA&#x27;s 10-Q disclosed a new $105B capped guarantee backing 20-year leases for an OpenAI affiliate&#x27;s 4.25GW Ohio buildout (see above) — a financing-commitment data point, not a revenue update.</p>
+<p><strong>Ramp weekly API spending index through 2026-12-04</strong></p>
+<img alt="Ramp weekly API spending index through 2026-12-04" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTEyLTA0IiBkYXRhLW9wZW5haS1zaGFyZT0iMzQuMiUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIERlYyA0LCAyMDI2LCB0b3RhbCBzcGVuZGluZyB3YXMgNDU1LjIgaW5kZXggcG9pbnRzIGFuZCBPcGVuQUkgc3BlbmRpbmcgd2FzIDE1NS43LjwvZGVzYz4KPHJlY3Qgd2lkdGg9Ijc2MCIgaGVpZ2h0PSIzMjIiIHJ4PSIxMCIgZmlsbD0iIzEzMTgyMiIvPgo8ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIj4KPHRleHQgeD0iMjQiIHk9IjI5IiBmb250LXNpemU9IjIxIiBmaWxsPSIjZTZlOWVmIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RleHQ+Cjx0ZXh0IHg9IjI0IiB5PSI1MSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SW5kZXgsIHdlZWsgZW5kaW5nIEphbiA5LCAyMDI2IHRvdGFsID0gMTAwPC90ZXh0Pgo8dGV4dCB4PSI3MzYiIHk9IjUxIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5UaHJvdWdoIERlYyA0LCAyMDI2PC90ZXh0Pgo8bGluZSB4MT0iNTMiIHgyPSI3NSIgeTE9IjcwIiB5Mj0iNzAiIHN0cm9rZT0iIzc3YjZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+Cjx0ZXh0IHg9IjgxIiB5PSI3NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+QWxsIHByb3ZpZGVyczwvdGV4dD4KPGxpbmUgeDE9IjE2NiIgeDI9IjE4OCIgeTE9IjcwIiB5Mj0iNzAiIHN0cm9rZT0iIzVlZTJiNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz4KPHRleHQgeD0iMTk0IiB5PSI3NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+T3BlbkFJPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIyODIuMDAiIHkyPSIyODIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMjg2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4wPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIyNDIuMDAiIHkyPSIyNDIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMjQ2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4xMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjIwMi4wMCIgeTI9IjIwMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyMDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjIwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMTYyLjAwIiB5Mj0iMTYyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjE2Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MzAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxMjIuMDAiIHkyPSIxMjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTI2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj40MDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjgyLjAwIiB5Mj0iODIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjUwMDwvdGV4dD4KPHRleHQgeD0iNTIuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SmFuIDk8L3RleHQ+Cjx0ZXh0IHg9IjIyMi41NSIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5BcHIgMzwvdGV4dD4KPHRleHQgeD0iMzkzLjExIiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkp1biAyNjwvdGV4dD4KPHRleHQgeD0iNTQ5LjQ1IiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPlNlcCAxMTwvdGV4dD4KPHRleHQgeD0iNzIwLjAwIiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkRlYyA0PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjQyLjAwIEw2Ni4yMSwyMzcuODggTDgwLjQzLDIzNC4yNSBMOTQuNjQsMjI3LjI1IEwxMDguODUsMjIzLjMxIEwxMjMuMDYsMjA3LjQyIEwxMzcuMjgsMjAzLjk3IEwxNTEuNDksMTg2Ljg5IEwxNjUuNzAsMTgyLjM0IEwxNzkuOTEsMTgyLjU3IEwxOTQuMTMsMTkxLjU0IEwyMDguMzQsMjAwLjc0IEwyMjIuNTUsMTk4Ljg5IEwyMzYuNzcsMTk4LjUxIEwyNTAuOTgsMTk0LjU4IEwyNjUuMTksMTg3Ljc1IEwyNzkuNDAsMTc4Ljk2IEwyOTMuNjIsMTc1Ljc4IEwzMDcuODMsMTYyLjA1IEwzMjIuMDQsMTYzLjEyIEwzMzYuMjYsMTY5Ljk1IEwzNTAuNDcsMTcyLjIxIEwzNjQuNjgsMTY3LjEwIEwzNzguODksMTcyLjk2IEwzOTMuMTEsMTY3LjI1IEw0MDcuMzIsMTcwLjgyIEw0MjEuNTMsMTQ2LjIzIEw0MzUuNzQsMTI5LjU3IEw0NDkuOTYsMTIxLjQ5IEw0NjQuMTcsMTA4LjQ1IEw0NzguMzgsMTE3LjU3IEw0OTIuNjAsMTE4LjQ3IEw1MDYuODEsMTIxLjg4IEw1MjEuMDIsMTI2LjkyIEw1MzUuMjMsMTI1LjgzIEw1NDkuNDUsMTMwLjg4IEw1NjMuNjYsMTA5LjgxIEw1NzcuODcsMTE0LjY3IEw1OTIuMDksMTIzLjY0IEw2MDYuMzAsMTIzLjYwIEw2MjAuNTEsMTI1LjQxIEw2MzQuNzIsMTI0LjA3IEw2NDguOTQsMTA0LjM2IEw2NjMuMTUsMTA0LjM2IEw2NzcuMzYsMTEyLjIwIEw2OTEuNTcsMTAwLjU5IEw3MDUuNzksMTIyLjUzIEw3MjAuMDAsOTkuOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3YjZmZiIgc3Ryb2tlLXdpZHRoPSIyLjgiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iOTkuOTIiIHI9IjMuNSIgZmlsbD0iIzc3YjZmZiIvPgo8dGV4dCB4PSI3MjciIHk9IjEwMy45MiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+NDU1LjI8L3RleHQ+CjxwYXRoIGQ9Ik01Mi4wMCwyNjQuNzkgTDY2LjIxLDI2Mi44NiBMODAuNDMsMjYxLjQ3IEw5NC42NCwyNTguOTMgTDEwOC44NSwyNTcuOTUgTDEyMy4wNiwyNTguMjQgTDEzNy4yOCwyNTcuMjEgTDE1MS40OSwyNTcuOTAgTDE2NS43MCwyNTcuOTkgTDE3OS45MSwyNTUuMjQgTDE5NC4xMywyNTUuMjMgTDIwOC4zNCwyNTcuODEgTDIyMi41NSwyNTcuNDAgTDIzNi43NywyNTguMjEgTDI1MC45OCwyNTcuMzcgTDI2NS4xOSwyNTUuODIgTDI3OS40MCwyNDkuNjMgTDI5My42MiwyNTAuMDkgTDMwNy44MywyNDYuMTMgTDMyMi4wNCwyNDQuNjIgTDMzNi4yNiwyNDYuNzYgTDM1MC40NywyNDguNTQgTDM2NC42OCwyNDYuNDggTDM3OC44OSwyNDUuNzcgTDM5My4xMSwyNDMuMjYgTDQwNy4zMiwyNDguOTEgTDQyMS41MywyMzkuMjMgTDQzNS43NCwyMjMuNzQgTDQ0OS45NiwyMjEuMjUgTDQ2NC4xNywyMjUuNzUgTDQ3OC4zOCwyMjguNTQgTDQ5Mi42MCwyMjguNDUgTDUwNi44MSwyMjkuMzAgTDUyMS4wMiwyMzMuMjkgTDUzNS4yMywyMzIuNzQgTDU0OS40NSwyMjIuMzkgTDU2My42NiwyMDYuNTcgTDU3Ny44NywyMDkuOTQgTDU5Mi4wOSwyMTYuNDUgTDYwNi4zMCwyMjAuMDEgTDYyMC41MSwyMjIuMzUgTDYzNC43MiwyMjEuMDAgTDY0OC45NCwyMTAuMDAgTDY2My4xNSwyMDYuMTUgTDY3Ny4zNiwyMjEuMzggTDY5MS41NywyMTMuODkgTDcwNS43OSwyMjUuMzEgTDcyMC4wMCwyMTkuNzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVlZTJiNSIgc3Ryb2tlLXdpZHRoPSIyLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8Y2lyY2xlIGN4PSI3MjAiIGN5PSIyMTkuNzQiIHI9IjMuNSIgZmlsbD0iIzVlZTJiNSIvPgo8dGV4dCB4PSI3MjciIHk9IjIyMy43NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+MTU1Ljc8L3RleHQ+CjwvZz48L3N2Zz4=" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-12-04. OpenAI accounted for 34.2% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li><strong>P060 resolved YES</strong> — NVIDIA filed its Form 10-Q on December 9, within the Rule 12b-25 extension deadline.</li>
+<li><strong>P057 resolved YES</strong> — NVIDIA&#x27;s December 9 Form 8-K cutting Huang&#x27;s base salary to $1 and barring new cash incentive or equity awards through fiscal 2028 constitutes a formal board sanction short of removal.</li>
+<li><strong>P056 held at 70%</strong> — the 10-Q&#x27;s non-reliance language on PwC&#x27;s prior ICFR opinion and the &quot;disclosure controls not effective&quot; conclusion formalize, rather than newly escalate, what the December 4 Form 12b-25 had already disclosed.</li>
+<li>No change to the computational-abundance thesis&#x27;s 40/35/25 demand-regime weights. New tracker entries added: Broadcom&#x27;s beat-and-raise (Strong, supporting) and the Nscale/Anthropic financing pause (Strong, disconfirming — sub-thesis #5).</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>Today, 2:00pm ET</td><td>Huang&#x27;s classified House Intelligence hearing</td><td>Closed-door; no public readout expected</td></tr>
+<tr><td>Friday, Dec 11, 11:59pm ET</td><td>Government funding deadline</td><td>Resolves whether NDAA AI-chip export-control provisions survive in the Senate megabill</td></tr>
+<tr><td>~Feb 2027</td><td>Nscale financing deadline</td><td>Anthropic&#x27;s termination right on the Monarch (WV) deal activates if unmet</td></tr>
+<tr><td>Dec 17</td><td>Lutnick&#x27;s Senate Banking hearing</td><td>Confirmed</td></tr>
+<tr><td>Dec 17</td><td>Micron fiscal Q1 FY2027 earnings</td><td>Next memory-cycle data point</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment not attempted this run (TWS/venv unavailable in this environment; public/primary baseline completed). Two HuggingNews-sourced leads from this morning&#x27;s discovery feed were checked and found to be mischaracterized: (1) &quot;Anthropic delays its next Claude model citing safety concerns&quot; is not new — it is Dario Amodei&#x27;s November 30 essay (&quot;We Must Pace the Frontier, Part 2&quot;), recirculating roughly ten days later; the actual change is a 6+ week pretraining delay (November to January 2027) that Amodei explicitly states is not due to any safety/security incident. (2) &quot;China Vows Retaliation Over US Chip and AI Curbs in Defense Bill&quot; overstates the underlying facts — China&#x27;s Commerce and Foreign Ministries have voiced opposition, not announced specific countermeasures. The $45B figure for the Nscale-Anthropic deal and the Megaspeed/Taiwan-customer linkage in NVIDIA&#x27;s 10-Q are both reasonable inferences from context rather than confirmed primary-source facts; treat both as labeled.</p>
+
+<footer>
+Generated from <code>2026-12-10-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
