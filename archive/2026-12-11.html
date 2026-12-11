@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 11, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 11, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-11, 06:10 PT / 09:10 ET · Coverage: Public/primary baseline completed (public quotes, public news discovery, dedicated company sweeps, OpenRouter, Polymarket, Silicon Data). NVIDIA-related claims were checked against multiple independently-bylined outlets (BBC, Reuters, Axios, Yahoo Finance, The Hill) rather than the AI-curated HuggingNews feed, several of whose items this morning could not be corroborated — see Data Quality. Anthropic&#x27;s own risk-report post was read directly. IBKR wire enrichment not attempted this run.</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>NVIDIA stock has round-tripped almost exactly back to its pre-reinstatement level as Huang&#x27;s written statement to the House Intelligence Committee proposing new export-control measures failed to quiet bipartisan criticism, and the weakness has pulled Seoul and Taipei&#x27;s primary sessions down 4.7%–8.1% this morning.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>NVIDIA&#x27;s premarket price ($125.95) is back to within 0.3% of its November 20 close ($125.53) — the level immediately before the board&#x27;s November 23 reinstatement of Huang sent the stock up 31.5% in a single day.</strong> The intervening ~3-week round-trip (peak $165.05 on 11/23 → $125.95 now) reflects the accumulated weight of the governance saga rather than any single new disclosure today, but it is the cleanest single data point on how much of the reinstatement rally the market has given back.</li>
+<li><strong>Huang&#x27;s written statement to the House Intelligence Committee (closed-door hearing, December 10) proposed new export-control compliance measures, but lawmakers from both parties remained critical</strong> — consistent with the pattern since the December 1 House Foreign Affairs/China Select Committee interview and the December 3 Senate Banking hearing. No new formal board or regulatory action is confirmed as a result; this is incremental to the governance saga, not a new inflection point.</li>
+<li><strong>SK Hynix (-8.12%), Samsung (-5.89%), and TSMC (-4.74%) all fell sharply in today&#x27;s Seoul/Taipei primary sessions</strong>, tracking Wednesday&#x27;s US chip-sector weakness. <strong>P036 (Navier-Stokes independent verification) resolves NO/no-consensus</strong>, three days past its window, per its own pre-specified default.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> NVIDIA&#x27;s House Intelligence statement proposes new export controls; bipartisan criticism continues; stock is back to pre-reinstatement levels</h3>
+<p>Huang submitted a written statement to the House Intelligence Committee ahead of/around its December 10 closed-door hearing (previously flagged in this tracker&#x27;s December 10 &quot;Today&#x27;s Setup&quot; as a classified session with no public readout expected). Multiple independently-bylined outlets — BBC (&quot;Huang testimony angers US lawmakers despite vow to overhaul Nvidia&#x27;s chip sales&quot;), Axios (&quot;Jensen Huang unveils sweeping plan to combat Nvidia chip diversion&quot;), Reuters (&quot;US lawmakers blast Nvidia despite new move to fight chip smuggling&quot;), and Yahoo Finance (&quot;Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee&quot;) — converge on the same shape of story: Huang&#x27;s statement proposed new compliance/export-control measures, and lawmakers from both parties were not satisfied. None of these could be read in full (Google News RSS wrapper URLs did not resolve to article text), so the specific content of the proposed measures is not yet confirmed here; treat the &quot;sweeping&quot; framing as headline-level pending a primary-source read of the statement itself.</p>
+<p>Separately, NVIDIA&#x27;s stock has now given back almost the entirety of its reinstatement-driven rally. Per BeInCrypto/Cryptobriefing (citing the stock&#x27;s own closing prints), NVDA closed at $125.53 on November 20 (the day before the board&#x27;s reinstatement announcement), spiked 31.5% to $165.05 on November 23, and had slipped to $152.55 by November 30. Today&#x27;s premarket print of $125.95 (+0.30% implied from a ~$125.58 Wednesday close) is within 0.3% of that pre-reinstatement level — essentially a full round-trip in three weeks. This is a cumulative reading across the governance saga (Huang&#x27;s export-control testimony, the delayed 10-Q, the $118B guarantee disclosure, the $1 salary sanction, and now this week&#x27;s Senate Banking/House Intelligence sequence), not evidence that today specifically is the primary driver. <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5">BBC via Google News</a> · <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5">Reuters via Google News</a> · <a href="https://beincrypto.com/nvidia-stock-down-trump-huang-back/">BeInCrypto</a></p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> SK Hynix, Samsung, and TSMC sell off sharply in today&#x27;s primary sessions</h3>
+<p>SK Hynix closed -8.12% (1,165,000 KRW), Samsung -5.89% (175,900 KRW), and TSMC -4.74% (2,010 TWD) in their respective Seoul/Taipei sessions today, per direct exchange-sourced quote data. Korean financial media (Startup Fortune, bloomingbit) frame this as tracking Wednesday&#x27;s US chip-sector selloff. The exact magnitude and cause of that US move could not be independently confirmed from a bylined primary source within this run&#x27;s time budget (see Data Quality) — the only hard data point is the implied ~5.4% NVDA decline during Wednesday&#x27;s regular session (from a ~$132.82 implied Tuesday close to a ~$125.58 implied Wednesday close). Treat the Asia move as a real, quote-verified fact; treat the specific &quot;AI doubts plus Fed rate bets&quot; causal framing as plausible but unconfirmed by a primary source.</p>
+</div>
+<div class="card card-neutral">
+<h3><span class="tag tag-neutral">neutral</span> P036 (Navier-Stokes independent verification) resolves NO/no-consensus</h3>
+<p>This prediction&#x27;s 90-day window (opened 9/9, resolving 12/8) closed three days ago with no Clay Mathematics Institute statement and no clear mathematician consensus located. Per the prediction&#x27;s own pre-specified default, it resolves NO/no-resolution — not evidence the proof is wrong, but confirmation that Clay-adjacent claims adjudicate slowly (consistent with the 35% probability&#x27;s own rationale, which cited Perelman&#x27;s ~8-year Poincaré timeline). See Thesis/Prediction Deltas.</p>
+</div>
+<div class="card card-neutral">
+<h3><span class="tag tag-neutral">neutral</span> Anthropic updates its risk ratings: AI R&amp;D risk moves from &quot;low&quot; to &quot;uncertain&quot; on security grounds, not new capability</h3>
+<p>Anthropic published a dated update to its August 2026 Risk Report on December 10 (read directly, not via secondhand characterization). Catastrophic misalignment risk moved from &quot;very low&quot; (rated &quot;low&quot; out of precaution in August) to &quot;low but increased&quot;; the post states this is not based on any internal incident, attributing the shift to &quot;Model 7&quot; being substantially more capable, which makes confidence harder to establish. Automated AI R&amp;D risk moved from &quot;low&quot; to &quot;uncertain&quot; — explicitly not &quot;medium&quot; or &quot;high&quot; — with the stated reason being security (weight-exfiltration/misuse control), not that models have newly automated AI R&amp;D end-to-end. The post confirms the previously-noted pretraining delay to January 2027 and a new internal measure (a 14-day waiting period before using new frontier models for capabilities research). Secondhand coverage (Reuters, Forbes, Al Jazeera) characterized this as Amodei &quot;criticizing&quot; Huang and Zuckerberg by name; neither name appears in Anthropic&#x27;s own post, which only links to a separate Amodei essay not reviewed here — treat the tech-leader-criticism framing as media characterization, not confirmed primary-source content. Modest, two-sided evidence for the computational-abundance thesis&#x27;s safety-pacing axis; no probability changes. <a href="https://www.anthropic.com/news/risk-report-updates">Anthropic</a></p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Today, Dec 11, 11:59pm ET</td><td>Federal government funding lapse deadline</td><td>Whether a CR (with or without the NDAA&#x27;s AI-chip export-control provisions) passes before midnight; unresolved as of the most recent reporting found (through 12/9)</td><td>Export-control policy, ASML/TSM/NVDA; broad market risk if a lapse occurs</td></tr>
+<tr><td>~Feb 2027</td><td>Nscale&#x27;s financing deadline</td><td>Anthropic can terminate the ~$44.6B Monarch (WV) service-fee agreement if Nscale hasn&#x27;t closed its remaining ~$30B construction financing by then</td><td>Anthropic / CoreWeave / Nebius (sympathy)</td></tr>
+<tr><td>Dec 17</td><td>Lutnick&#x27;s Senate Banking hearing</td><td>Confirmed date</td><td>NVDA</td></tr>
+<tr><td>Dec 17</td><td>Micron fiscal Q1 FY2027 earnings</td><td>Next hard memory-cycle data point</td><td>MU</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td>NVDA · Nasdaq, premarket (09:01 ET)</td><td class="metric">$125.95</td><td class="green">+0.30%</td><td>Back to within 0.3% of its pre-reinstatement (11/20) close — see above</td></tr>
+<tr><td>Broadcom</td><td>AVGO · Nasdaq, premarket (09:01 ET)</td><td class="metric">$326.96</td><td class="green">+1.33%</td><td>No new company-specific news found</td></tr>
+<tr><td>TSMC ADR</td><td>TSM · NYSE, premarket (09:00 ET)</td><td class="metric">$323.20</td><td class="red">-0.33%</td><td></td></tr>
+<tr><td>TSMC (primary)</td><td>2330.TW · Taiwan, closed (13:30 CST)</td><td class="metric">2,010 TWD</td><td class="red">-4.74%</td><td>Tracking US chip-sector weakness — see above</td></tr>
+<tr><td>Microsoft</td><td>MSFT · Nasdaq, premarket (09:01 ET)</td><td class="metric">$438.57</td><td class="red">-0.69%</td><td></td></tr>
+<tr><td>Alphabet</td><td>GOOG · Nasdaq, premarket (09:01 ET)</td><td class="metric">$263.31</td><td class="red">-1.87%</td><td></td></tr>
+<tr><td>Meta</td><td>META · Nasdaq, premarket (09:01 ET)</td><td class="metric">$659.48</td><td class="green">+1.56%</td><td></td></tr>
+<tr><td>Amazon</td><td>AMZN · Nasdaq, premarket (09:01 ET)</td><td class="metric">$250.78</td><td class="green">+0.36%</td><td></td></tr>
+<tr><td>SK Hynix (primary)</td><td>000660.KS · Seoul, closed (15:30 KST)</td><td class="metric">1,165,000 KRW</td><td class="red">-8.12%</td><td>Steepest of today&#x27;s Asia AI-stack declines — see above</td></tr>
+<tr><td>Samsung (primary)</td><td>005930.KS · Seoul, closed (15:30 KST)</td><td class="metric">175,900 KRW</td><td class="red">-5.89%</td><td></td></tr>
+<tr><td>ASML (primary)</td><td>ASML.AS · Amsterdam, open (14:46 CET)</td><td class="metric">1,166 EUR</td><td class="red">-1.60%</td><td>NDAA export-control provisions remain pending in today&#x27;s funding-deadline negotiations</td></tr>
+<tr><td>Micron</td><td>MU · Nasdaq, premarket (09:00 ET)</td><td class="metric">$726.35</td><td class="green">+2.34%</td><td>Reports fiscal Q1 earnings December 17</td></tr>
+<tr><td>Arista Networks</td><td>ANET · NYSE, premarket (08:45 ET)</td><td class="metric">$188.50</td><td class="green">+0.23%</td><td></td></tr>
+<tr><td>Palantir</td><td>PLTR · Nasdaq, premarket (09:01 ET)</td><td class="metric">$178.32</td><td class="red">-1.41%</td><td></td></tr>
+<tr><td>CoreWeave</td><td>CRWV · Nasdaq, premarket (09:01 ET)</td><td class="metric">$44.60</td><td class="green">+1.53%</td><td></td></tr>
+<tr><td>Nebius</td><td>NBIS · Nasdaq, premarket (09:01 ET)</td><td class="metric">$91.50</td><td class="green">+1.41%</td><td>OpenRouter-channel volume -29.9% WoW this week — channel activity, not cloud revenue (see below)</td></tr>
+</tbody>
+</table>
+<p><strong>Silicon Data GPU rental benchmarks (Dec 10 print):</strong> H100 $3.19/GPU-hr (1W -0.6%, 4W +4.2%); B200 $7.68/GPU-hr (1W flat, 4W +10.2%); B300 $9.03/GPU-hr — a new 30-day high, breaking the flat-to-down pattern logged the prior two days (1W +3.7%, 4W +17.7%). Forward curve: only the H100 tab populated (1-month implied forward $3.18/GPU-hr, 6-month $3.07/GPU-hr — a flatter curve than Dec 10&#x27;s read). <strong>Polymarket (Dec 11 read):</strong> H100 Dec-2026 contract — Ornn index $2.92/GPU-hr (-3.6% past week, down from Dec 10&#x27;s $3.08 read); PIRP (projected end-of-December price) $2.90, middle-50% range $2.82-$2.99; contract volume ~$3.93M. Still no B200 or B300 contract located. The Ornn index&#x27;s -3.6% weekly pullback is a real, if modest, incremental data point alongside this morning&#x27;s broader AI-stack weakness — not large enough on its own to update the compute-demand thesis.</p>
+<p><strong>OpenRouter (Nebius vs. peers, Dec 10 complete day):</strong> Collection completed cleanly (0 gaps). Nebius&#x27;s own volume fell -29.9% week-over-week against its own prior seven-day average (28-day average still up sharply, +757.1%, reflecting the low base this series started from in November). DeepSeek -71.7% WoW is the largest single move in the panel. These are OpenRouter-channel token volumes only, not Nebius cloud revenue or utilization; no causal driver identified, and no probability changes follow from this alone.</p>
+<p>No new OpenAI revenue disclosure since the December 3-4 reporting of a ~$50B annualized run rate, flat versus September.</p>
+<p><strong>Ramp weekly API spending index through 2026-12-04</strong></p>
+<img alt="Ramp weekly API spending index through 2026-12-04" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTEyLTA0IiBkYXRhLW9wZW5haS1zaGFyZT0iMzQuMiUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIERlYyA0LCAyMDI2LCB0b3RhbCBzcGVuZGluZyB3YXMgNDU1LjIgaW5kZXggcG9pbnRzIGFuZCBPcGVuQUkgc3BlbmRpbmcgd2FzIDE1NS43LjwvZGVzYz4KPHJlY3Qgd2lkdGg9Ijc2MCIgaGVpZ2h0PSIzMjIiIHJ4PSIxMCIgZmlsbD0iIzEzMTgyMiIvPgo8ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIj4KPHRleHQgeD0iMjQiIHk9IjI5IiBmb250LXNpemU9IjIxIiBmaWxsPSIjZTZlOWVmIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RleHQ+Cjx0ZXh0IHg9IjI0IiB5PSI1MSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SW5kZXgsIHdlZWsgZW5kaW5nIEphbiA5LCAyMDI2IHRvdGFsID0gMTAwPC90ZXh0Pgo8dGV4dCB4PSI3MzYiIHk9IjUxIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5UaHJvdWdoIERlYyA0LCAyMDI2PC90ZXh0Pgo8bGluZSB4MT0iNTMiIHgyPSI3NSIgeTE9IjcwIiB5Mj0iNzAiIHN0cm9rZT0iIzc3YjZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+Cjx0ZXh0IHg9IjgxIiB5PSI3NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+QWxsIHByb3ZpZGVyczwvdGV4dD4KPGxpbmUgeDE9IjE2NiIgeDI9IjE4OCIgeTE9IjcwIiB5Mj0iNzAiIHN0cm9rZT0iIzVlZTJiNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz4KPHRleHQgeD0iMTk0IiB5PSI3NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+T3BlbkFJPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIyODIuMDAiIHkyPSIyODIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMjg2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4wPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIyNDIuMDAiIHkyPSIyNDIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMjQ2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4xMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjIwMi4wMCIgeTI9IjIwMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyMDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjIwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMTYyLjAwIiB5Mj0iMTYyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjE2Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MzAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxMjIuMDAiIHkyPSIxMjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTI2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj40MDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjgyLjAwIiB5Mj0iODIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjUwMDwvdGV4dD4KPHRleHQgeD0iNTIuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SmFuIDk8L3RleHQ+Cjx0ZXh0IHg9IjIyMi41NSIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5BcHIgMzwvdGV4dD4KPHRleHQgeD0iMzkzLjExIiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkp1biAyNjwvdGV4dD4KPHRleHQgeD0iNTQ5LjQ1IiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPlNlcCAxMTwvdGV4dD4KPHRleHQgeD0iNzIwLjAwIiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkRlYyA0PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjQyLjAwIEw2Ni4yMSwyMzcuODggTDgwLjQzLDIzNC4yNSBMOTQuNjQsMjI3LjI1IEwxMDguODUsMjIzLjMxIEwxMjMuMDYsMjA3LjQyIEwxMzcuMjgsMjAzLjk3IEwxNTEuNDksMTg2Ljg5IEwxNjUuNzAsMTgyLjM0IEwxNzkuOTEsMTgyLjU3IEwxOTQuMTMsMTkxLjU0IEwyMDguMzQsMjAwLjc0IEwyMjIuNTUsMTk4Ljg5IEwyMzYuNzcsMTk4LjUxIEwyNTAuOTgsMTk0LjU4IEwyNjUuMTksMTg3Ljc1IEwyNzkuNDAsMTc4Ljk2IEwyOTMuNjIsMTc1Ljc4IEwzMDcuODMsMTYyLjA1IEwzMjIuMDQsMTYzLjEyIEwzMzYuMjYsMTY5Ljk1IEwzNTAuNDcsMTcyLjIxIEwzNjQuNjgsMTY3LjEwIEwzNzguODksMTcyLjk2IEwzOTMuMTEsMTY3LjI1IEw0MDcuMzIsMTcwLjgyIEw0MjEuNTMsMTQ2LjIzIEw0MzUuNzQsMTI5LjU3IEw0NDkuOTYsMTIxLjQ5IEw0NjQuMTcsMTA4LjQ1IEw0NzguMzgsMTE3LjU3IEw0OTIuNjAsMTE4LjQ3IEw1MDYuODEsMTIxLjg4IEw1MjEuMDIsMTI2LjkyIEw1MzUuMjMsMTI1LjgzIEw1NDkuNDUsMTMwLjg4IEw1NjMuNjYsMTA5LjgxIEw1NzcuODcsMTE0LjY3IEw1OTIuMDksMTIzLjY0IEw2MDYuMzAsMTIzLjYwIEw2MjAuNTEsMTI1LjQxIEw2MzQuNzIsMTI0LjA3IEw2NDguOTQsMTA0LjM2IEw2NjMuMTUsMTA0LjM2IEw2NzcuMzYsMTEyLjIwIEw2OTEuNTcsMTAwLjU5IEw3MDUuNzksMTIyLjUzIEw3MjAuMDAsOTkuOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3YjZmZiIgc3Ryb2tlLXdpZHRoPSIyLjgiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iOTkuOTIiIHI9IjMuNSIgZmlsbD0iIzc3YjZmZiIvPgo8dGV4dCB4PSI3MjciIHk9IjEwMy45MiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+NDU1LjI8L3RleHQ+CjxwYXRoIGQ9Ik01Mi4wMCwyNjQuNzkgTDY2LjIxLDI2Mi44NiBMODAuNDMsMjYxLjQ3IEw5NC42NCwyNTguOTMgTDEwOC44NSwyNTcuOTUgTDEyMy4wNiwyNTguMjQgTDEzNy4yOCwyNTcuMjEgTDE1MS40OSwyNTcuOTAgTDE2NS43MCwyNTcuOTkgTDE3OS45MSwyNTUuMjQgTDE5NC4xMywyNTUuMjMgTDIwOC4zNCwyNTcuODEgTDIyMi41NSwyNTcuNDAgTDIzNi43NywyNTguMjEgTDI1MC45OCwyNTcuMzcgTDI2NS4xOSwyNTUuODIgTDI3OS40MCwyNDkuNjMgTDI5My42MiwyNTAuMDkgTDMwNy44MywyNDYuMTMgTDMyMi4wNCwyNDQuNjIgTDMzNi4yNiwyNDYuNzYgTDM1MC40NywyNDguNTQgTDM2NC42OCwyNDYuNDggTDM3OC44OSwyNDUuNzcgTDM5My4xMSwyNDMuMjYgTDQwNy4zMiwyNDguOTEgTDQyMS41MywyMzkuMjMgTDQzNS43NCwyMjMuNzQgTDQ0OS45NiwyMjEuMjUgTDQ2NC4xNywyMjUuNzUgTDQ3OC4zOCwyMjguNTQgTDQ5Mi42MCwyMjguNDUgTDUwNi44MSwyMjkuMzAgTDUyMS4wMiwyMzMuMjkgTDUzNS4yMywyMzIuNzQgTDU0OS40NSwyMjIuMzkgTDU2My42NiwyMDYuNTcgTDU3Ny44NywyMDkuOTQgTDU5Mi4wOSwyMTYuNDUgTDYwNi4zMCwyMjAuMDEgTDYyMC41MSwyMjIuMzUgTDYzNC43MiwyMjEuMDAgTDY0OC45NCwyMTAuMDAgTDY2My4xNSwyMDYuMTUgTDY3Ny4zNiwyMjEuMzggTDY5MS41NywyMTMuODkgTDcwNS43OSwyMjUuMzEgTDcyMC4wMCwyMTkuNzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVlZTJiNSIgc3Ryb2tlLXdpZHRoPSIyLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8Y2lyY2xlIGN4PSI3MjAiIGN5PSIyMTkuNzQiIHI9IjMuNSIgZmlsbD0iIzVlZTJiNSIvPgo8dGV4dCB4PSI3MjciIHk9IjIyMy43NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+MTU1Ljc8L3RleHQ+CjwvZz48L3N2Zz4=" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-12-04. OpenAI accounted for 34.2% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li><strong>P036 resolves NO/no-resolution</strong> — the 90-day window for independent verification of OpenAI&#x27;s Navier-Stokes claim closed 12/8 with no Clay Mathematics Institute statement or clear mathematician consensus; resolved per its own pre-specified default.</li>
+<li>No change to the computational-abundance thesis&#x27;s 40/35/25 demand-regime weights. Anthropic&#x27;s December 10 risk-report update (AI R&amp;D risk &quot;low&quot; → &quot;uncertain,&quot; security-driven) logged as a modest, two-sided note on the safety-pacing axis; no probability changes.</li>
+<li>No change to P056/P057 (both already resolved/held) or other active NVDA governance predictions from today&#x27;s House Intelligence development alone — it is incremental to an already-priced-in saga, not a new trigger.</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>Today, Dec 11, 11:59pm ET</td><td>Government funding deadline</td><td>Resolves whether a lapse occurs and whether NDAA export-control provisions ride along</td></tr>
+<tr><td>~Feb 2027</td><td>Nscale financing deadline</td><td>Anthropic&#x27;s termination right on the Monarch (WV) deal activates if unmet</td></tr>
+<tr><td>Dec 17</td><td>Lutnick&#x27;s Senate Banking hearing</td><td>Confirmed</td></tr>
+<tr><td>Dec 17</td><td>Micron fiscal Q1 FY2027 earnings</td><td>Next memory-cycle data point</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>Several items in this morning&#x27;s HuggingNews discovery feed could not be corroborated and are excluded from this brief: a quoted &quot;counterintelligence catastrophe&quot; characterization (sourced on the HuggingNews page only to a single unattributed X post, no outlet named); a claimed House Intelligence Chair Crawford quote (sourced to one tweet, no transcript); a claimed DOJ superseding indictment tied to Huang&#x27;s testimony (sourced to a patchwork of unrelated X posts, &quot;admits&quot; was HuggingNews&#x27;s own framing); a specific &quot;S&amp;P 500 closed 9.9% below record high, tech sector enters bear market&quot; statistic (a tweet compilation with internally inconsistent timestamps and no index-level source); and a claimed Nscale denial of selling its West Virginia campus (the most traceable of the batch — it names the Financial Times and includes a verbatim-styled company denial — but the FT article itself could not be located or read, and the HuggingNews page&#x27;s own timestamp was internally inconsistent with its content). None of these are used above. The Google News RSS wrapper URLs for BBC/Reuters/Axios/Yahoo Finance/The Hill could not be fetched as full article text (they resolve to a JavaScript shell rather than the article), so this brief relies on those outlets&#x27; headlines plus corroborating independent reporting rather than full-text verification of each one; a direct read of Huang&#x27;s written statement to the House Intelligence Committee is still outstanding. IBKR wire enrichment not attempted this run (public/primary baseline completed).</p>
+
+<footer>
+Generated from <code>2026-12-11-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
