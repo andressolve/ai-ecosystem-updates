@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 14, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 14, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-14, 06:40 PT / 09:40 ET · Coverage: Public/primary baseline completed (public quotes, public news discovery, dedicated company sweeps, OpenRouter, Polymarket, Silicon Data). IBKR wire enrichment attempted and unavailable (no venv/TWS in this environment) — public/primary baseline only. Information cutoff is the prior report&#x27;s December 11, 2026 ~06:10 PT publication; there was no report Friday 12/12 or over the weekend (scheduled job runs weekdays only).</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>A sell-side analyst, a public-market bond issuer, and two private-equity investors all priced neocloud/AI-financing risk down in the same 24-48 hour window: Evercore cut its NVIDIA price target to $151 citing named Nscale/Firmus financing failures, TeraWulf is marketing a ~$5B bond that would exceed its own market cap, and Blackstone/Coatue walked away from leading Lambda&#x27;s pre-IPO round.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>Evercore ISI cut its NVIDIA price target to $151 from $184 (12/14), the most granular neocloud-financing markdown logged this cycle</strong> — it names Nscale&#x27;s unfinanced 1.37GW project and Firmus&#x27;s stalled build (after a failed IPO) and cuts modeled 2028 neocloud revenue to $64B from $177B. This lands alongside two other financing-fragility data points from the same window: TeraWulf reportedly marketing a ~$5B bond for its Anthropic-leased Kentucky campus (exceeding TeraWulf&#x27;s own ~$4.6B market cap), and Blackstone/Coatue exiting Lambda&#x27;s pre-IPO funding round. None is independently verified beyond secondary sourcing except Evercore&#x27;s note; together they&#x27;re the clearest same-week cluster of financing-risk repricing since the October CoreWeave/Oracle CDS widening.</li>
+<li><strong>NVDA premarket is essentially flat ($127.40, -0.10%)</strong> — today&#x27;s financing-risk news has not (yet) moved the stock materially; seven banks are reported to have cut NVDA targets in the week ending 12/14.</li>
+<li><strong>Polymarket&#x27;s Ornn H100 index fell -7.8% on the week to $2.73/GPU-hour</strong> (steeper than the -3.6% logged 12/11), and the platform now has live B200/B300 December-2026 contracts that did not exist as of the last check. Silicon Data&#x27;s own neo-cloud indices show a different pattern over the same week — a reminder these are separate benchmarks, not confirmations of each other.</li>
+<li>No change to the computational-abundance thesis&#x27;s 40/35/25 demand-regime weights.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-bear">
+<h3><span class="tag tag-bear">bear</span> Evercore cuts NVIDIA to $151 on a named-counterparty neocloud markdown; TeraWulf and Blackstone/Coatue add two more financing-fragility data points</h3>
+<p>Evercore ISI analyst cut NVIDIA&#x27;s price target to $151 from $184 on December 14 (In Line/Hold rating maintained), cutting 2028 revenue estimates 12% to roughly $815B and EPS 15% to $19. The stated driver is financing risk at NVIDIA&#x27;s neocloud customers specifically — Evercore now models 2028 neocloud revenue at $64B, down from $177B previously, and names two specific projects: Nscale&#x27;s unfinanced 1.37GW buildout (the same Anthropic-linked West Virginia financing gap logged in the December 10 report) and Firmus&#x27;s delayed project following a failed IPO. This is a sharper, named-counterparty version of the &quot;financing is tight&quot; theme tracked informally as sub-thesis #5 all cycle — most of today&#x27;s AI-infrastructure analyst downgrades (Coinotag counts seven banks cutting NVDA targets in the week ending 12/14) cite the same general concern, but Evercore&#x27;s note is unusually specific about which projects are driving the markdown. <a href="https://finance.yahoo.com/markets/stocks/articles/evercore-lowers-nvidia-price-target-105753913.html">Yahoo Finance/Evercore note coverage</a> · <a href="https://www.tipranks.com/news/nvidia-price-target-cut-to-151-by-top-rated-analyst-on-neocloud-funding-risks">TipRanks</a></p>
+<p>Separately, TeraWulf is reportedly marketing a roughly $5B high-yield bond (up from the ~$3.5B figure logged in this tracker in August) to finance its 401MW, Anthropic-leased data center campus in Hawesville, Kentucky — a raise larger than TeraWulf&#x27;s own ~$4.6B market capitalization. Reporting (FT, via multiple secondary outlets; Reuters said it could not independently verify) says Google&#x27;s rent guarantee to Anthropic only activates once the campus&#x27;s last data hall is operational, and the structure assumes Anthropic achieves an investment-grade rating. This is the same underlying mechanism (crypto-miner-turned-datacenter-landlord debt funding an Anthropic-anchored site) logged repeatedly since August, now at a larger disclosed size. <a href="https://dealroom.co/news/178900-terawulf-plans-5b-bond-for-anthropic-site-backed-by-google-rent-guarante/">Coverage roundup via dealroom.co</a></p>
+<p>Third, The Information reported (originally 12/8, resurfacing in today&#x27;s discovery feed) that Blackstone and Coatue have walked away from leading Lambda&#x27;s up-to-$4B pre-IPO funding round at a $14.5B pre-money valuation, reportedly reflecting wider neocloud-financing uncertainty as sector IPOs stall. This is a different Lambda exposure than the $34.9B Anthropic services contract (which became terminable on a site-lease slip, logged November 18) — the same counterparty is now showing stress on both its customer-contract and its own equity-financing legs. <a href="https://dealroom.co/news/180084-blackstone-and-coatue-walk-away-from-lambda-s-4b-pre-ipo-round/">Coverage via dealroom.co</a></p>
+<p>None of the three moves an existing prediction probability; logged together to the Disconfirming Evidence Tracker (sub-thesis #5, informal) in <code>theses/computational-abundance.md</code>.</p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Bipartisan Senate pressure on Lutnick over NVIDIA export licenses continues ahead of the December 17 hearing</h3>
+<p>Multiple outlets (Washington Post, Boston Globe, the Inquirer — all dated 12/6-12/14) report continued, bipartisan Senate criticism of Commerce Secretary Howard Lutnick&#x27;s handling of NVIDIA chip-export enforcement, with some senators reportedly floating moving export-control authority away from Commerce entirely. This is a continuation of the governance/export-control saga tracked since mid-November (SEC civil probe, Singapore revenue-reporting change, the Megaspeed smuggling case) rather than a new escalation — no new formal action confirmed today. Lutnick is scheduled to testify before the Senate Banking Committee December 17 (previously confirmed; unchanged). <a href="https://www.bostonglobe.com/2026/12/06/nation/gop-lutnick-china-chip-exports/">Boston Globe</a></p>
+</div>
+<div class="card card-neutral">
+<h3><span class="tag tag-neutral">neutral</span> Anthropic&#x27;s first post-IPO lockup tranche opens tomorrow (December 15)</h3>
+<p>Reported ~300-315M shares (sources disagree on the exact count) become sellable at 6:00am ET December 15 — the first real-world test of post-IPO selling demand from early investors/employees, distinct from the IPO order book itself. Holders above a 0.5% stake remain under the full 365-day lockup; smaller holders clear after 180 days. Separately, Citigroup set an $185 price target on Anthropic (the highest among its IPO underwriters) while secondary coverage reported Anthropic shares falling into the lockup date. Logged as a watch item, not yet a thesis-level data point — the exact lockup schedule is sourced to secondary crypto/finance blogs rather than the 424B4 prospectus directly in this run. See the new changelog entry in <code>watchlist/tier3/anthropic.md</code>.</p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Tomorrow, Dec 15, 6:00am ET</td><td>Anthropic&#x27;s first post-IPO lockup tranche opens</td><td>Whether early investors/employees sell meaningfully into it</td><td>ANT (Tier 3); AI-lab-equity demand read</td></tr>
+<tr><td>Dec 17</td><td>Lutnick&#x27;s Senate Banking hearing</td><td>Confirmed; any new enforcement action or export-control rule change</td><td>NVDA governance/export-policy</td></tr>
+<tr><td>Dec 17</td><td>Micron fiscal Q1 FY2027 earnings</td><td>Next hard memory-cycle data point</td><td>MU, SK Hynix/Samsung (sympathy)</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td>NVDA · Nasdaq, premarket (09:02 ET)</td><td class="metric">$127.40</td><td class="red">-0.10%</td><td>Evercore cuts PT to $151 citing neocloud financing — see above</td></tr>
+<tr><td>Broadcom</td><td>AVGO · Nasdaq, premarket (09:02 ET)</td><td class="metric">$351.60</td><td class="green">+0.23%</td><td>No new company-specific news found</td></tr>
+<tr><td>TSMC ADR</td><td>TSM · NYSE, premarket (09:02 ET)</td><td class="metric">$331.49</td><td class="green">+0.16%</td><td></td></tr>
+<tr><td>TSMC (primary)</td><td>2330.TW · Taiwan, closed (13:30 CST)</td><td class="metric">2,050 TWD</td><td class="green">+1.99%</td><td>November revenue (NT$561.91B, +63.5% YoY) already reported 12/10, no new catalyst found for today&#x27;s move</td></tr>
+<tr><td>Microsoft</td><td>MSFT · Nasdaq, premarket (09:02 ET)</td><td class="metric">$439.13</td><td class="red">-0.18%</td><td></td></tr>
+<tr><td>Alphabet</td><td>GOOG · Nasdaq, premarket (09:02 ET)</td><td class="metric">$265.91</td><td class="green">+0.42%</td><td></td></tr>
+<tr><td>Meta</td><td>META · Nasdaq, premarket (09:02 ET)</td><td class="metric">$684.30</td><td class="red">-0.44%</td><td></td></tr>
+<tr><td>Amazon</td><td>AMZN · Nasdaq, premarket (09:02 ET)</td><td class="metric">$253.25</td><td class="green">+0.34%</td><td></td></tr>
+<tr><td>SK Hynix (primary)</td><td>000660.KS · Seoul, closed (15:30 KST)</td><td class="metric">1,191,000 KRW</td><td class="green">+2.23%</td><td>No catalyst found for today&#x27;s move</td></tr>
+<tr><td>Samsung (primary)</td><td>005930.KS · Seoul, closed (15:30 KST)</td><td class="metric">175,500 KRW</td><td class="red">-0.23%</td><td></td></tr>
+<tr><td>ASML (primary)</td><td>ASML.AS · Amsterdam, open (14:47 CET)</td><td class="metric">1,222 EUR</td><td class="green">+0.56%</td><td></td></tr>
+<tr><td>Micron</td><td>MU · Nasdaq, premarket (09:02 ET)</td><td class="metric">$768.40</td><td class="green">+1.54%</td><td>Reports fiscal Q1 earnings December 17</td></tr>
+<tr><td>Arista Networks</td><td>ANET · NYSE, premarket (09:01 ET)</td><td class="metric">$190.01</td><td class="green">+0.24%</td><td></td></tr>
+<tr><td>Palantir</td><td>PLTR · Nasdaq, premarket (09:02 ET)</td><td class="metric">$179.71</td><td class="red">-0.07%</td><td></td></tr>
+<tr><td>CoreWeave</td><td>CRWV · Nasdaq, premarket (09:02 ET)</td><td class="metric">$40.60</td><td class="red">-0.37%</td><td></td></tr>
+<tr><td>Nebius</td><td>NBIS · Nasdaq, premarket (09:02 ET)</td><td class="metric">$83.71</td><td class="red">-0.69%</td><td>OpenRouter-channel volume -1.3% WoW (near flat) — channel activity, not cloud revenue (see below)</td></tr>
+</tbody>
+</table>
+<p><strong>Silicon Data GPU rental benchmarks (Dec 13 print):</strong> H100 $3.19/GPU-hr (1W flat, 4W +2.9%); B200 $7.50/GPU-hr (1W -2.0%, 4W +9.2%); B300 $8.98/GPU-hr (1W +4.3%, 4W +17.1%, continuing recent highs). Forward curve unavailable this run (404 on the forward-curve URL). Full detail: <code>research/2026/2026-12-14-silicon-data-rentals.md</code>.</p>
+<p><strong>Polymarket (Dec 14 read):</strong> H100 Dec-2026 contract — Ornn index $2.73/GPU-hr (-7.8% past week, steeper than 12/11&#x27;s -3.6%); PIRP (end-of-December projection) $2.88, middle-50% range $2.81-$2.96; contract volume ~$4.29M. <strong>New this run:</strong> live B200 ($8.46 Ornn index, -2.4% wk; PIRP $8.56, range $8.35-$8.75; volume ~$4.18M) and B300 ($10.59 Ornn index, +0.3% wk; PIRP $10.69, range $10.34-$10.99; volume ~$2.12M) December-2026 contracts now exist — neither was found as of the 12/11 check. Full detail: <code>research/2026/2026-12-14-polymarket-compute-curve.md</code>.</p>
+<p><strong>OpenRouter (Nebius vs. peers, Dec 13 complete day):</strong> Collection completed cleanly (0 gaps). Nebius&#x27;s own volume is essentially flat week-over-week (-1.3%), a sharp deceleration from the -29.9% WoW decline logged 12/11 — the prior week&#x27;s drop didn&#x27;t continue, but hasn&#x27;t reversed either. 28-day average still shows +726.6% against the low November base (mechanical, not ongoing acceleration). No causal driver identified. Full detail: <code>research/2026/2026-12-14-openrouter-observation.md</code>.</p>
+<p>No new OpenAI revenue disclosure since the December 3 reporting of a ~$50B annualized run rate, roughly flat versus September and below OpenAI&#x27;s internal Q4 outlook.</p>
+<p><strong>Ramp weekly API spending index through 2026-12-04</strong></p>
+<img alt="Ramp weekly API spending index through 2026-12-04" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTEyLTA0IiBkYXRhLW9wZW5haS1zaGFyZT0iMzQuMiUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIERlYyA0LCAyMDI2LCB0b3RhbCBzcGVuZGluZyB3YXMgNDU1LjIgaW5kZXggcG9pbnRzIGFuZCBPcGVuQUkgc3BlbmRpbmcgd2FzIDE1NS43LjwvZGVzYz4KPHJlY3Qgd2lkdGg9Ijc2MCIgaGVpZ2h0PSIzMjIiIHJ4PSIxMCIgZmlsbD0iIzEzMTgyMiIvPgo8ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIj4KPHRleHQgeD0iMjQiIHk9IjI5IiBmb250LXNpemU9IjIxIiBmaWxsPSIjZTZlOWVmIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RleHQ+Cjx0ZXh0IHg9IjI0IiB5PSI1MSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SW5kZXgsIHdlZWsgZW5kaW5nIEphbiA5LCAyMDI2IHRvdGFsID0gMTAwPC90ZXh0Pgo8dGV4dCB4PSI3MzYiIHk9IjUxIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5UaHJvdWdoIERlYyA0LCAyMDI2PC90ZXh0Pgo8bGluZSB4MT0iNTMiIHgyPSI3NSIgeTE9IjcwIiB5Mj0iNzAiIHN0cm9rZT0iIzc3YjZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+Cjx0ZXh0IHg9IjgxIiB5PSI3NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+QWxsIHByb3ZpZGVyczwvdGV4dD4KPGxpbmUgeDE9IjE2NiIgeDI9IjE4OCIgeTE9IjcwIiB5Mj0iNzAiIHN0cm9rZT0iIzVlZTJiNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz4KPHRleHQgeD0iMTk0IiB5PSI3NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+T3BlbkFJPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIyODIuMDAiIHkyPSIyODIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMjg2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4wPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIyNDIuMDAiIHkyPSIyNDIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMjQ2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4xMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjIwMi4wMCIgeTI9IjIwMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyMDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjIwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMTYyLjAwIiB5Mj0iMTYyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjE2Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MzAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxMjIuMDAiIHkyPSIxMjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTI2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj40MDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjgyLjAwIiB5Mj0iODIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjUwMDwvdGV4dD4KPHRleHQgeD0iNTIuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SmFuIDk8L3RleHQ+Cjx0ZXh0IHg9IjIyMi41NSIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5BcHIgMzwvdGV4dD4KPHRleHQgeD0iMzkzLjExIiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkp1biAyNjwvdGV4dD4KPHRleHQgeD0iNTQ5LjQ1IiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPlNlcCAxMTwvdGV4dD4KPHRleHQgeD0iNzIwLjAwIiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkRlYyA0PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjQyLjAwIEw2Ni4yMSwyMzcuODggTDgwLjQzLDIzNC4yNSBMOTQuNjQsMjI3LjI1IEwxMDguODUsMjIzLjMxIEwxMjMuMDYsMjA3LjQyIEwxMzcuMjgsMjAzLjk3IEwxNTEuNDksMTg2Ljg5IEwxNjUuNzAsMTgyLjM0IEwxNzkuOTEsMTgyLjU3IEwxOTQuMTMsMTkxLjU0IEwyMDguMzQsMjAwLjc0IEwyMjIuNTUsMTk4Ljg5IEwyMzYuNzcsMTk4LjUxIEwyNTAuOTgsMTk0LjU4IEwyNjUuMTksMTg3Ljc1IEwyNzkuNDAsMTc4Ljk2IEwyOTMuNjIsMTc1Ljc4IEwzMDcuODMsMTYyLjA1IEwzMjIuMDQsMTYzLjEyIEwzMzYuMjYsMTY5Ljk1IEwzNTAuNDcsMTcyLjIxIEwzNjQuNjgsMTY3LjEwIEwzNzguODksMTcyLjk2IEwzOTMuMTEsMTY3LjI1IEw0MDcuMzIsMTcwLjgyIEw0MjEuNTMsMTQ2LjIzIEw0MzUuNzQsMTI5LjU3IEw0NDkuOTYsMTIxLjQ5IEw0NjQuMTcsMTA4LjQ1IEw0NzguMzgsMTE3LjU3IEw0OTIuNjAsMTE4LjQ3IEw1MDYuODEsMTIxLjg4IEw1MjEuMDIsMTI2LjkyIEw1MzUuMjMsMTI1LjgzIEw1NDkuNDUsMTMwLjg4IEw1NjMuNjYsMTA5LjgxIEw1NzcuODcsMTE0LjY3IEw1OTIuMDksMTIzLjY0IEw2MDYuMzAsMTIzLjYwIEw2MjAuNTEsMTI1LjQxIEw2MzQuNzIsMTI0LjA3IEw2NDguOTQsMTA0LjM2IEw2NjMuMTUsMTA0LjM2IEw2NzcuMzYsMTEyLjIwIEw2OTEuNTcsMTAwLjU5IEw3MDUuNzksMTIyLjUzIEw3MjAuMDAsOTkuOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3YjZmZiIgc3Ryb2tlLXdpZHRoPSIyLjgiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iOTkuOTIiIHI9IjMuNSIgZmlsbD0iIzc3YjZmZiIvPgo8dGV4dCB4PSI3MjciIHk9IjEwMy45MiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+NDU1LjI8L3RleHQ+CjxwYXRoIGQ9Ik01Mi4wMCwyNjQuNzkgTDY2LjIxLDI2Mi44NiBMODAuNDMsMjYxLjQ3IEw5NC42NCwyNTguOTMgTDEwOC44NSwyNTcuOTUgTDEyMy4wNiwyNTguMjQgTDEzNy4yOCwyNTcuMjEgTDE1MS40OSwyNTcuOTAgTDE2NS43MCwyNTcuOTkgTDE3OS45MSwyNTUuMjQgTDE5NC4xMywyNTUuMjMgTDIwOC4zNCwyNTcuODEgTDIyMi41NSwyNTcuNDAgTDIzNi43NywyNTguMjEgTDI1MC45OCwyNTcuMzcgTDI2NS4xOSwyNTUuODIgTDI3OS40MCwyNDkuNjMgTDI5My42MiwyNTAuMDkgTDMwNy44MywyNDYuMTMgTDMyMi4wNCwyNDQuNjIgTDMzNi4yNiwyNDYuNzYgTDM1MC40NywyNDguNTQgTDM2NC42OCwyNDYuNDggTDM3OC44OSwyNDUuNzcgTDM5My4xMSwyNDMuMjYgTDQwNy4zMiwyNDguOTEgTDQyMS41MywyMzkuMjMgTDQzNS43NCwyMjMuNzQgTDQ0OS45NiwyMjEuMjUgTDQ2NC4xNywyMjUuNzUgTDQ3OC4zOCwyMjguNTQgTDQ5Mi42MCwyMjguNDUgTDUwNi44MSwyMjkuMzAgTDUyMS4wMiwyMzMuMjkgTDUzNS4yMywyMzIuNzQgTDU0OS40NSwyMjIuMzkgTDU2My42NiwyMDYuNTcgTDU3Ny44NywyMDkuOTQgTDU5Mi4wOSwyMTYuNDUgTDYwNi4zMCwyMjAuMDEgTDYyMC41MSwyMjIuMzUgTDYzNC43MiwyMjEuMDAgTDY0OC45NCwyMTAuMDAgTDY2My4xNSwyMDYuMTUgTDY3Ny4zNiwyMjEuMzggTDY5MS41NywyMTMuODkgTDcwNS43OSwyMjUuMzEgTDcyMC4wMCwyMTkuNzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVlZTJiNSIgc3Ryb2tlLXdpZHRoPSIyLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8Y2lyY2xlIGN4PSI3MjAiIGN5PSIyMTkuNzQiIHI9IjMuNSIgZmlsbD0iIzVlZTJiNSIvPgo8dGV4dCB4PSI3MjciIHk9IjIyMy43NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2U2ZTllZiI+MTU1Ljc8L3RleHQ+CjwvZz48L3N2Zz4=" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-12-04. OpenAI accounted for 34.2% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li>No change to the computational-abundance thesis&#x27;s 40/35/25 demand-regime weights. Today&#x27;s financing-fragility cluster (Evercore/TeraWulf/Lambda) logged to the Disconfirming Evidence Tracker (sub-thesis #5, informal) — see <code>theses/computational-abundance.md</code>.</li>
+<li>No existing prediction resolved or re-probabilitied today. Lutnick&#x27;s December 17 Senate hearing and Micron&#x27;s December 17 earnings remain the next hard decision points (see Today&#x27;s Setup).</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>Tomorrow, Dec 15, 6:00am ET</td><td>Anthropic&#x27;s first post-IPO lockup tranche opens</td><td>Early-investor/employee selling behavior</td></tr>
+<tr><td>Dec 17</td><td>Lutnick&#x27;s Senate Banking hearing</td><td>Confirmed</td></tr>
+<tr><td>Dec 17</td><td>Micron fiscal Q1 FY2027 earnings</td><td>Next memory-cycle data point</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment unavailable this run (no venv/TWS in this environment); public/primary baseline completed. The $232B &quot;AI companies borrow using chips as collateral&quot; and &quot;H3C halves Nvidia credit guarantee to $1B&quot; items in today&#x27;s HuggingNews discovery feed could not be corroborated by any independent primary or secondary source in this run and are excluded above — treat as unconfirmed leads, not facts. TeraWulf&#x27;s exact bond size (reports range $3.5B-$5.25B across sources) is unsettled; Reuters said it could not independently verify the FT report. Samsung&#x27;s HBM4E &quot;March 2027 mass production&quot; framing (today&#x27;s HuggingNews feed) could not be confirmed to that specific month from any source found — broader 2027 timing for Rubin Ultra-linked HBM4E is corroborated, but not the specific month.</p>
+
+<footer>
+Generated from <code>2026-12-14-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
