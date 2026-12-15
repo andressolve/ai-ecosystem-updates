@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 15, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 15, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-15, 06:10 PT / 09:10 ET · Coverage: Public/primary baseline completed (public quotes, public news discovery, dedicated company sweeps, OpenRouter, Polymarket, Silicon Data). IBKR wire enrichment not attempted this run (no venv/TWS in this environment) — public/primary baseline only. Information cutoff is the prior report&#x27;s December 14, 2026 ~06:40 PT publication.</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>NVIDIA paused China shipments of four of its export-compliant chips while the FT reported it is giving Amazon 364 days to pay for tens of billions of dollars of GPUs — two separate demand- and financing-side stories landing the same morning, with NVDA falling to a new premarket low for the cycle.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>Reuters (exclusive): NVIDIA paused China shipments of four products that fully comply with US export rules</strong> — L20, RTX Pro 5000, RTX Pro 6000D — and cancelled a small December RTX Pro 5500 batch that had been due to ship, reversing a strategy built on selling downgraded-but-legal silicon into China. No reason or duration given.</li>
+<li><strong>FT: NVIDIA gave Amazon 364 days to pay for tens of billions of dollars of its most advanced GPUs; Meta got a 90-day window</strong> — the first named-hyperscaler disclosure of the extended-payment-terms practice behind the December 10 10-Q&#x27;s $118B aggregate guarantee figure. This broadens the vendor-financing question to NVIDIA&#x27;s largest, best-capitalized customers, not just undercapitalized neoclouds.</li>
+<li><strong>NVDA premarket $124.10 (+0.39%)</strong> — a new premarket low for the cycle, continuing a decline through this week&#x27;s financing-fragility and China-compliance news; coverage (Finviz) attributes the move to &quot;AI infrastructure financing and regulatory concerns.&quot;</li>
+<li>Counterweight: <strong>CoreWeave closed a $4.3B investment-grade financing facility</strong> this week — likely the same facility first disclosed December 7 and confirmed December 9, now reported as closed.</li>
+<li>No change to the computational-abundance thesis&#x27;s 40/35/25 demand-regime weights. Both NVIDIA items logged to the Disconfirming Evidence Tracker (sub-thesis #5, informal); the China halt also gets a context note on P038 (held 75%, not resolved).</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-bear">
+<h3><span class="tag tag-bear">bear</span> NVIDIA pauses China shipments of export-compliant chips, reversing its downgraded-silicon China strategy</h3>
+<p>Reuters reported (exclusive, citing two people familiar with the matter) that NVIDIA has paused shipments to China of four products that fully comply with US export rules: the L20, RTX Pro 5000, and RTX Pro 6000D, and has cancelled a small batch of its newer RTX Pro 5500 that had been due to ship in December. Neither the reason nor the expected duration was disclosed. This marks a reversal of NVIDIA&#x27;s prior strategy of selling lower-performance, export-compliant products into China as a substitute for the blocked H200/Blackwell tiers, and lands amid continued bipartisan US scrutiny of NVIDIA&#x27;s China dealings and the Megaspeed smuggling case. It bears on P038 (RTX Pro 5500 fill rate stays below 25% of ordered volume through 2027) — a voluntary compliance-driven withholding of legally exportable supply pushes near-term fill rates toward zero, but via a different mechanism than the prediction&#x27;s original demand-exceeds-supply thesis; held at 75% with a context note, not resolved. Reuters previously reported ByteDance, Alibaba, and Tencent alone had ordered more than 3 million RTX Pro 5500 cards (collectively worth $35B+). <a href="https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html">Reuters via Yahoo Finance</a></p>
+</div>
+<div class="card card-bear">
+<h3><span class="tag tag-bear">bear</span> FT: NVIDIA gives Amazon 364 days to pay for AI chips; Meta got 90 days</h3>
+<p>The Financial Times reported NVIDIA&#x27;s contract with Amazon gives it up to 364 days to pay for deliveries of NVIDIA&#x27;s most advanced GPUs, covering tens of billions of dollars of chips; a separate report says Meta secured a shorter 90-day window. NVIDIA can still record the sales as 2026 revenue under the terms described. This is the first named-hyperscaler instance of a practice NVIDIA&#x27;s own filings have disclosed since July — offering select &quot;investment-grade&quot; customers 90 days to a year to pay, to help fund large data-center builds — and gives concrete counterparties to the $118.0B aggregate maximum guarantee exposure NVIDIA&#x27;s December 10 10-Q disclosed for the first time at a specific figure. Amazon and Meta are both far better-capitalized than the neoclouds (Nscale, TeraWulf, Lambda) whose financing stress has dominated this week&#x27;s disconfirming-evidence cluster, so the counterparty credit risk is different in kind — but the disclosure shows the extended-terms practice now runs through NVIDIA&#x27;s largest customers too, concentrating more of NVIDIA&#x27;s own receivables risk in a small number of counterparties regardless of their credit quality. No official NVIDIA or Amazon confirmation found. <a href="https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412">Investing.com/Reuters</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says">Bloomberg via FT sourcing</a></p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Anthropic&#x27;s first post-IPO lockup tranche opened this morning</h3>
+<p>As flagged in yesterday&#x27;s report, Anthropic&#x27;s first major lockup tranche opened at 6:00am ET today — reportedly ~303M shares (sources split roughly 174M Class A / 129M Class N), increasing public float by an estimated ~21%. Holders above a 0.5% stake remain under the full 365-day lockup; smaller holders clear after 180 days. Anthropic is reported to enter the Nasdaq-100 roughly six days after this tranche opens (~December 21). No trading data yet on actual selling behavior — this is a real-time test of post-IPO demand from early investors/employees, distinct from the IPO order book itself, and not yet a thesis-level data point pending how the day&#x27;s volume and price actually behave. See <code>watchlist/tier3/anthropic.md</code>.</p>
+</div>
+<div class="card card-neutral">
+<h3><span class="tag tag-neutral">neutral</span> CoreWeave closes $4.3B investment-grade financing facility</h3>
+<p>CoreWeave&#x27;s own press release (via Nasdaq syndication) says the company closed a $4.3B investment-grade financing facility, &quot;further capitalizing on the strength of its contracted customer demand.&quot; This is most likely the same $4.3B DDTL 4.5 term loan (SOFR+300bp) first disclosed as part of the December 7 financing package and confirmed via CoreWeave&#x27;s primary-source release on December 9 — today&#x27;s coverage may describe that facility&#x27;s close rather than new incremental capital, which could not be fully disentangled in this run. Either way, it is a useful counterweight to this week&#x27;s Evercore/TeraWulf/Lambda financing-fragility cluster: at least one major neocloud retains access to investment-grade-priced debt. See <code>watchlist/tier2/coreweave.md</code>.</p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Dec 17</td><td>Lutnick&#x27;s Senate Banking hearing</td><td>Confirmed; any new export-control enforcement action</td><td>NVDA governance/export-policy</td></tr>
+<tr><td>Dec 17</td><td>Micron fiscal Q1 FY2027 earnings</td><td>Next hard memory-cycle data point</td><td>MU, SK Hynix/Samsung (sympathy)</td></tr>
+<tr><td>~Dec 21</td><td>Anthropic&#x27;s reported Nasdaq-100 entry</td><td>~6 days after today&#x27;s lockup tranche</td><td>ANT (Tier 3)</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td>NVDA · Nasdaq, premarket (09:01 ET)</td><td class="metric">$124.10</td><td class="green">+0.39%</td><td>China export-compliant chip halt + Amazon 364-day payment terms — see above</td></tr>
+<tr><td>Broadcom</td><td>AVGO · Nasdaq, premarket (09:01 ET)</td><td class="metric">$353.56</td><td class="green">+1.56%</td><td>No new company-specific news found</td></tr>
+<tr><td>TSMC ADR</td><td>TSM · NYSE, premarket (09:01 ET)</td><td class="metric">$323.00</td><td class="red">-0.06%</td><td></td></tr>
+<tr><td>TSMC (primary)</td><td>2330.TW · Taiwan, closed (13:30 CST)</td><td class="metric">2,000 TWD</td><td class="red">-2.44%</td><td>No catalyst found for today&#x27;s move</td></tr>
+<tr><td>Microsoft</td><td>MSFT · Nasdaq, premarket (09:00 ET)</td><td class="metric">$434.85</td><td class="green">+1.56%</td><td></td></tr>
+<tr><td>Alphabet</td><td>GOOG · Nasdaq, premarket (09:01 ET)</td><td class="metric">$264.68</td><td class="green">+0.62%</td><td></td></tr>
+<tr><td>Meta</td><td>META · Nasdaq, premarket (09:00 ET)</td><td class="metric">$672.95</td><td class="green">+2.10%</td><td></td></tr>
+<tr><td>Amazon</td><td>AMZN · Nasdaq, premarket (09:00 ET)</td><td class="metric">$257.55</td><td class="green">+1.69%</td><td>Counterparty to the Amazon/NVIDIA payment-terms story — see above</td></tr>
+<tr><td>SK Hynix (primary)</td><td>000660.KS · Seoul, closed (15:30 KST)</td><td class="metric">1,155,000 KRW</td><td class="red">-3.02%</td><td>No catalyst found for today&#x27;s move</td></tr>
+<tr><td>Samsung (primary)</td><td>005930.KS · Seoul, closed (15:30 KST)</td><td class="metric">171,700 KRW</td><td class="red">-2.17%</td><td>No catalyst found for today&#x27;s move</td></tr>
+<tr><td>ASML (primary)</td><td>ASML.AS · Amsterdam, open (14:46 CET)</td><td class="metric">1,200 EUR</td><td class="red">-1.20%</td><td></td></tr>
+<tr><td>Micron</td><td>MU · Nasdaq, premarket (09:00 ET)</td><td class="metric">$755.02</td><td class="green">+2.08%</td><td>Reports fiscal Q1 earnings December 17</td></tr>
+<tr><td>Arista Networks</td><td>ANET · NYSE, premarket (08:59 ET)</td><td class="metric">$192.00</td><td class="green">+1.46%</td><td></td></tr>
+<tr><td>Palantir</td><td>PLTR · Nasdaq, premarket (09:00 ET)</td><td class="metric">$178.29</td><td class="green">+1.36%</td><td></td></tr>
+<tr><td>CoreWeave</td><td>CRWV · Nasdaq, premarket (09:00 ET)</td><td class="metric">$40.28</td><td class="green">+1.86%</td><td>Closed $4.3B investment-grade financing facility — see above</td></tr>
+<tr><td>Nebius</td><td>NBIS · Nasdaq, premarket (09:01 ET)</td><td class="metric">$86.18</td><td class="green">+2.11%</td><td>OpenRouter-channel volume +7.2% WoW, reversing prior declines — channel activity, not cloud revenue (see below)</td></tr>
+</tbody>
+</table>
+<p><strong>Silicon Data GPU rental benchmarks (Dec 14 print):</strong> H100 $3.20/GPU-hr (1W +0.6%, 4W +3.9%); B200 $7.55/GPU-hr (1W -1.3%, 4W +8.8%); B300 $9.06/GPU-hr (1W +4.9%, 4W +18.4%). H100 forward curve points modestly downward (6-month implied forward $3.04 vs. $3.20 spot); no 12- or 36-month reading available. Full detail: <code>research/2026/2026-12-15-silicon-data-rentals.md</code>.</p>
+<p><strong>Polymarket (Dec 15 read):</strong> H100 Dec-2026 contract — Ornn index $2.63/GPU-hr, <strong>-11.7% past week</strong>, a third straight week of acceleration (-3.6% → -7.8% → -11.7%); PIRP $2.86, range $2.80-$2.93, volume ~$4.39M. Live B200/B300 December-2026 contracts seen December 14 did not resurface on today&#x27;s fetch — a coverage gap, not confirmed closure. Full detail: <code>research/2026/2026-12-15-polymarket-compute-curve.md</code>.</p>
+<p><strong>OpenRouter (Nebius vs. peers, Dec 14 complete day):</strong> Collection completed cleanly (0 gaps). Nebius&#x27;s own volume turned positive week-over-week (+7.2%), reversing the -29.9% decline logged 12/11 and the near-flat -1.3% logged 12/14 — three readings now show stabilization and modest reacceleration, though one week of data on a historically volatile channel. Full detail: <code>research/2026/2026-12-15-openrouter-observation.md</code>.</p>
+<p>No new OpenAI revenue disclosure since the December 3 reporting of a ~$50B annualized run rate, roughly flat versus September and below OpenAI&#x27;s internal Q4 outlook.</p>
+<p><strong>Ramp weekly API spending index through 2026-12-11</strong></p>
+<img alt="Ramp weekly API spending index through 2026-12-11" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTEyLTExIiBkYXRhLW9wZW5haS1zaGFyZT0iMzYuNSUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIERlYyAxMSwgMjAyNiwgdG90YWwgc3BlbmRpbmcgd2FzIDQ3NC43IGluZGV4IHBvaW50cyBhbmQgT3BlbkFJIHNwZW5kaW5nIHdhcyAxNzMuNC48L2Rlc2M+CjxyZWN0IHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiByeD0iMTAiIGZpbGw9IiMxMzE4MjIiLz4KPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiI+Cjx0ZXh0IHg9IjI0IiB5PSIyOSIgZm9udC1zaXplPSIyMSIgZmlsbD0iI2U2ZTllZiI+UmFtcCB3ZWVrbHkgQVBJIHNwZW5kaW5nPC90ZXh0Pgo8dGV4dCB4PSIyNCIgeT0iNTEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkluZGV4LCB3ZWVrIGVuZGluZyBKYW4gOSwgMjAyNiB0b3RhbCA9IDEwMDwvdGV4dD4KPHRleHQgeD0iNzM2IiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+VGhyb3VnaCBEZWMgMTEsIDIwMjY8L3RleHQ+CjxsaW5lIHgxPSI1MyIgeDI9Ijc1IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KPHRleHQgeD0iODEiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5BbGwgcHJvdmlkZXJzPC90ZXh0Pgo8bGluZSB4MT0iMTY2IiB4Mj0iMTg4IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8dGV4dCB4PSIxOTQiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5PcGVuQUk8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI4Mi4wMCIgeTI9IjI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI0Mi4wMCIgeTI9IjI0Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyNDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjEwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMjAyLjAwIiB5Mj0iMjAyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjIwNi4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MjAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxNjIuMDAiIHkyPSIxNjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTY2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4zMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjEyMi4wMCIgeTI9IjEyMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIxMjYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjQwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iODIuMDAiIHkyPSI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSI4Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+NTAwPC90ZXh0Pgo8dGV4dCB4PSI1Mi4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5KYW4gOTwvdGV4dD4KPHRleHQgeD0iMjE5LjAwIiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkFwciAzPC90ZXh0Pgo8dGV4dCB4PSIzODYuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SnVuIDI2PC90ZXh0Pgo8dGV4dCB4PSI1NTMuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+U2VwIDE4PC90ZXh0Pgo8dGV4dCB4PSI3MjAuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+RGVjIDExPC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjQyLjAwIEw2NS45MiwyMzcuOTEgTDc5LjgzLDIzNC4yOSBMOTMuNzUsMjI3LjQxIEwxMDcuNjcsMjIzLjQxIEwxMjEuNTgsMjA3LjUwIEwxMzUuNTAsMjA0LjA4IEwxNDkuNDIsMTg3LjA5IEwxNjMuMzMsMTgyLjYzIEwxNzcuMjUsMTgyLjcxIEwxOTEuMTcsMTkxLjU0IEwyMDUuMDgsMjAwLjY5IEwyMTkuMDAsMTk4Ljg5IEwyMzIuOTIsMTk4LjQxIEwyNDYuODMsMTk0LjUzIEwyNjAuNzUsMTg3LjU2IEwyNzQuNjcsMTc5LjI2IEwyODguNTgsMTc1Ljg0IEwzMDIuNTAsMTYyLjI1IEwzMTYuNDIsMTYzLjE3IEwzMzAuMzMsMTcwLjE5IEwzNDQuMjUsMTcyLjI3IEwzNTguMTcsMTY3LjExIEwzNzIuMDgsMTcyLjk5IEwzODYuMDAsMTY3LjI0IEwzOTkuOTIsMTcxLjAxIEw0MTMuODMsMTQ2LjUwIEw0MjcuNzUsMTI5Ljc4IEw0NDEuNjcsMTIxLjY0IEw0NTUuNTgsMTA4LjY4IEw0NjkuNTAsMTE3LjEzIEw0ODMuNDIsMTE4Ljk1IEw0OTcuMzMsMTIyLjA1IEw1MTEuMjUsMTI2Ljk3IEw1MjUuMTcsMTI2LjQyIEw1MzkuMDgsMTMxLjI0IEw1NTMuMDAsMTEwLjE4IEw1NjYuOTIsMTE1LjQ1IEw1ODAuODMsMTI0LjM0IEw1OTQuNzUsMTI0LjM2IEw2MDguNjcsMTI2LjI1IEw2MjIuNTgsMTI0LjMyIEw2MzYuNTAsMTA1LjcyIEw2NTAuNDIsMTAzLjY5IEw2NjQuMzMsMTEyLjc5IEw2NzguMjUsMTAxLjA3IEw2OTIuMTcsMTIzLjQ1IEw3MDYuMDgsMTAwLjI1IEw3MjAuMDAsOTIuMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3YjZmZiIgc3Ryb2tlLXdpZHRoPSIyLjgiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iOTIuMTMiIHI9IjMuNSIgZmlsbD0iIzc3YjZmZiIvPgo8dGV4dCB4PSI3MjciIHk9Ijk2LjEzIiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj40NzQuNzwvdGV4dD4KPHBhdGggZD0iTTUyLjAwLDI2NC43NyBMNjUuOTIsMjYyLjg1IEw3OS44MywyNjEuNDggTDkzLjc1LDI1OC45NCBMMTA3LjY3LDI1Ny45NiBMMTIxLjU4LDI1OC4yNSBMMTM1LjUwLDI1Ny4yMiBMMTQ5LjQyLDI1Ny45MSBMMTYzLjMzLDI1OC4wMSBMMTc3LjI1LDI1NS4yMyBMMTkxLjE3LDI1NS4yMiBMMjA1LjA4LDI1Ny43OSBMMjE5LjAwLDI1Ny4zOCBMMjMyLjkyLDI1OC4xOCBMMjQ2LjgzLDI1Ny4zNSBMMjYwLjc1LDI1NS44MiBMMjc0LjY3LDI0OS42NCBMMjg4LjU4LDI1MC4xMCBMMzAyLjUwLDI0Ni4xNSBMMzE2LjQyLDI0NC42NSBMMzMwLjMzLDI0Ni43OSBMMzQ0LjI1LDI0OC41NiBMMzU4LjE3LDI0Ni40OCBMMzcyLjA4LDI0NS44MCBMMzg2LjAwLDI0My4yOCBMMzk5LjkyLDI0OC45MiBMNDEzLjgzLDIzOS4yNyBMNDI3Ljc1LDIyMy43OCBMNDQxLjY3LDIyMS4yOSBMNDU1LjU4LDIyNS43OCBMNDY5LjUwLDIyOC41MCBMNDgzLjQyLDIyOC40NSBMNDk3LjMzLDIyOS4zMCBMNTExLjI1LDIzMy4xNyBMNTI1LjE3LDIzMi42OSBMNTM5LjA4LDIyMi40MiBMNTUzLjAwLDIwNi41NyBMNTY2LjkyLDIwOS45NCBMNTgwLjgzLDIxNi40NSBMNTk0Ljc1LDIyMC4wMyBMNjA4LjY3LDIyMi40MSBMNjIyLjU4LDIyMC43NiBMNjM2LjUwLDIwOS45NSBMNjUwLjQyLDIwNS44NCBMNjY0LjMzLDIyMS4zMCBMNjc4LjI1LDIxMy42NyBMNjkyLjE3LDIyNC45MCBMNzA2LjA4LDIxOC42MiBMNzIwLjAwLDIxMi42NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjIuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+CjxjaXJjbGUgY3g9IjcyMCIgY3k9IjIxMi42NSIgcj0iMy41IiBmaWxsPSIjNWVlMmI1Ii8+Cjx0ZXh0IHg9IjcyNyIgeT0iMjE2LjY1IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj4xNzMuNDwvdGV4dD4KPC9nPjwvc3ZnPg==" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-12-11. OpenAI accounted for 36.5% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li>No change to the computational-abundance thesis&#x27;s 40/35/25 demand-regime weights. Both NVIDIA stories (China export-compliant chip halt; Amazon/Meta payment terms) logged to the Disconfirming Evidence Tracker (sub-thesis #5, informal) — see <code>theses/computational-abundance.md</code>.</li>
+<li>P038 (NVIDIA RTX Pro 5500 China fill rate stays &lt;25% through 2027) gets a context note, held at 75% — see <code>predictions/prediction-log.md</code>. No prediction resolved today.</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>Dec 17</td><td>Lutnick&#x27;s Senate Banking hearing</td><td>Confirmed</td></tr>
+<tr><td>Dec 17</td><td>Micron fiscal Q1 FY2027 earnings</td><td>Next memory-cycle data point</td></tr>
+<tr><td>~Dec 21</td><td>Anthropic&#x27;s reported Nasdaq-100 entry</td><td>~6 days after today&#x27;s lockup tranche</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment not attempted this run (no venv/TWS in this environment); public/primary baseline completed. Three items in today&#x27;s HuggingNews discovery feed could not be corroborated by any primary or December-2026 secondary source and are excluded above: &quot;Restricted Nvidia Chips Power Over 300 Chinese Military Projects Since 2023&quot; (the closest verifiable reporting is a June 2026 Wirescreen/NYT analysis of ~500 procurement attempts since 2019, and a November 18 US-China Economic and Security Review Commission report — neither matches the &quot;300 projects since 2023&quot; framing); &quot;Filing Signed by Indicted Nvidia Chip Smuggler Lists China Nuclear Weapons Lab as Customer&quot; (the Megaspeed/Shao indictment coverage found does not name a nuclear-weapons-lab customer; nuclear-related language found in search results traces to a separate, unrelated 2025 case); and &quot;Anthropic to Cover TeraWulf Bond Interest Above 8.6% for $5.25B Debt&quot; (could not confirm either the 8.6% coupon or the $5.25B size beyond the $3.5-5.25B range already flagged as unsettled in the December 14 report; TeraWulf&#x27;s CFO told the FT it was too early to comment on pricing). Treat all three as unconfirmed leads, not facts, pending primary-source verification in a future session.</p>
+
+<footer>
+Generated from <code>2026-12-15-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
