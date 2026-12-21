@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 21, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 21, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-21 06:10 PT / 09:10 ET · Coverage: Public/primary baseline completed (quotes, news discovery, OpenRouter, Polymarket, Silicon Data, dedicated company-announcement sweep). IBKR wire enrichment not attempted — no venv/TWS in this environment.</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>The Senate passed a five-bill AI chip export-control package by voice vote early Sunday — explicitly aimed at NVIDIA, per Senate Democratic leader Chuck Schumer — and sent it to the House today, even as NVDA keeps rallying (+~$700B in market value over six sessions) and the broad AI stack is up again across Seoul, Taipei, Amsterdam and US premarket.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>Congress moved on chip-smuggling enforcement, and the market read it as de-risking, not a new overhang.</strong> The Senate unanimously passed a pooled package of export-control bills (Chip Security Act, AI Overwatch Act, MATCH Act, plus two others) in the early hours of December 20 after the broader defense-spending bill failed to advance; the House takes it up today. NVDA has nonetheless added roughly $700B in market value since its December 15 low and is up again premarket this morning — consistent with Citadel Securities reportedly turning bullish on AI for the first time since summer.</li>
+<li><strong>Governance/legal saga keeps widening rather than resolving.</strong> Senate Banking Chair Tim Scott has asked the Justice Department, CIA and other agencies to preserve NVIDIA-related records; Singapore opened a new probe into Megaspeed and is reportedly prepared to rewrite its own laws to block chip diversion through its jurisdiction. None of this is new in kind — it extends the pattern already reflected in P056&#x27;s 70% hold — but the widening list of agencies involved is itself notable.</li>
+<li><strong>One disconfirming-adjacent memory-demand data point, weakly sourced:</strong> The Information reportedly says Alibaba, ByteDance and Tencent are now trying to <em>shrink</em> committed volumes (and in some cases prices) on the multiyear DRAM/HBM supply deals they were seeking just two months ago — a reversal from the October 27 report that the same three companies wanted 10-year Samsung/SK Hynix supply agreements. No primary text reviewed and no exact date confirmed; flagged as a watch item, not adopted evidence, given P015 is already at its 95% ceiling.</li>
+<li>No existing thesis or prediction probabilities change this morning. One new prediction (P063) opened on whether the Senate&#x27;s chip export package becomes binding law.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Senate passes AI chip export-control package aimed at NVIDIA; House vote today</h3>
+<p>The Senate passed, by voice vote in the early hours of Sunday, December 20, a pooled package of AI-chip export-control bills — reporting varies between three and five component bills, with the Chip Security Act (mandatory location-tracking/inventory-monitoring on exported advanced chips), the AI Overwatch Act (gives Congress a role in export decisions to &quot;countries of concern&quot;) and the MATCH Act (requires US allies, including ASML&#x27;s home market, to align their own export controls — explicitly covering DUV immersion lithography tools) as the core three, per CNBC, the Washington Post and The Hill. These bills had already been identical in both chambers&#x27; FY2027 NDAA drafts, but the broader $1T defense bill failed a procedural vote on December 10 (House, 197-224) and the Senate&#x27;s own larger package also failed to advance; senators pooled the chip provisions out and passed them separately by voice vote once the defense bill stalled. The House is scheduled to take the Senate&#x27;s text up today; it remains unclear whether the House votes on the Senate&#x27;s exact language or its own version. Senate Democratic leader Chuck Schumer said the bill was aimed at NVIDIA specifically. <strong>Why this matters across the stack:</strong> this is the first concrete legislative product of the Huang/Megaspeed scandal (as opposed to hearings, subpoenas or credit-rating reviews), and the MATCH Act&#x27;s ally-alignment requirement is a new, direct read for ASML — a bill requiring US allies to tighten their own chipmaking-equipment export rules to China would, if enacted, extend export-control exposure beyond NVIDIA to lithography equipment sales. Opened <strong>P063</strong> (below) rather than treating this as resolving any existing prediction; P056 (S&amp;P credit rating, held 70%) and P061 (binding AI safety legislation by mid-2027, 18%) are both unaffected — this is an export-control/anti-smuggling mechanism, not a governance-credibility fact about NVIDIA itself or the government-evaluation/KYC/compute-limit triggers P061 specifically tracks. <a href="https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/">SiliconANGLE</a> · <a href="https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html">CNBC</a> · <a href="https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/">The Hill</a></p>
+</div>
+<div class="card card-bull">
+<h3><span class="tag tag-bull">bull</span> NVDA has added ~$700B in market value over six sessions; Citadel Securities turns bullish on AI</h3>
+<p>NVDA closed December 18 up 11.75% at $137.77 (a Thursday 12/17 gain of ~$308B at midday, tied to Commerce Secretary Lutnick&#x27;s combative Senate testimony, already logged in the 12/18 report) and is quoted $143.10 premarket this morning (+1.33%) — continuing a run that outlets are describing as roughly +25% and +$700B in market value from the December 15 low (~$119.22) through this morning. Separately, Citadel Securities is reported to have turned bullish on AI for the first time since summer. <strong>Read:</strong> the market&#x27;s reaction to the Senate&#x27;s export-control package (above) landing in the same window — a rally, not a selloff — is itself informative: investors appear to be treating Congressional action as evidence the scandal is moving toward a resolved, legislated framework rather than toward an open-ended prosecutorial or antitrust risk. This is a market-structure/sentiment observation, not new compute-demand evidence.</p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Chinese cloud majors reportedly seek to shrink, not expand, memory supply commitments</h3>
+<p>The Information is reported (via secondary mirrors — Alibaba, Tencent and ByteDance are trying to renegotiate multiyear DRAM/HBM supply deals with Samsung and SK Hynix downward in both committed volume and, in some cases, price — a reversal from the October 27 Maeil Business Newspaper report that the same three companies had asked for 10-year supply agreements through 2035. No exact date or primary text found for the renegotiation report. <strong>Why flagged, not adopted:</strong> this would be a genuine disconfirming data point on the memory-undersupply axis of the computational abundance thesis if confirmed — China&#x27;s largest cloud buyers pulling back on committed memory volume is a different signal than the export-control-driven demand restriction already priced into P015 (95%, at its ceiling and unmoved by this). Logged to the thesis tracker as a watch item pending primary sourcing, not as adopted evidence.</p>
+</div>
+<div class="card">
+<h3>Memory stocks and record Korean chip exports both printed this morning</h3>
+<p>South Korea&#x27;s chip exports for December 1-20 hit a record $39.3B, +83.5% YoY — a strong, continuing physical-layer confirmation data point, consistent with the monthly-record pattern tracked all year. Samsung closed Seoul +4.21% and SK Hynix +1.80% today, both positive despite the &quot;peak fears&quot; commentary that circulated Friday (Korea JoongAng Daily) around Micron&#x27;s post-earnings pullback — today&#x27;s actual price action does not confirm a renewed memory-cycle-peak selloff. TSMC&#x27;s Taiwan session closed +3.29% (2,195 TWD); ASML was little-changed in a live Amsterdam session (-0.26%).</p>
+</div>
+<div class="card">
+<h3>Google ships a consumer Gemini agent; no other Tier 1-specific news of note</h3>
+<p>Google announced a new Gemini agent (a dedicated Agent tab with its own virtual machine, Gmail/Calendar integration, flagging unpaid invoices and double-bookings) rolling out today in the US, Canada, Australia and South Korea, excluded from the UK/EEA — a consumer product launch, not a compute-demand or capex data point. Broadcom, Microsoft, ASML and SK Hynix had no dedicated company-specific news this sweep beyond the memory-contract and export-control items above.</p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Today (exact time TBD)</td><td>House vote on the Senate&#x27;s AI chip export-control package</td><td>Whether the House passes the Senate&#x27;s text as-is, amends it, or lets it stall again (as the GAIN AI Act did in the FY2026 NDAA cycle)</td><td>NVDA governance/export-control axis, ASML (MATCH Act ally-alignment provision), P063</td></tr>
+<tr><td>This week</td><td>Christmas-shortened US trading week (markets closed Thursday 12/24 half-day / Friday 12/25 full holiday)</td><td>Lower liquidity, fewer scheduled corporate catalysts</td><td>Broad coverage universe</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td><code>NVDA</code> Nasdaq, pre-market</td><td class="metric">$143.10</td><td class="green">+1.33%</td><td>Continuing the ~$700B/six-session rally; see above</td></tr>
+<tr><td>Broadcom</td><td><code>AVGO</code> Nasdaq, pre-market</td><td class="metric">$389.20</td><td class="red">-0.47%</td><td></td></tr>
+<tr><td>Microsoft</td><td><code>MSFT</code> Nasdaq, pre-market</td><td class="metric">$459.97</td><td class="green">+1.73%</td><td></td></tr>
+<tr><td>Alphabet</td><td><code>GOOG</code> Nasdaq, pre-market</td><td class="metric">$289.42</td><td class="green">+3.88%</td><td>Gemini consumer agent launch today</td></tr>
+<tr><td>Meta</td><td><code>META</code> Nasdaq, pre-market</td><td class="metric">$726.10</td><td class="green">+1.91%</td><td></td></tr>
+<tr><td>Amazon</td><td><code>AMZN</code> Nasdaq, pre-market</td><td class="metric">$268.68</td><td class="green">+1.63%</td><td></td></tr>
+<tr><td>TSMC ADR</td><td><code>TSM</code> NYSE, pre-market</td><td class="metric">$360.01</td><td class="green">+1.39%</td><td></td></tr>
+<tr><td>TSMC</td><td><code>2330.TW</code> Taiwan, closed (primary)</td><td class="metric">2,195 TWD</td><td class="green">+3.29%</td><td></td></tr>
+<tr><td>SK Hynix</td><td><code>000660.KS</code> Seoul, closed (primary)</td><td class="metric">1,247,000 KRW</td><td class="green">+1.80%</td><td></td></tr>
+<tr><td>Samsung Electronics</td><td><code>005930.KS</code> Seoul, closed (primary)</td><td class="metric">185,600 KRW</td><td class="green">+4.21%</td><td></td></tr>
+<tr><td>ASML</td><td><code>ASML.AS</code> Amsterdam, live</td><td class="metric">€1,319</td><td class="red">-0.26%</td><td>MATCH Act ally-alignment provision is a new read-through (above)</td></tr>
+<tr><td>Micron</td><td><code>MU</code> Nasdaq, pre-market</td><td class="metric">$803.70</td><td class="red">-0.33%</td><td></td></tr>
+<tr><td>Arista Networks</td><td><code>ANET</code> NYSE, pre-market</td><td class="metric">$227.70</td><td class="green">+0.66%</td><td></td></tr>
+<tr><td>Palantir</td><td><code>PLTR</code> Nasdaq, pre-market</td><td class="metric">$205.70</td><td class="green">+0.70%</td><td></td></tr>
+<tr><td>CoreWeave</td><td><code>CRWV</code> Nasdaq, pre-market</td><td class="metric">$56.99</td><td class="green">+2.66%</td><td>Up ~40% over 4 sessions per press coverage; short-seller/bankruptcy commentary (Eisman) continues alongside Cantor&#x27;s PT raise to $104</td></tr>
+<tr><td>Nebius</td><td><code>NBIS</code> Nasdaq, pre-market</td><td class="metric">$106.55</td><td class="green">+0.36%</td><td></td></tr>
+</tbody>
+</table>
+<p>All quote timestamps 2026-12-21 09:01-09:02 ET (US names) / 15:30 KST (Seoul) / 13:30 CST (Taiwan) / 14:46 CET (Amsterdam). Source: public Yahoo Finance chart endpoint; verify any decision-critical price independently.</p>
+<p><strong>GPU rental benchmarks (dated observations, full detail in linked notes):</strong> Silicon Data&#x27;s neocloud H100 index is flat week-over-week at $3.19/GPU-hr (0.0% 1W, +2.9% 4W); B200 $7.54 (+0.5%/+8.6%); B300 $8.97 (-0.1%/+18.2%) — <a href="2026-12-21-silicon-data-rentals.md">full note</a>. Polymarket&#x27;s Ornn H100 index jumped to $3.05 (+12.5% 1W), reversing five sessions of decline and converging toward Silicon Data&#x27;s level (gap narrowed from ~$0.68 on 12/18 to ~$0.14 today) — <a href="2026-12-21-polymarket-compute-curve.md">full note</a>. One week of convergence between two benchmarks that have diverged all month is not enough to call the gap resolved.</p>
+<p><strong>OpenAI revenue status (2026-12-21):</strong> No new disclosure since the last report. The best-supported figure remains the ~$50B annualized run rate reported by the Financial Times and held roughly flat since late September (per secondary aggregation of FT reporting); an unconfirmed, no-primary-source claim of a $3B annualized advertising run rate (up from $1B in August) continues to circulate but has not been independently verified here.</p>
+<p><strong>OpenRouter inference volumes (2026-12-21):</strong> Nebius&#x27;s 7-day average OpenRouter-channel volume fell again (-20.0% WoW, steeper than the -4.9% logged 12/18) — a third consecutive report showing a downward drift, while its 28-day average remains far above its prior base (+132.6%, mechanically smaller than the +300.6% logged 12/18 as the comparison base itself rises). This is OpenRouter-channel activity only, not total Nebius cloud demand or revenue. <a href="2026-12-21-openrouter-observation.md">Full note</a>.</p>
+<img alt="Ramp weekly API spending index through 2026-12-11" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTEyLTExIiBkYXRhLW9wZW5haS1zaGFyZT0iMzYuNSUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIERlYyAxMSwgMjAyNiwgdG90YWwgc3BlbmRpbmcgd2FzIDQ3NC43IGluZGV4IHBvaW50cyBhbmQgT3BlbkFJIHNwZW5kaW5nIHdhcyAxNzMuNC48L2Rlc2M+CjxyZWN0IHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiByeD0iMTAiIGZpbGw9IiMxMzE4MjIiLz4KPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiI+Cjx0ZXh0IHg9IjI0IiB5PSIyOSIgZm9udC1zaXplPSIyMSIgZmlsbD0iI2U2ZTllZiI+UmFtcCB3ZWVrbHkgQVBJIHNwZW5kaW5nPC90ZXh0Pgo8dGV4dCB4PSIyNCIgeT0iNTEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkluZGV4LCB3ZWVrIGVuZGluZyBKYW4gOSwgMjAyNiB0b3RhbCA9IDEwMDwvdGV4dD4KPHRleHQgeD0iNzM2IiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+VGhyb3VnaCBEZWMgMTEsIDIwMjY8L3RleHQ+CjxsaW5lIHgxPSI1MyIgeDI9Ijc1IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KPHRleHQgeD0iODEiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5BbGwgcHJvdmlkZXJzPC90ZXh0Pgo8bGluZSB4MT0iMTY2IiB4Mj0iMTg4IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8dGV4dCB4PSIxOTQiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5PcGVuQUk8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI4Mi4wMCIgeTI9IjI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI0Mi4wMCIgeTI9IjI0Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyNDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjEwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMjAyLjAwIiB5Mj0iMjAyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjIwNi4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MjAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxNjIuMDAiIHkyPSIxNjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTY2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4zMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjEyMi4wMCIgeTI9IjEyMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIxMjYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjQwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iODIuMDAiIHkyPSI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSI4Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+NTAwPC90ZXh0Pgo8dGV4dCB4PSI1Mi4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5KYW4gOTwvdGV4dD4KPHRleHQgeD0iMjE5LjAwIiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkFwciAzPC90ZXh0Pgo8dGV4dCB4PSIzODYuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SnVuIDI2PC90ZXh0Pgo8dGV4dCB4PSI1NTMuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+U2VwIDE4PC90ZXh0Pgo8dGV4dCB4PSI3MjAuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+RGVjIDExPC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjQyLjAwIEw2NS45MiwyMzcuOTEgTDc5LjgzLDIzNC4yOSBMOTMuNzUsMjI3LjQxIEwxMDcuNjcsMjIzLjQxIEwxMjEuNTgsMjA3LjUwIEwxMzUuNTAsMjA0LjA4IEwxNDkuNDIsMTg3LjA5IEwxNjMuMzMsMTgyLjYzIEwxNzcuMjUsMTgyLjcxIEwxOTEuMTcsMTkxLjU0IEwyMDUuMDgsMjAwLjY5IEwyMTkuMDAsMTk4Ljg5IEwyMzIuOTIsMTk4LjQxIEwyNDYuODMsMTk0LjUzIEwyNjAuNzUsMTg3LjU2IEwyNzQuNjcsMTc5LjI2IEwyODguNTgsMTc1Ljg0IEwzMDIuNTAsMTYyLjI1IEwzMTYuNDIsMTYzLjE3IEwzMzAuMzMsMTcwLjE5IEwzNDQuMjUsMTcyLjI3IEwzNTguMTcsMTY3LjExIEwzNzIuMDgsMTcyLjk5IEwzODYuMDAsMTY3LjI0IEwzOTkuOTIsMTcxLjAxIEw0MTMuODMsMTQ2LjUwIEw0MjcuNzUsMTI5Ljc4IEw0NDEuNjcsMTIxLjY0IEw0NTUuNTgsMTA4LjY4IEw0NjkuNTAsMTE3LjEzIEw0ODMuNDIsMTE4Ljk1IEw0OTcuMzMsMTIyLjA1IEw1MTEuMjUsMTI2Ljk3IEw1MjUuMTcsMTI2LjQyIEw1MzkuMDgsMTMxLjI0IEw1NTMuMDAsMTEwLjE4IEw1NjYuOTIsMTE1LjQ1IEw1ODAuODMsMTI0LjM0IEw1OTQuNzUsMTI0LjM2IEw2MDguNjcsMTI2LjI1IEw2MjIuNTgsMTI0LjMyIEw2MzYuNTAsMTA1LjcyIEw2NTAuNDIsMTAzLjY5IEw2NjQuMzMsMTEyLjc5IEw2NzguMjUsMTAxLjA3IEw2OTIuMTcsMTIzLjQ1IEw3MDYuMDgsMTAwLjI1IEw3MjAuMDAsOTIuMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3YjZmZiIgc3Ryb2tlLXdpZHRoPSIyLjgiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iOTIuMTMiIHI9IjMuNSIgZmlsbD0iIzc3YjZmZiIvPgo8dGV4dCB4PSI3MjciIHk9Ijk2LjEzIiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj40NzQuNzwvdGV4dD4KPHBhdGggZD0iTTUyLjAwLDI2NC43NyBMNjUuOTIsMjYyLjg1IEw3OS44MywyNjEuNDggTDkzLjc1LDI1OC45NCBMMTA3LjY3LDI1Ny45NiBMMTIxLjU4LDI1OC4yNSBMMTM1LjUwLDI1Ny4yMiBMMTQ5LjQyLDI1Ny45MSBMMTYzLjMzLDI1OC4wMSBMMTc3LjI1LDI1NS4yMyBMMTkxLjE3LDI1NS4yMiBMMjA1LjA4LDI1Ny43OSBMMjE5LjAwLDI1Ny4zOCBMMjMyLjkyLDI1OC4xOCBMMjQ2LjgzLDI1Ny4zNSBMMjYwLjc1LDI1NS44MiBMMjc0LjY3LDI0OS42NCBMMjg4LjU4LDI1MC4xMCBMMzAyLjUwLDI0Ni4xNSBMMzE2LjQyLDI0NC42NSBMMzMwLjMzLDI0Ni43OSBMMzQ0LjI1LDI0OC41NiBMMzU4LjE3LDI0Ni40OCBMMzcyLjA4LDI0NS44MCBMMzg2LjAwLDI0My4yOCBMMzk5LjkyLDI0OC45MiBMNDEzLjgzLDIzOS4yNyBMNDI3Ljc1LDIyMy43OCBMNDQxLjY3LDIyMS4yOSBMNDU1LjU4LDIyNS43OCBMNDY5LjUwLDIyOC41MCBMNDgzLjQyLDIyOC40NSBMNDk3LjMzLDIyOS4zMCBMNTExLjI1LDIzMy4xNyBMNTI1LjE3LDIzMi42OSBMNTM5LjA4LDIyMi40MiBMNTUzLjAwLDIwNi41NyBMNTY2LjkyLDIwOS45NCBMNTgwLjgzLDIxNi40NSBMNTk0Ljc1LDIyMC4wMyBMNjA4LjY3LDIyMi40MSBMNjIyLjU4LDIyMC43NiBMNjM2LjUwLDIwOS45NSBMNjUwLjQyLDIwNS44NCBMNjY0LjMzLDIyMS4zMCBMNjc4LjI1LDIxMy42NyBMNjkyLjE3LDIyNC45MCBMNzA2LjA4LDIxOC42MiBMNzIwLjAwLDIxMi42NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjIuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+CjxjaXJjbGUgY3g9IjcyMCIgY3k9IjIxMi42NSIgcj0iMy41IiBmaWxsPSIjNWVlMmI1Ii8+Cjx0ZXh0IHg9IjcyNyIgeT0iMjE2LjY1IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj4xNzMuNDwvdGV4dD4KPC9nPjwvc3ZnPg==" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-12-11. OpenAI accounted for 36.5% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li>No existing thesis or prediction probabilities changed this morning. P056 (NVDA S&amp;P credit rating, 70%) and P061 (binding AI safety legislation, 18%) are both explicitly unaffected by the Senate&#x27;s export-control package — it is a different legal mechanism than either prediction&#x27;s trigger.</li>
+<li><strong>New: P063 — The Senate&#x27;s AI chip export-control package (or a reconciled version containing substantially the same Chip Security Act / AI Overwatch Act / MATCH Act provisions) is signed into law by 2027-03-31.</strong> Probability: <strong>55% (subjective)</strong>. The Senate&#x27;s voice-vote passage after pooling the provisions out of a stalled defense bill shows real bipartisan urgency, and both chambers&#x27; NDAA drafts already contained near-identical language before this pooling — reducing (not eliminating) conference risk. Set below 65% because the directly analogous GAIN AI Act passed the Senate 77-20 in October 2025 and was subsequently stripped from the final negotiated NDAA text, establishing a real precedent for Senate passage not surviving to enactment. Resolve YES on a signed public law containing at least the Chip Security Act&#x27;s or AI Overwatch Act&#x27;s core provisions; NO if it is stripped, stalls past the date, or is replaced by materially narrower language.</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>Today, 2026-12-21</td><td>House vote on Senate chip export-control package</td><td>Passes as-is / amended / stalls (P063)</td></tr>
+<tr><td>2026-12-24 (half day) / 2026-12-25</td><td>US markets closed for Christmas</td><td>Lower-liquidity holiday week across the board</td></tr>
+<tr><td>~Early January 2027</td><td>TSMC December monthly revenue (reports ~10th of each month)</td><td>Whether the record-revenue streak continues into year-end</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<ul>
+<li>IBKR wire enrichment not attempted; no venv/TWS available in this environment (consistent with prior sessions).</li>
+<li>Two Google-News/HuggingNews-sourced leads did not survive verification and are omitted above: a &quot;Nscale $45B data centre suffers partial collapse&quot; headline, which on checking is a mischaracterization of the already-logged December 9-10 financing-driven construction pause (no structural-collapse reporting found anywhere); and a &quot;Cantor Fitzgerald downgrades Nebius to Neutral&quot; headline, which appears to misattribute Baird&#x27;s December 16 downgrade (Neutral, PT cut to $110 from $200) — Cantor&#x27;s own coverage of NBIS remains Overweight. Also unconfirmed: a HuggingNews claim that AI off-balance-sheet commitments have &quot;tripled to $4.8T&quot; — the best-sourced current estimates found are the Fed&#x27;s ~$3T (November Financial Stability Report), Goldman&#x27;s ~$4.1T, and the ECB&#x27;s ~$4.5T, none of which support a tripling or a $4.8T figure.</li>
+</ul>
+
+<footer>
+Generated from <code>2026-12-21-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
