@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 23, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 23, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-23 06:04 PT / 09:04 ET · Coverage: Public/primary baseline completed (quotes, news discovery, OpenRouter, Polymarket, Silicon Data, Ramp). IBKR wire enrichment not attempted — no venv/TWS available in this environment (consistent with prior sessions).</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<div class="banner"><div class="banner-label">Headline</div><div>President Trump told the Wall Street Journal the chip export-control package Congress just passed 331-0/unanimous consent would &quot;likely cause a large-scale trade war, and worse&quot; — the first public presidential resistance since the bill cleared both chambers, reopening the signature question the market had started trading as resolved.</div></div>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>Trump is now publicly resisting the export-control bill he was expected to sign.</strong> He told the WSJ by text it could trigger a &quot;large-scale trade war,&quot; told Politico he hasn&#x27;t read it, and reportedly wants to restrict only Blackwell-class/future elite chips rather than the broader package Congress passed. This reopens real signature risk — a veto is very likely override-able given the lopsided margins, but override takes time, a pocket veto is live if Congress adjourns for the year, and his stated preference for a narrower bill raises the chance of renegotiation. <strong>Downgrading P063 <span class="delta delta-down">85% → 60% ↓</span>.</strong></li>
+<li>NYT reports (unnamed sources, unconfirmed by either company) that SpaceX plans to buy roughly <strong>$250B of NVIDIA chips in 2027 — about a third of NVIDIA&#x27;s own projected ~$700B in sales</strong> — with NVIDIA reportedly giving SpaceX discounts and priority allocation. Two-sided: a striking demand confirmation if real, but also the sharpest single-customer concentration data point logged for NVDA this cycle, on top of the existing $118B aggregate guarantee-exposure disclosure and NVIDIA&#x27;s own equity stake in the same customer. New prediction <strong>P064 (40%)</strong> tracks confirmation.</li>
+<li>Korean trade press (Seoul Economic Daily, unconfirmed by either company) reports <strong>Samsung and SK hynix are extending maximum memory long-term-agreement terms from five to seven years</strong> at Big Tech customers&#x27; request — a supply-discipline signal consistent with the standing DRAM/HBM undersupply thesis (P015, 95%).</li>
+<li>The AI stack continued Monday&#x27;s selloff this morning with no new confirmed catalyst beyond the unresolved export-control signature question (NVDA -4.90%, MU -4.41%, TSM -5.18% ADR/-3.73% Taipei, NBIS -6.61%, CRWV -4.76%, AVGO -3.72%).</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-bear">
+<h3><span class="tag tag-bear">bear</span> Trump warns the chip export-control bill could trigger a trade war; signature no longer a near-certainty</h3>
+<p>Per CNBC, Yahoo/Politico-relayed coverage and Forbes (primary White House statement not located), President Trump told the Wall Street Journal by text that the package Congress passed this week — combining the Chip Security Act, AI Overwatch Act and MATCH Act, House 331-0 on 12/21 after Senate unanimous consent on 12/20 — would &quot;likely cause a large-scale trade war, and worse.&quot; He separately told Politico he has not yet read the bill, and reportedly said the US should restrict only Blackwell-class and future &quot;elite&quot; chips while leaving everything else exportable — a materially narrower scope than what passed. China is separately reported (Forbes, SCMP) weighing rare-earth export retaliation if the bill is enacted as written.</p>
+<p>This is the first instance of public presidential resistance since the bill cleared both chambers. The 12/22 update raised P063 (signed into law by 2027-03-31) to 85% on the reasoning that an override of any veto would be nearly automatic given the lopsided vote margins — that logic still holds for <em>override risk</em>, but it doesn&#x27;t address three distinct new risks this changes: (1) override requires a fresh vote that takes time and isn&#x27;t guaranteed to hold if members reconsider under presidential pressure; (2) a pocket veto is live if Congress adjourns for the year before a signature; (3) Trump&#x27;s stated preference for a Blackwell-only carve-out raises the odds of a renegotiated, materially narrower bill rather than enactment of &quot;substantially the same core provisions&quot; this prediction&#x27;s own resolution criteria require. <strong>P063 <span class="delta delta-down">85% → 60% ↓</span>.</strong></p>
+<p>The broad AI-stack selloff that began on House passage (12/22) continued through this morning&#x27;s premarket with no new confirmed catalyst beyond this unresolved signature question — treat the continuing weakness as the market pricing uncertainty around today&#x27;s news, not a separate, unexplained move.</p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> NYT: SpaceX on track to buy ~$250B of NVIDIA chips in 2027 — about a third of NVIDIA&#x27;s projected sales</h3>
+<p>Reported by the New York Times (unnamed sources) and relayed by Yahoo Finance, MarketWatch, Barchart, TipRanks and others, all citing the NYT as the sole original source; not confirmed on the record by either company. The figure would represent roughly a third of NVIDIA&#x27;s own projected ~$700B in sales, with NVIDIA reportedly giving SpaceX price discounts and in some cases priority component access. This follows an already-reported ~$51B NVIDIA chip lease SpaceX finalized earlier in December and NVIDIA&#x27;s existing ~$18-24.9B equity stake in SpaceX.</p>
+<p>Two-sided. Bullish: if accurate, a single customer absorbing a third of NVIDIA&#x27;s projected output is a striking demand-concentration confirmation of the broader abundance thesis — this is new compute deployment (SpaceX&#x27;s own data-center and orbital-compute ambitions), not a reallocation. Bearish: it would be the sharpest single-customer concentration data point logged for NVDA this cycle, layering on top of the $118B aggregate guarantee-exposure disclosure from the December 9 10-Q (P056/P060 history) and NVIDIA&#x27;s own equity stake in the same counterparty — a customer, a lender of extended payment terms, and an equity holder all converging on one relationship. NVDA fell 4.90% in premarket despite this report, suggesting the market is not treating it as net-bullish this morning, likely because the export-control overhang dominates. New prediction <strong>P064 (40%)</strong> tests independent confirmation by 2027-06-30.</p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Samsung, SK hynix reportedly extend maximum memory contract terms from five to seven years</h3>
+<p>Seoul Economic Daily (industry-sourced, relayed by TechPowerUp, tokenpost, FourWeekMBA) reports both companies are now signing seven-year long-term agreements, or extending existing five-year LTAs by two years, at the request of Big Tech customers; pricing is not fixed for the full term. Samsung reportedly has ~70% of production capacity booked through 2030-2031; SK hynix reportedly has LTAs with 14 companies covering 50%+ of 2027-2028 capacity. Not confirmed by either company on the record. One version of this story circulating via an AI-curated aggregator (HuggingNews) also named Micron, but the primary Korean reporting traced here names only Samsung and SK hynix — that third-company detail is not corroborated and is omitted from this brief&#x27;s claim.</p>
+<p>If accurate, this is a genuine supply-discipline signal: both suppliers and their largest customers now expect current memory tightness to persist well past the next cyclical peak, consistent with the standing DRAM/HBM undersupply thesis (P015, held at 95%). No probability change pending company confirmation.</p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>Ongoing</td><td>Trump&#x27;s decision on the chip export-control bill</td><td>Signature, veto, or a renegotiated narrower bill would resolve P063 in different directions</td><td>P063, NVDA, TSM, AVGO, ASML, memory complex</td></tr>
+<tr><td>~Dec 10 (next print due)</td><td>TSMC November monthly revenue</td><td>Fastest supply-chain read on whether the AI demand trajectory is still tracking (October was a record NT$586.89B)</td><td>TSM, core thesis</td></tr>
+<tr><td>2027-06-30</td><td>Resolution window for P064 (SpaceX $250B chip purchase)</td><td>Any SEC filing or on-the-record confirmation</td><td>NVDA</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td><code>NVDA</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$134.51</td><td class="red">-4.90%</td><td>Export-bill signature uncertainty + SpaceX report (see above)</td></tr>
+<tr><td>Broadcom</td><td><code>AVGO</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$384.93</td><td class="red">-3.72%</td><td></td></tr>
+<tr><td>TSMC ADR</td><td><code>TSM</code> NYSE, pre-market (09:03 ET)</td><td class="metric">$339.49</td><td class="red">-5.18%</td><td></td></tr>
+<tr><td>TSMC</td><td><code>2330.TW</code> Taiwan, closed (13:30 CST)</td><td class="metric">2,065 TWD</td><td class="red">-3.73%</td><td></td></tr>
+<tr><td>Microsoft</td><td><code>MSFT</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$458.64</td><td class="red">-0.03%</td><td></td></tr>
+<tr><td>Alphabet</td><td><code>GOOG</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$286.58</td><td class="green">+0.25%</td><td></td></tr>
+<tr><td>Meta</td><td><code>META</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$734.50</td><td class="green">+1.66%</td><td></td></tr>
+<tr><td>Amazon</td><td><code>AMZN</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$273.40</td><td class="green">+1.40%</td><td></td></tr>
+<tr><td>SK Hynix</td><td><code>000660.KS</code> Seoul, closed (15:30 KST)</td><td class="metric">1,177,000 KRW</td><td class="red">-0.42%</td><td>7-year LTA report (see above)</td></tr>
+<tr><td>Samsung Electronics</td><td><code>005930.KS</code> Seoul, closed (15:30 KST)</td><td class="metric">180,800 KRW</td><td class="green">+1.06%</td><td>7-year LTA report (see above)</td></tr>
+<tr><td>ASML</td><td><code>ASML.AS</code> Amsterdam, open (14:48 CET)</td><td class="metric">1,256 EUR</td><td class="green">+0.14%</td><td></td></tr>
+<tr><td>Micron</td><td><code>MU</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$764.75</td><td class="red">-4.41%</td><td></td></tr>
+<tr><td>Arista Networks</td><td><code>ANET</code> NYSE, pre-market (09:02 ET)</td><td class="metric">$224.00</td><td class="red">-2.89%</td><td></td></tr>
+<tr><td>Palantir</td><td><code>PLTR</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$205.00</td><td class="red">-0.99%</td><td></td></tr>
+<tr><td>CoreWeave</td><td><code>CRWV</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$52.25</td><td class="red">-4.76%</td><td></td></tr>
+<tr><td>Nebius</td><td><code>NBIS</code> Nasdaq, pre-market (09:03 ET)</td><td class="metric">$92.80</td><td class="red">-6.61%</td><td></td></tr>
+</tbody>
+</table>
+<p class="muted"><em>Source: public Yahoo Finance chart endpoint, collected 2026-12-23 06:04 PT.</em></p>
+<p><strong>GPU rental benchmarks (dated 12/23):</strong> Silicon Data neocloud H100 flat at $3.20/GPU-hr (0.0% 1W, +3.2% 4W); B200 $7.52 (-0.4%/+8.4%); B300 $8.65 (-4.5% 1W, decelerating from +18.2% 4W on 12/21 to +14.1% now). Polymarket&#x27;s Ornn H100 index fell again to $2.42 (-8.3% WoW, after -9.5% day-over-day yesterday) — the gap between the two benchmarks has now widened to ~$0.78, the widest this cycle, reinforcing that these are two non-confirming series rather than one consistent rental-price read. Full detail: <code>2026-12-23-silicon-data-rentals.md</code>, <code>2026-12-23-polymarket-compute-curve.md</code>.</p>
+<p><strong>OpenRouter (dated 12/23):</strong> Nebius&#x27;s 7-day average token volume remains down -21.0% week-over-week (essentially unchanged from -21.9% on 12/22) — a continuing trend, not a new signal. DeepSeek (+99.2% WoW) and CoreWeave (+101.6% WoW) continue to show the largest swings among tracked providers; these are OpenRouter-channel tokens only, not total platform demand. Full detail: <code>2026-12-23-openrouter-observation.md</code>.</p>
+<p><strong>OpenAI revenue status:</strong> No new disclosure since the WSJ&#x27;s November 30, 2026 figure (~$50B annualized run rate, reported December 3, roughly flat versus September and ~20% below OpenAI&#x27;s internal Q4 outlook). No corroborating or contradicting report found this cycle.</p>
+<p><strong>Ramp weekly API spending:</strong></p>
+<img alt="Ramp weekly API spending index through 2026-12-18" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTEyLTE4IiBkYXRhLW9wZW5haS1zaGFyZT0iMzguOCUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIERlYyAxOCwgMjAyNiwgdG90YWwgc3BlbmRpbmcgd2FzIDQ1Ni42IGluZGV4IHBvaW50cyBhbmQgT3BlbkFJIHNwZW5kaW5nIHdhcyAxNzcuMy48L2Rlc2M+CjxyZWN0IHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiByeD0iMTAiIGZpbGw9IiMxMzE4MjIiLz4KPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiI+Cjx0ZXh0IHg9IjI0IiB5PSIyOSIgZm9udC1zaXplPSIyMSIgZmlsbD0iI2U2ZTllZiI+UmFtcCB3ZWVrbHkgQVBJIHNwZW5kaW5nPC90ZXh0Pgo8dGV4dCB4PSIyNCIgeT0iNTEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkluZGV4LCB3ZWVrIGVuZGluZyBKYW4gOSwgMjAyNiB0b3RhbCA9IDEwMDwvdGV4dD4KPHRleHQgeD0iNzM2IiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+VGhyb3VnaCBEZWMgMTgsIDIwMjY8L3RleHQ+CjxsaW5lIHgxPSI1MyIgeDI9Ijc1IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KPHRleHQgeD0iODEiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5BbGwgcHJvdmlkZXJzPC90ZXh0Pgo8bGluZSB4MT0iMTY2IiB4Mj0iMTg4IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8dGV4dCB4PSIxOTQiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5PcGVuQUk8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI4Mi4wMCIgeTI9IjI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI0Mi4wMCIgeTI9IjI0Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyNDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjEwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMjAyLjAwIiB5Mj0iMjAyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjIwNi4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MjAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxNjIuMDAiIHkyPSIxNjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTY2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4zMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjEyMi4wMCIgeTI9IjEyMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIxMjYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjQwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iODIuMDAiIHkyPSI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSI4Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+NTAwPC90ZXh0Pgo8dGV4dCB4PSI1Mi4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5KYW4gOTwvdGV4dD4KPHRleHQgeD0iMjE1LjU5IiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkFwciAzPC90ZXh0Pgo8dGV4dCB4PSIzNzkuMTgiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SnVuIDI2PC90ZXh0Pgo8dGV4dCB4PSI1NTYuNDEiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+U2VwIDI1PC90ZXh0Pgo8dGV4dCB4PSI3MjAuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+RGVjIDE4PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjQyLjAwIEw2NS42MywyMzcuOTMgTDc5LjI3LDIzNC4zNyBMOTIuOTAsMjI3LjQ5IEwxMDYuNTMsMjIzLjQ3IEwxMjAuMTYsMjA3LjU4IEwxMzMuODAsMjA0LjI0IEwxNDcuNDMsMTg3LjIwIEwxNjEuMDYsMTgyLjczIEwxNzQuNjksMTgyLjgzIEwxODguMzMsMTkxLjY1IEwyMDEuOTYsMjAwLjc4IEwyMTUuNTksMTk4Ljk3IEwyMjkuMjIsMTk4LjQ4IEwyNDIuODYsMTk0LjYzIEwyNTYuNDksMTg3LjY0IEwyNzAuMTIsMTc5LjMyIEwyODMuNzYsMTc1Ljg5IEwyOTcuMzksMTYyLjMzIEwzMTEuMDIsMTYzLjI3IEwzMjQuNjUsMTcwLjI4IEwzMzguMjksMTcyLjM1IEwzNTEuOTIsMTY3LjE5IEwzNjUuNTUsMTczLjA4IEwzNzkuMTgsMTY3LjM0IEwzOTIuODIsMTcxLjA2IEw0MDYuNDUsMTQ2LjUzIEw0MjAuMDgsMTI5Ljg0IEw0MzMuNzEsMTIxLjY0IEw0NDcuMzUsMTA4LjcxIEw0NjAuOTgsMTE3LjA4IEw0NzQuNjEsMTE4Ljg1IEw0ODguMjQsMTIxLjk1IEw1MDEuODgsMTI2Ljg5IEw1MTUuNTEsMTI2LjI3IEw1MjkuMTQsMTMxLjAxIEw1NDIuNzgsMTA5Ljk3IEw1NTYuNDEsMTE1LjIxIEw1NzAuMDQsMTI0LjE2IEw1ODMuNjcsMTI0LjE1IEw1OTcuMzEsMTI2LjE1IEw2MTAuOTQsMTI0LjIwIEw2MjQuNTcsMTA1LjU2IEw2MzguMjAsMTAzLjQxIEw2NTEuODQsMTEyLjQzIEw2NjUuNDcsMTAwLjU0IEw2NzkuMTAsMTIzLjA2IEw2OTIuNzMsOTkuOTAgTDcwNi4zNyw5MS40MiBMNzIwLjAwLDk5LjM3IiBmaWxsPSJub25lIiBzdHJva2U9IiM3N2I2ZmYiIHN0cm9rZS13aWR0aD0iMi44Ii8+CjxjaXJjbGUgY3g9IjcyMCIgY3k9Ijk5LjM3IiByPSIzLjUiIGZpbGw9IiM3N2I2ZmYiLz4KPHRleHQgeD0iNzI3IiB5PSIxMDMuMzciIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNlNmU5ZWYiPjQ1Ni42PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjY0Ljc2IEw2NS42MywyNjIuODYgTDc5LjI3LDI2MS41NiBMOTIuOTAsMjU5LjAxIEwxMDYuNTMsMjU3Ljk5IEwxMjAuMTYsMjU4LjI4IEwxMzMuODAsMjU3LjMyIEwxNDcuNDMsMjU3Ljk1IEwxNjEuMDYsMjU4LjA1IEwxNzQuNjksMjU1LjI4IEwxODguMzMsMjU1LjI3IEwyMDEuOTYsMjU3Ljg0IEwyMTUuNTksMjU3LjQyIEwyMjkuMjIsMjU4LjIyIEwyNDIuODYsMjU3LjQwIEwyNTYuNDksMjU1Ljg3IEwyNzAuMTIsMjQ5LjY5IEwyODMuNzYsMjUwLjE1IEwyOTcuMzksMjQ2LjE5IEwzMTEuMDIsMjQ0LjcxIEwzMjQuNjUsMjQ2Ljg0IEwzMzguMjksMjQ4LjYwIEwzNTEuOTIsMjQ2LjUyIEwzNjUuNTUsMjQ1Ljg0IEwzNzkuMTgsMjQzLjMyIEwzOTIuODIsMjQ4Ljk1IEw0MDYuNDUsMjM5LjMxIEw0MjAuMDgsMjIzLjg0IEw0MzMuNzEsMjIxLjMwIEw0NDcuMzUsMjI1LjgyIEw0NjAuOTgsMjI4LjUzIEw0NzQuNjEsMjI4LjQ0IEw0ODguMjQsMjI5LjMwIEw1MDEuODgsMjMzLjE5IEw1MTUuNTEsMjMyLjY5IEw1MjkuMTQsMjIyLjM4IEw1NDIuNzgsMjA2LjYxIEw1NTYuNDEsMjA5Ljk3IEw1NzAuMDQsMjE2LjUwIEw1ODMuNjcsMjIwLjA4IEw1OTcuMzEsMjIyLjQ2IEw2MTAuOTQsMjIwLjgzIEw2MjQuNTcsMjEwLjAwIEw2MzguMjAsMjA1LjkyIEw2NTEuODQsMjIxLjM1IEw2NjUuNDcsMjEzLjYwIEw2NzkuMTAsMjI0Ljg1IEw2OTIuNzMsMjE4LjUzIEw3MDYuMzcsMjEyLjQwIEw3MjAuMDAsMjExLjA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZWUyYjUiIHN0cm9rZS13aWR0aD0iMi44IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iMjExLjA3IiByPSIzLjUiIGZpbGw9IiM1ZWUyYjUiLz4KPHRleHQgeD0iNzI3IiB5PSIyMTUuMDciIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNlNmU5ZWYiPjE3Ny4zPC90ZXh0Pgo8L2c+PC9zdmc+" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-12-18. Total tracked spending reached 456.6 index points (base week = 100); OpenAI accounted for 177.3 points, or 38.8% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<ul>
+<li><strong>P063</strong> (chip export-control package signed into law by 2027-03-31): 85% → <strong>60%</strong>. Trump&#x27;s public resistance reopens signature risk the lopsided Congressional margins had appeared to close off.</li>
+<li><strong>New P064</strong> (40%): SpaceX&#x27;s reported ~$250B 2027 NVIDIA chip purchase is substantiated by a company disclosure by 2027-06-30.</li>
+<li>No change to the core computational-abundance hypothesis or its 40/35/25 demand-regime weights — today&#x27;s items are regulatory-timeline and customer-concentration risk, not a change in measured compute demand.</li>
+</ul>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>Ongoing, no fixed deadline</td><td>Trump&#x27;s signature decision on the export-control bill</td><td>Signs, vetoes, pocket-vetoes, or negotiates a narrower bill</td></tr>
+<tr><td>~Dec 2026 (date TBD, typically ~10th)</td><td>TSMC November monthly revenue</td><td>Compare to October&#x27;s record NT$586.89B</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment unavailable; public/primary baseline completed. One AI-curated aggregator lead (HuggingNews) named Micron alongside Samsung/SK hynix in the 7-year memory-contract story; this was checked against primary Korean reporting and not corroborated, so Micron is omitted from this brief&#x27;s claim.</p>
+
+<footer>
+Generated from <code>2026-12-23-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
