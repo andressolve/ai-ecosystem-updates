@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 29, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 29, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-29 06:10 PT / 09:10 ET · Coverage: Public/primary baseline completed (quotes, news discovery, OpenRouter, Polymarket, Silicon Data, Ramp). IBKR wire enrichment not attempted — no venv/TWS available in this environment (consistent with prior sessions).</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>The Pentagon removed CXMT (China&#x27;s largest DRAM maker) from its Section 1260H military-companies list</strong>, via a Federal Register notice dated 12/28, tied to a due-process court ruling rather than a demand-side or policy reversal. Micron and SK Hynix fell on the news yesterday; this morning&#x27;s moves are modest (MU -0.90% premarket).</li>
+<li><strong>SK Hynix&#x27;s own newsroom confirmed it completed development and began mass production of HBM4E</strong> (8-High, 32GB stack, &gt;16Gbps/pin) — resolving as genuine a claim the 12/28 brief had flagged as unverified. SK Hynix reaches the next HBM generation first, ahead of Samsung, for a second consecutive cycle.</li>
+<li><strong>No change on the chip export-control bill</strong>: Trump&#x27;s 12/27 non-signature/non-veto stance (pointing to automatic enactment ~January 2, 2027, P063 88%) stands; no newer statement located.</li>
+<li>Quiet morning otherwise — Tier 1 premarket moves are small and mixed; SK Hynix (+2.03%) and Samsung (+1.34%) both closed Seoul higher today, a stabilization after yesterday&#x27;s CXMT-driven weakness.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Pentagon drops CXMT from its Section 1260H military-companies list on due-process grounds</h3>
+<p>The Department of Defense removed CXMT from its &quot;Chinese military companies&quot; list via a Federal Register notice dated December 28 (set for publication December 29). Reporting (Benzinga, TipRanks, BigGo Finance, Chip Dispatch) ties the removal to an August 18, 2026 ruling in CXMT&#x27;s pending lawsuit against DoD, in which CXMT argues its DRAM is built to ordinary JEDEC commercial specs rather than military-grade requirements. The removal is explicitly &quot;without prejudice&quot; — DoD can relist CXMT later if it follows proper procedure. Scope is narrow: this affects only defense-procurement/1260H supply-chain screening, not Commerce Department export controls — YMTC remains on the separate Commerce Entity List, unaffected. Micron and SK Hynix ADRs fell on the news yesterday (reported declines ranged roughly 1.8-5% across sources depending on timing); this morning&#x27;s MU premarket move (-0.90%) is modest relative to the initial reaction, and SK Hynix/Samsung both closed Seoul higher today. Read as a legal/procedural correction, not a signal the US is softening on Chinese commodity-DRAM competition — but it is a genuine, primary-sourced loosening of CXMT&#x27;s compliance burden that the market had not priced. No P015 change (already at its 95% ceiling).</p>
+</div>
+<div class="card card-bull">
+<h3><span class="tag tag-bull">bull</span> SK Hynix confirms it beat Samsung to HBM4E mass production</h3>
+<p>SK Hynix&#x27;s own newsroom (<a href="https://news.skhynix.com/en/mass-production-hbm4e/">news.skhynix.com</a>) confirmed on December 27 that it has completed development and begun mass production of HBM4E. The first-wave product is an 8-High stack built on 32Gb DRAM dies (32GB/stack), exceeding 16Gbps per pin, with a claimed 20% power-efficiency gain, built on the company&#x27;s 6th-generation 1c process with a 12nm base die and MR-MUF packaging. The company moved its schedule up from an original early-2027 target, reportedly in response to customer demand shifting toward the 8-layer variant; shipped units are for customer qualification only, with no disclosed shipment date or volume. SK Hynix separately began sampling 12-High (48GB) HBM4E in June 2026; that product&#x27;s mass-production timing remains undisclosed. This resolves, as genuine, a claim the 12/28 premarket brief&#x27;s Data Quality section had flagged as unable to be corroborated — it was real, not mischaracterized. Logged as Strong supporting evidence for the memory-moat sub-thesis: a second consecutive HBM generation where SK Hynix reaches volume production first.</p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>On or around 2027-01-02</td><td>Chip export-control bill&#x27;s automatic-enactment deadline</td><td>Becomes law unless a pocket veto is found to apply</td><td>P063, NVDA, TSM, AVGO, ASML, memory complex</td></tr>
+<tr><td>2027-01-03</td><td>New Democratic-majority Congress convenes</td><td>Veto-override arithmetic (largely moot given the non-veto path); possible Senate Banking Committee leadership change</td><td>P063, NVDA governance saga</td></tr>
+<tr><td>Early Jan 2027 (TSMC typically reports ~day 10)</td><td>TSMC December monthly revenue</td><td>December needs only ~$16.2-18.2B to land inside the $52.3-54.3B Q4 guide</td><td>TSM, core thesis</td></tr>
+<tr><td>2027-06-30</td><td>Resolution window for P064 (SpaceX $250B chip purchase)</td><td>Any SEC filing or on-the-record confirmation</td><td>NVDA</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td><code>NVDA</code> Nasdaq</td><td class="metric">$142.00</td><td class="green">+0.11% (premarket)</td><td></td></tr>
+<tr><td>Broadcom</td><td><code>AVGO</code> Nasdaq</td><td class="metric">$401.59</td><td class="red">-0.62% (premarket)</td><td></td></tr>
+<tr><td>TSMC ADR</td><td><code>TSM</code> NYSE</td><td class="metric">$346.99</td><td class="red">-0.30% (premarket)</td><td></td></tr>
+<tr><td>TSMC</td><td><code>2330.TW</code> Taiwan</td><td class="metric">2,140 TWD</td><td class="green">+0.94% (today&#x27;s Taipei close)</td><td></td></tr>
+<tr><td>Microsoft</td><td><code>MSFT</code> Nasdaq</td><td class="metric">$465.10</td><td class="green">+0.30% (premarket)</td><td></td></tr>
+<tr><td>Alphabet</td><td><code>GOOG</code> Nasdaq</td><td class="metric">$285.50</td><td class="red">-0.09% (premarket)</td><td></td></tr>
+<tr><td>Meta</td><td><code>META</code> Nasdaq</td><td class="metric">$728.00</td><td class="red">-0.15% (premarket)</td><td></td></tr>
+<tr><td>Amazon</td><td><code>AMZN</code> Nasdaq</td><td class="metric">$273.32</td><td class="red">-0.26% (premarket)</td><td></td></tr>
+<tr><td>SK Hynix</td><td><code>000660.KS</code> Seoul</td><td class="metric">1,157,000 KRW</td><td class="green">+2.03% (today&#x27;s Seoul close)</td><td>HBM4E mass-production confirmed (see above)</td></tr>
+<tr><td>Samsung Electronics</td><td><code>005930.KS</code> Seoul</td><td class="metric">181,100 KRW</td><td class="green">+1.34% (today&#x27;s Seoul close)</td><td></td></tr>
+<tr><td>ASML</td><td><code>ASML.AS</code> Amsterdam</td><td class="metric">1,300 EUR</td><td class="green">+0.17% (today&#x27;s live Amsterdam session)</td><td></td></tr>
+<tr><td>Micron</td><td><code>MU</code> Nasdaq</td><td class="metric">$739.57</td><td class="red">-0.90% (premarket)</td><td>CXMT Pentagon-list removal (see above)</td></tr>
+<tr><td>Arista Networks</td><td><code>ANET</code> NYSE</td><td class="metric">$235.00</td><td class="green">+0.13% (premarket)</td><td></td></tr>
+<tr><td>Palantir</td><td><code>PLTR</code> Nasdaq</td><td class="metric">$206.72</td><td class="red">-0.05% (premarket)</td><td></td></tr>
+<tr><td>CoreWeave</td><td><code>CRWV</code> Nasdaq</td><td class="metric">$58.30</td><td class="green">+0.89% (premarket)</td><td></td></tr>
+<tr><td>Nebius</td><td><code>NBIS</code> Nasdaq</td><td class="metric">$93.55</td><td class="red">-0.33% (premarket)</td><td></td></tr>
+</tbody>
+</table>
+<p class="muted"><em>Quote time 2026-12-29 09:02 ET (US premarket) / 15:30 KST (Seoul close) / 13:30 CST (Taipei close) / 14:47 CET (Amsterdam live).</em></p>
+<p><strong>GPU rental benchmarks (Silicon Data, published 12/28):</strong> Neocloud H100 $3.15/GPU-hr (-1.3% 1W, +3.6% 4W); B200 $7.37 (-2.6%/+2.2%); B300 $8.53 (-1.4%/+8.9%) — a fourth consecutive soft-but-stable reading across all three tiers. The forward curve remains backwardated: 6-month term rate $3.24 vs. 6-month implied forward $3.11, consistent with the market still pricing further H100 softening. 12- and 36-month forward points were not available on the published chart this session. <strong>Polymarket</strong> (observed 12/29): the Ornn H100 spot index reads $2.64 (-5.4% WoW), essentially flat versus yesterday&#x27;s $2.66. The open December-2026 contract (resolves 12/31) shows a strike ladder implying settlement very likely in the $2.60-$2.70 band (near-certain below $2.80); treat the exact probabilities as approximate given some internal inconsistency between the page&#x27;s FAQ text and its strike table. Full dated notes: <code>research/2026/2026-12-29-silicon-data-rentals.md</code>, <code>research/2026/2026-12-29-polymarket-compute-curve.md</code>.</p>
+<p><strong>OpenRouter (dated 12/28-29):</strong> Nebius&#x27;s 7-day average token volume fell further to 100.7B/day (-60.3% WoW), with the latest complete day (12/28) still at just 0.1B tokens — unchanged from the near-total stop reported yesterday. Together also remains sharply down WoW (-43.3%), while DeepSeek (+6.2%) and Fireworks (+30.4%) grew. These remain OpenRouter-channel tokens only, not total Nebius cloud demand or revenue. Full note: <code>research/2026/2026-12-29-openrouter-observation.md</code>.</p>
+<p><strong>OpenAI revenue status:</strong> No new disclosure since the WSJ&#x27;s November 30 figure (~$50B annualized run rate, reported December 3); multiple independent searches this session found no newer company disclosure, consistent with reporting that the run rate has held flat since late September.</p>
+<p><strong>Ramp weekly API spending:</strong></p>
+<img alt="Ramp weekly API spending index through 2026-12-18" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTEyLTE4IiBkYXRhLW9wZW5haS1zaGFyZT0iMzguOCUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIERlYyAxOCwgMjAyNiwgdG90YWwgc3BlbmRpbmcgd2FzIDQ1Ni42IGluZGV4IHBvaW50cyBhbmQgT3BlbkFJIHNwZW5kaW5nIHdhcyAxNzcuMy48L2Rlc2M+CjxyZWN0IHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiByeD0iMTAiIGZpbGw9IiMxMzE4MjIiLz4KPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiI+Cjx0ZXh0IHg9IjI0IiB5PSIyOSIgZm9udC1zaXplPSIyMSIgZmlsbD0iI2U2ZTllZiI+UmFtcCB3ZWVrbHkgQVBJIHNwZW5kaW5nPC90ZXh0Pgo8dGV4dCB4PSIyNCIgeT0iNTEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkluZGV4LCB3ZWVrIGVuZGluZyBKYW4gOSwgMjAyNiB0b3RhbCA9IDEwMDwvdGV4dD4KPHRleHQgeD0iNzM2IiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+VGhyb3VnaCBEZWMgMTgsIDIwMjY8L3RleHQ+CjxsaW5lIHgxPSI1MyIgeDI9Ijc1IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KPHRleHQgeD0iODEiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5BbGwgcHJvdmlkZXJzPC90ZXh0Pgo8bGluZSB4MT0iMTY2IiB4Mj0iMTg4IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8dGV4dCB4PSIxOTQiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5PcGVuQUk8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI4Mi4wMCIgeTI9IjI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI0Mi4wMCIgeTI9IjI0Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyNDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjEwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMjAyLjAwIiB5Mj0iMjAyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjIwNi4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MjAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxNjIuMDAiIHkyPSIxNjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTY2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4zMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjEyMi4wMCIgeTI9IjEyMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIxMjYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjQwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iODIuMDAiIHkyPSI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSI4Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+NTAwPC90ZXh0Pgo8dGV4dCB4PSI1Mi4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5KYW4gOTwvdGV4dD4KPHRleHQgeD0iMjE1LjU5IiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkFwciAzPC90ZXh0Pgo8dGV4dCB4PSIzNzkuMTgiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SnVuIDI2PC90ZXh0Pgo8dGV4dCB4PSI1NTYuNDEiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+U2VwIDI1PC90ZXh0Pgo8dGV4dCB4PSI3MjAuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+RGVjIDE4PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjQyLjAwIEw2NS42MywyMzcuOTMgTDc5LjI3LDIzNC4zNyBMOTIuOTAsMjI3LjQ5IEwxMDYuNTMsMjIzLjQ3IEwxMjAuMTYsMjA3LjU4IEwxMzMuODAsMjA0LjI0IEwxNDcuNDMsMTg3LjIwIEwxNjEuMDYsMTgyLjczIEwxNzQuNjksMTgyLjgzIEwxODguMzMsMTkxLjY1IEwyMDEuOTYsMjAwLjc4IEwyMTUuNTksMTk4Ljk3IEwyMjkuMjIsMTk4LjQ4IEwyNDIuODYsMTk0LjYzIEwyNTYuNDksMTg3LjY0IEwyNzAuMTIsMTc5LjMyIEwyODMuNzYsMTc1Ljg5IEwyOTcuMzksMTYyLjMzIEwzMTEuMDIsMTYzLjI3IEwzMjQuNjUsMTcwLjI4IEwzMzguMjksMTcyLjM1IEwzNTEuOTIsMTY3LjE5IEwzNjUuNTUsMTczLjA4IEwzNzkuMTgsMTY3LjM0IEwzOTIuODIsMTcxLjA2IEw0MDYuNDUsMTQ2LjUzIEw0MjAuMDgsMTI5Ljg0IEw0MzMuNzEsMTIxLjY0IEw0NDcuMzUsMTA4LjcxIEw0NjAuOTgsMTE3LjA4IEw0NzQuNjEsMTE4Ljg1IEw0ODguMjQsMTIxLjk1IEw1MDEuODgsMTI2Ljg5IEw1MTUuNTEsMTI2LjI3IEw1MjkuMTQsMTMxLjAxIEw1NDIuNzgsMTA5Ljk3IEw1NTYuNDEsMTE1LjIxIEw1NzAuMDQsMTI0LjE2IEw1ODMuNjcsMTI0LjE1IEw1OTcuMzEsMTI2LjE1IEw2MTAuOTQsMTI0LjIwIEw2MjQuNTcsMTA1LjU2IEw2MzguMjAsMTAzLjQxIEw2NTEuODQsMTEyLjQzIEw2NjUuNDcsMTAwLjU0IEw2NzkuMTAsMTIzLjA2IEw2OTIuNzMsOTkuOTAgTDcwNi4zNyw5MS40MiBMNzIwLjAwLDk5LjM3IiBmaWxsPSJub25lIiBzdHJva2U9IiM3N2I2ZmYiIHN0cm9rZS13aWR0aD0iMi44Ii8+CjxjaXJjbGUgY3g9IjcyMCIgY3k9Ijk5LjM3IiByPSIzLjUiIGZpbGw9IiM3N2I2ZmYiLz4KPHRleHQgeD0iNzI3IiB5PSIxMDMuMzciIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNlNmU5ZWYiPjQ1Ni42PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjY0Ljc2IEw2NS42MywyNjIuODYgTDc5LjI3LDI2MS41NiBMOTIuOTAsMjU5LjAxIEwxMDYuNTMsMjU3Ljk5IEwxMjAuMTYsMjU4LjI4IEwxMzMuODAsMjU3LjMyIEwxNDcuNDMsMjU3Ljk1IEwxNjEuMDYsMjU4LjA1IEwxNzQuNjksMjU1LjI4IEwxODguMzMsMjU1LjI3IEwyMDEuOTYsMjU3Ljg0IEwyMTUuNTksMjU3LjQyIEwyMjkuMjIsMjU4LjIyIEwyNDIuODYsMjU3LjQwIEwyNTYuNDksMjU1Ljg3IEwyNzAuMTIsMjQ5LjY5IEwyODMuNzYsMjUwLjE1IEwyOTcuMzksMjQ2LjE5IEwzMTEuMDIsMjQ0LjcxIEwzMjQuNjUsMjQ2Ljg0IEwzMzguMjksMjQ4LjYwIEwzNTEuOTIsMjQ2LjUyIEwzNjUuNTUsMjQ1Ljg0IEwzNzkuMTgsMjQzLjMyIEwzOTIuODIsMjQ4Ljk1IEw0MDYuNDUsMjM5LjMxIEw0MjAuMDgsMjIzLjg0IEw0MzMuNzEsMjIxLjMwIEw0NDcuMzUsMjI1LjgyIEw0NjAuOTgsMjI4LjUzIEw0NzQuNjEsMjI4LjQ0IEw0ODguMjQsMjI5LjMwIEw1MDEuODgsMjMzLjE5IEw1MTUuNTEsMjMyLjY5IEw1MjkuMTQsMjIyLjM4IEw1NDIuNzgsMjA2LjYxIEw1NTYuNDEsMjA5Ljk3IEw1NzAuMDQsMjE2LjUwIEw1ODMuNjcsMjIwLjA4IEw1OTcuMzEsMjIyLjQ2IEw2MTAuOTQsMjIwLjgzIEw2MjQuNTcsMjEwLjAwIEw2MzguMjAsMjA1LjkyIEw2NTEuODQsMjIxLjM1IEw2NjUuNDcsMjEzLjYwIEw2NzkuMTAsMjI0Ljg1IEw2OTIuNzMsMjE4LjUzIEw3MDYuMzcsMjEyLjQwIEw3MjAuMDAsMjExLjA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZWUyYjUiIHN0cm9rZS13aWR0aD0iMi44IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iMjExLjA3IiByPSIzLjUiIGZpbGw9IiM1ZWUyYjUiLz4KPHRleHQgeD0iNzI3IiB5PSIyMTUuMDciIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNlNmU5ZWYiPjE3Ny4zPC90ZXh0Pgo8L2c+PC9zdmc+" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-12-18. OpenAI accounted for 38.8% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<p>No thesis or prediction probability changes. CXMT&#x27;s 1260H delisting and SK Hynix&#x27;s HBM4E confirmation are both logged to <code>theses/computational-abundance.md</code> (memory-moat sub-thesis, two-sided) and to <code>watchlist/tier2/micron.md</code> / <code>watchlist/tier2/sk-hynix.md</code>, but neither moves P015 (already at its 95% ceiling) or any other open prediction. P063 holds at 88%; P064 holds at 40% (no new substantiation located this session for the SpaceX $250B figure).</p>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>On or around 2027-01-02</td><td>Chip export-control bill&#x27;s automatic-enactment deadline</td><td>Becomes law unless a pocket veto applies</td></tr>
+<tr><td>2027-01-03</td><td>New Democratic-majority Congress convenes</td><td>Veto-override arithmetic (largely moot given the non-veto path)</td></tr>
+<tr><td>Early Jan 2027</td><td>TSMC December monthly revenue</td><td>First read on whether Q4 is tracking its $52.3-54.3B guide</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment unavailable; public/primary baseline completed. Several verification searches this session (Anthropic Claude device-scanning &quot;spyware&quot; backlash headlines, Broadcom Hock Tan &quot;bad news for Nvidia&quot; framing, an &quot;OpenAI $44B revenue shortfall&quot; figure, a TSMC January-earnings-call price-hike framing, and CoreWeave bankruptcy-risk commentary from Steve Eisman) all traced back to stories from July, mid-December, or earlier — recirculated by today&#x27;s aggregators and HuggingNews with fresh timestamps, not genuinely new since the 12/28 cutoff. Omitted from Overnight Developments accordingly.</p>
+
+<footer>
+Generated from <code>2026-12-29-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
