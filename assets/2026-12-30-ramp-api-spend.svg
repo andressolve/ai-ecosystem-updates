@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="322" viewBox="0 0 760 322" role="img" aria-labelledby="title description" data-week-ending="2026-12-18" data-openai-share="38.8%">
+<title id="title">Ramp weekly API spending</title>
+<desc id="description">Weekly model-attributed API spending in Ramp&#x27;s connected accounts. Total spending for the week ending Jan 9, 2026 equals 100. In the week ending Dec 18, 2026, total spending was 456.6 index points and OpenAI spending was 177.3.</desc>
+<rect width="760" height="322" rx="10" fill="#131822"/>
+<g font-family="system-ui, sans-serif">
+<text x="24" y="29" font-size="21" fill="#e6e9ef">Ramp weekly API spending</text>
+<text x="24" y="51" font-size="12" fill="#aab3c2">Index, week ending Jan 9, 2026 total = 100</text>
+<text x="736" y="51" text-anchor="end" font-size="12" fill="#aab3c2">Through Dec 18, 2026</text>
+<line x1="53" x2="75" y1="70" y2="70" stroke="#77b6ff" stroke-width="3"/>
+<text x="81" y="74" font-size="12" fill="#e6e9ef">All providers</text>
+<line x1="166" x2="188" y1="70" y2="70" stroke="#5ee2b5" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="194" y="74" font-size="12" fill="#e6e9ef">OpenAI</text>
+<line x1="52" x2="720" y1="282.00" y2="282.00" stroke="#30394a"/>
+<text x="44" y="286.00" text-anchor="end" font-size="12" fill="#aab3c2">0</text>
+<line x1="52" x2="720" y1="242.00" y2="242.00" stroke="#30394a"/>
+<text x="44" y="246.00" text-anchor="end" font-size="12" fill="#aab3c2">100</text>
+<line x1="52" x2="720" y1="202.00" y2="202.00" stroke="#30394a"/>
+<text x="44" y="206.00" text-anchor="end" font-size="12" fill="#aab3c2">200</text>
+<line x1="52" x2="720" y1="162.00" y2="162.00" stroke="#30394a"/>
+<text x="44" y="166.00" text-anchor="end" font-size="12" fill="#aab3c2">300</text>
+<line x1="52" x2="720" y1="122.00" y2="122.00" stroke="#30394a"/>
+<text x="44" y="126.00" text-anchor="end" font-size="12" fill="#aab3c2">400</text>
+<line x1="52" x2="720" y1="82.00" y2="82.00" stroke="#30394a"/>
+<text x="44" y="86.00" text-anchor="end" font-size="12" fill="#aab3c2">500</text>
+<text x="52.00" y="305" text-anchor="middle" font-size="12" fill="#aab3c2">Jan 9</text>
+<text x="215.59" y="305" text-anchor="middle" font-size="12" fill="#aab3c2">Apr 3</text>
+<text x="379.18" y="305" text-anchor="middle" font-size="12" fill="#aab3c2">Jun 26</text>
+<text x="556.41" y="305" text-anchor="middle" font-size="12" fill="#aab3c2">Sep 25</text>
+<text x="720.00" y="305" text-anchor="middle" font-size="12" fill="#aab3c2">Dec 18</text>
+<path d="M52.00,242.00 L65.63,237.93 L79.27,234.37 L92.90,227.49 L106.53,223.47 L120.16,207.58 L133.80,204.24 L147.43,187.20 L161.06,182.73 L174.69,182.83 L188.33,191.65 L201.96,200.78 L215.59,198.97 L229.22,198.48 L242.86,194.63 L256.49,187.64 L270.12,179.32 L283.76,175.89 L297.39,162.33 L311.02,163.27 L324.65,170.28 L338.29,172.35 L351.92,167.19 L365.55,173.08 L379.18,167.34 L392.82,171.06 L406.45,146.53 L420.08,129.84 L433.71,121.64 L447.35,108.71 L460.98,117.08 L474.61,118.85 L488.24,121.95 L501.88,126.89 L515.51,126.27 L529.14,131.01 L542.78,109.97 L556.41,115.21 L570.04,124.16 L583.67,124.15 L597.31,126.15 L610.94,124.20 L624.57,105.56 L638.20,103.41 L651.84,112.43 L665.47,100.54 L679.10,123.06 L692.73,99.90 L706.37,91.42 L720.00,99.37" fill="none" stroke="#77b6ff" stroke-width="2.8"/>
+<circle cx="720" cy="99.37" r="3.5" fill="#77b6ff"/>
+<text x="727" y="103.37" font-size="12" fill="#e6e9ef">456.6</text>
+<path d="M52.00,264.76 L65.63,262.86 L79.27,261.56 L92.90,259.01 L106.53,257.99 L120.16,258.28 L133.80,257.32 L147.43,257.95 L161.06,258.05 L174.69,255.28 L188.33,255.27 L201.96,257.84 L215.59,257.42 L229.22,258.22 L242.86,257.40 L256.49,255.87 L270.12,249.69 L283.76,250.15 L297.39,246.19 L311.02,244.71 L324.65,246.84 L338.29,248.60 L351.92,246.52 L365.55,245.84 L379.18,243.32 L392.82,248.95 L406.45,239.31 L420.08,223.84 L433.71,221.30 L447.35,225.82 L460.98,228.53 L474.61,228.44 L488.24,229.30 L501.88,233.19 L515.51,232.69 L529.14,222.38 L542.78,206.61 L556.41,209.97 L570.04,216.50 L583.67,220.08 L597.31,222.46 L610.94,220.83 L624.57,210.00 L638.20,205.92 L651.84,221.35 L665.47,213.60 L679.10,224.85 L692.73,218.53 L706.37,212.40 L720.00,211.07" fill="none" stroke="#5ee2b5" stroke-width="2.8" stroke-dasharray="6 4"/>
+<circle cx="720" cy="211.07" r="3.5" fill="#5ee2b5"/>
+<text x="727" y="215.07" font-size="12" fill="#e6e9ef">177.3</text>
+</g></svg>

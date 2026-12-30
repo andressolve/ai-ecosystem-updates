@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ecosystem Premarket Brief — December 30, 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131822;
+    --panel-2: #1a2030;
+    --border: #2a3142;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --blue: #60a5fa;
+    --green: #34d399;
+    --yellow: #fbbf24;
+    --red: #f87171;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 32px 24px; }
+  header { padding-bottom: 18px; }
+  h1 { margin: 0 0 8px; font-size: 27px; font-weight: 650; letter-spacing: -0.2px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  /* sticky section nav */
+  .toc {
+    position: sticky; top: 0; z-index: 20;
+    margin: 0 0 22px; padding: 11px 0;
+    background: rgba(11,14,20,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px;
+  }
+  .toc a { color: var(--muted); white-space: nowrap; }
+  .toc a:hover { color: var(--blue); text-decoration: none; }
+  h2 { margin: 34px 0 14px; padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: 20px; scroll-margin-top: 56px; }
+  h3 { margin: 22px 0 8px; color: var(--blue); font-size: 16px; }
+  p { margin: 8px 0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  code { background: var(--panel-2); padding: 1px 5px; border-radius: 4px; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .banner {
+    background: #231b12;
+    border: 1px solid rgba(251,191,36,0.45);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .banner-label { color: var(--yellow); text-transform: uppercase; font-size: 12px; letter-spacing: 0.8px; font-weight: 700; margin-bottom: 6px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin: 14px 0;
+  }
+  .card h3 { margin-top: 0; }
+  .card-bull { border-left-color: var(--green); }
+  .card-bear { border-left-color: var(--red); }
+  .card-watch { border-left-color: var(--yellow); }
+  .card-neutral { border-left-color: var(--blue); }
+  .tag { display: inline-block; border-radius: 12px; padding: 2px 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 6px; }
+  .tag-bear { color: var(--red); background: rgba(248,113,113,0.13); border: 1px solid rgba(248,113,113,0.3); }
+  .tag-bull { color: var(--green); background: rgba(52,211,153,0.13); border: 1px solid rgba(52,211,153,0.3); }
+  .tag-watch { color: var(--yellow); background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.3); }
+  .tag-neutral { color: var(--blue); background: rgba(96,165,250,0.13); border: 1px solid rgba(96,165,250,0.3); }
+  /* probability-delta pills, e.g. 90% -> 95% */
+  .delta { display: inline-block; font-family: "SF Mono", "Fira Code", monospace; font-size: 0.88em; font-weight: 650; padding: 0 6px; border-radius: 5px; white-space: nowrap; }
+  .delta-up { color: var(--green); background: rgba(52,211,153,0.12); }
+  .delta-down { color: var(--red); background: rgba(248,113,113,0.12); }
+  .delta-flat { color: var(--muted); background: rgba(154,163,178,0.12); }
+  .metric { font-family: "SF Mono", "Fira Code", monospace; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .green { color: var(--green); font-weight: 650; }
+  .red { color: var(--red); font-weight: 650; }
+  .yellow { color: var(--yellow); font-weight: 650; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .container { padding: 22px 14px; }
+    table { display: block; overflow-x: auto; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>AI Ecosystem Premarket Brief — December 30, 2026</h1>
+  <div class="subtitle">Type: Premarket · As of: 2026-12-30 06:10 PT / 09:10 ET · Coverage: Public/primary baseline completed (quotes, news discovery, OpenRouter, Polymarket, Silicon Data, Ramp). IBKR wire enrichment not attempted — no venv/TWS available in this environment (consistent with prior sessions).</div>
+</header>
+<nav class="toc"><a href="#bottom-line">Bottom Line</a><a href="#overnight-developments">Overnight Developments</a><a href="#todays-setup">Today&#x27;s Setup</a><a href="#current-market-state">Current Market State</a><a href="#thesis-prediction-deltas">Thesis / Prediction Deltas</a><a href="#next-seven-days">Next Seven Days</a><a href="#data-quality">Data Quality</a></nav>
+<h2 id="bottom-line">Bottom Line</h2>
+<ul>
+<li><strong>Broadcom — not NVIDIA — is confirmed as the lender behind Oracle&#x27;s up-to-$15.7B loan to buy OpenAI&#x27;s own Jalapeño inference chips</strong>, per Reuters (via The Information) cross-referencing Oracle&#x27;s and Broadcom&#x27;s own filings. A new, concrete instance of the circular-financing axis: Broadcom co-designed Jalapeño, is now financing Oracle&#x27;s purchase of it, and Oracle may in turn lease the chips back to OpenAI.</li>
+<li><strong>Google disclosed a Christmas-week intrusion that copied source code for two Gemini models</strong> (Gemini 4 Hydrogen and Gemini 4 Carbon) from a cloud testing environment via a compromised employee credential. No evidence yet of stolen model weights, customer data access, or insider involvement; the FBI is reportedly investigating.</li>
+<li><strong>SK Hynix filed a new, separate ~$6.94B (€6.53B) order for ASML DUV lithography tools</strong> (delivery through 2028, per a December 30 Form 6-K) — distinct from March&#x27;s ~$7.97B EUV order. A fresh, primary-sourced capacity-commitment data point on the memory-moat/physical-layer axis.</li>
+<li>No change on the chip export-control bill: still on track for automatic enactment on or around January 2, 2027 (P063 holds at 88%).</li>
+<li>Quiet elsewhere: Tier 1 premarket moves are small (NVDA +0.82%, AVGO +1.24%, TSM ADR +2.24%); SK Hynix and Samsung both closed Seoul lower today (-2.85%/-2.76%) on no clearly identified new catalyst — treated as noise, not logged against any thesis.</li>
+</ul>
+<h2 id="overnight-developments">Overnight Developments</h2>
+<div class="card card-bear">
+<h3><span class="tag tag-bear">bear</span> Broadcom revealed as the $15.7B lender financing Oracle&#x27;s purchase of OpenAI&#x27;s own chips</h3>
+<p>Reuters (via The Information, December 29) reports Oracle has arranged a credit facility of up to $15.7B from Broadcom to fund purchases of OpenAI&#x27;s Jalapeño inference chip. Neither company named the counterparty in its own disclosure — Oracle&#x27;s quarterly filing disclosed the facility without naming the lender; Broadcom&#x27;s annual report separately disclosed a loan of the same size tied to &quot;a customer&#x27;s AI rack purchases,&quot; also without naming the counterparty — but the matching size and timing let reporters identify Broadcom as the lender. Terms: a fixed 5.5% annual rate, with draws available through March 29, 2029. Under the structure, Oracle could own the chips outright and lease them to OpenAI, and total chip purchases could ultimately exceed the loan amount. OpenAI and Broadcom unveiled Jalapeño, OpenAI&#x27;s first custom inference chip, in June 2026; OpenAI has separately committed to buy roughly $300B of Oracle compute capacity over about five years. This is the sharpest circular-financing structure logged on this specific triangle to date — the chip&#x27;s co-designer financing the chip&#x27;s buyer, who leases it to the chip&#x27;s end-customer and co-designer — though it is additive to, not a repeat of, the Broadcom/Anthropic SPV structure and the NVIDIA/Nscale and NVIDIA/Amazon-payment-terms items already tracked under sub-thesis #5 (informal, financing fragility/circular financing). Oracle&#x27;s total debt was reported at roughly $134.9B as of November 30. No prediction probability changes; logged to <code>theses/computational-abundance.md</code> Disconfirming Evidence Tracker. <a href="https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24">Reuters via MarketScreener</a> · <a href="https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/">StockAnalysis</a></p>
+</div>
+<div class="card card-watch">
+<h3><span class="tag tag-watch">watch</span> Google discloses Christmas-week theft of Gemini model source code; FBI reportedly investigating</h3>
+<p>Google disclosed on December 29 that an intruder copied source code for two Gemini models — reported as &quot;Gemini 4 Hydrogen&quot; and &quot;Gemini 4 Carbon&quot; — after gaining access to a separate cloud testing environment via a compromised employee credential. Reporting on the exact intrusion dates varies (Decrypt/Ynet, citing the Financial Times, say December 24-25; Reuters says &quot;Thursday and Friday&quot;). Google says it has found no evidence of model tampering, insider involvement, or access to customer, user, or training data, and has not said whether model weights (as opposed to serving/code artifacts) were also taken — the Financial Times reports that recreating either model from the stolen code alone would be &quot;hard.&quot; The Financial Times reports the FBI is investigating and that Google referred the breach to law enforcement; the FBI has not confirmed its involvement on the record. This is the first disclosed code-theft incident of this scale at a frontier AI lab this cycle — a genuine new entry on the AI-security/moat-erosion axis, two-sided: it is a real competitive/IP risk for Google, but the disclosed scope (code, not confirmed weights; no customer data) is narrower than a worst-case scenario. No prediction probability changes. <a href="https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960">NBC News</a> · <a href="https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model">Decrypt</a></p>
+</div>
+<div class="card card-bull">
+<h3><span class="tag tag-bull">bull</span> SK Hynix files new, separate ~$6.94B ASML DUV lithography order</h3>
+<p>SK Hynix disclosed in a Form 6-K dated December 30 a new order for roughly €6.53B (~$6.94B, ~9.3 trillion won) of ASML deep ultraviolet (DUV) lithography equipment, with deliveries running through the end of 2028. This is explicitly DUV tooling — the workhorse immersion lithography used across conventional DRAM production — and is a separate commitment from the ~11.95 trillion won (~$7.97B) EUV order SK Hynix disclosed in March 2026; combined, SK Hynix&#x27;s 2026 ASML lithography commitments now total roughly 21 trillion won. The filing does not specify tool count, model, or whether the order is immersion or dry DUV. At 5.3% of SK Hynix&#x27;s total assets as of year-end 2025, this is a material, primary-sourced capacity commitment — Strong supporting evidence for the memory-undersupply/physical-layer buildout axis (P015, already at its 95% ceiling, gets a reinforcing entry with no room to move further). <a href="https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools">Seoul Economic Daily</a> · <a href="https://stockanalysis.com/news/sk-hynix-asml-duv-scanner-order/">StockAnalysis</a></p>
+</div>
+<h2 id="todays-setup">Today&#x27;s Setup</h2>
+<table>
+<thead><tr><th>Time</th><th>Catalyst</th><th>What would matter</th><th>Thesis / company</th></tr></thead>
+<tbody>
+<tr><td>On or around 2027-01-02</td><td>Chip export-control bill&#x27;s automatic-enactment deadline</td><td>Becomes law unless a pocket veto is found to apply</td><td>P063, NVDA, TSM, AVGO, ASML, memory complex</td></tr>
+<tr><td>2027-01-03</td><td>New Democratic-majority Congress convenes</td><td>Veto-override arithmetic (largely moot given the non-veto path); possible Senate Banking Committee leadership change</td><td>P063, NVDA governance saga</td></tr>
+<tr><td>Early Jan 2027 (TSMC typically reports ~day 10)</td><td>TSMC December monthly revenue</td><td>December needs only ~$16.2-18.2B to land inside the $52.3-54.3B Q4 guide</td><td>TSM, core thesis</td></tr>
+<tr><td>2027-06-30</td><td>Resolution window for P064 (SpaceX $250B chip purchase)</td><td>Any SEC filing or on-the-record confirmation</td><td>NVDA</td></tr>
+</tbody>
+</table>
+<h2 id="current-market-state">Current Market State</h2>
+<table>
+<thead><tr><th>Company</th><th>Listing / session</th><th>Current</th><th>Session move</th><th>New information</th></tr></thead>
+<tbody>
+<tr><td>NVIDIA</td><td><code>NVDA</code> Nasdaq</td><td class="metric">$141.26</td><td class="green">+0.82% (premarket)</td><td></td></tr>
+<tr><td>Broadcom</td><td><code>AVGO</code> Nasdaq</td><td class="metric">$402.91</td><td class="green">+1.24% (premarket)</td><td>Confirmed lender on Oracle&#x27;s $15.7B Jalapeño facility (see above)</td></tr>
+<tr><td>TSMC ADR</td><td><code>TSM</code> NYSE</td><td class="metric">$350.27</td><td class="green">+2.24% (premarket)</td><td></td></tr>
+<tr><td>TSMC</td><td><code>2330.TW</code> Taiwan</td><td class="metric">2,175 TWD</td><td class="green">+1.64% (today&#x27;s Taipei close)</td><td></td></tr>
+<tr><td>Microsoft</td><td><code>MSFT</code> Nasdaq</td><td class="metric">$462.40</td><td class="green">+0.12% (premarket)</td><td></td></tr>
+<tr><td>Alphabet</td><td><code>GOOG</code> Nasdaq</td><td class="metric">$282.20</td><td class="green">+0.16% (premarket)</td><td>Disclosed Gemini code-theft incident (see above)</td></tr>
+<tr><td>Meta</td><td><code>META</code> Nasdaq</td><td class="metric">$720.49</td><td class="red">-0.22% (premarket)</td><td></td></tr>
+<tr><td>Amazon</td><td><code>AMZN</code> Nasdaq</td><td class="metric">$274.93</td><td class="green">+0.34% (premarket)</td><td></td></tr>
+<tr><td>SK Hynix</td><td><code>000660.KS</code> Seoul</td><td class="metric">1,124,000 KRW</td><td class="red">-2.85% (today&#x27;s Seoul close)</td><td>New $6.94B ASML DUV order (see above)</td></tr>
+<tr><td>Samsung Electronics</td><td><code>005930.KS</code> Seoul</td><td class="metric">176,100 KRW</td><td class="red">-2.76% (today&#x27;s Seoul close)</td><td></td></tr>
+<tr><td>ASML</td><td><code>ASML.AS</code> Amsterdam</td><td class="metric">1,305 EUR</td><td class="green">+0.60% (today&#x27;s live Amsterdam session)</td><td></td></tr>
+<tr><td>Micron</td><td><code>MU</code> Nasdaq</td><td class="metric">$719.05</td><td class="green">+0.94% (premarket)</td><td></td></tr>
+<tr><td>Arista Networks</td><td><code>ANET</code> NYSE</td><td class="metric">$234.61</td><td class="green">+0.81% (premarket)</td><td></td></tr>
+<tr><td>Palantir</td><td><code>PLTR</code> Nasdaq</td><td class="metric">$210.31</td><td class="green">+0.85% (premarket)</td><td></td></tr>
+<tr><td>CoreWeave</td><td><code>CRWV</code> Nasdaq</td><td class="metric">$57.44</td><td class="green">+1.74% (premarket)</td><td></td></tr>
+<tr><td>Nebius</td><td><code>NBIS</code> Nasdaq</td><td class="metric">$92.53</td><td class="green">+1.56% (premarket)</td><td></td></tr>
+</tbody>
+</table>
+<p class="muted"><em>Quote time 2026-12-30 09:00 EST (US premarket) / 15:30 KST (Seoul close) / 13:30 CST (Taipei close) / 14:45 CET (Amsterdam live).</em></p>
+<p><strong>GPU rental benchmarks (Silicon Data, as of 12/29):</strong> Neocloud H100 $3.16/GPU-hr (-1.3% 1W, +1.9% 4W); B200 $7.37 (-2.0%/-1.5%); B300 $8.53 (-1.4%/-0.4%) — essentially flat across all three tiers, a fifth consecutive soft-but-stable reading. The published H100 forward curve shows term rate vs. implied forward of 3.16/3.16 at 0-month, 3.08/3.17 at 1-month, and 3.23/3.09 at 6-month — still mildly backwardated (market pricing further softening), though less steep than prior sessions; 12- and 36-month points and the B200/A100 curves were not available this session. <strong>Polymarket</strong> (observed 12/30): the Ornn H100 spot index jumped to $2.64→$2.88 (+11.6% WoW) — a sharp reversal after three straight weeks of decline logged through 12/29. The open December-2026 contract (resolves 12/31) now prices settlement very likely in the $2.70-$2.80 band (99.2% chance above $2.70, only 1.4% chance above $2.80), consistent with the spot move; no B200/B300 December contracts could be confirmed loading on the page this session (likely a rendering/access limitation, not necessarily delisted). Full dated notes to be filed at <code>research/2026/2026-12-30-silicon-data-rentals.md</code> and <code>research/2026/2026-12-30-polymarket-compute-curve.md</code>.</p>
+<p><strong>OpenRouter (dated 12/29-30):</strong> Nebius&#x27;s 7-day average token volume fell further to 68.8B/day (-72.0% WoW), deepening from the -60.3% WoW reading logged 12/29; the latest complete day (12/29) remained at just 0.1B tokens — a third straight day at near-total stop. Together also fell sharply (-36.9% WoW); DeepSeek reversed to -30.6% WoW after growing the prior session, while Fireworks (+22.6% WoW) and CoreWeave (flat, -0.2%) held up. These remain OpenRouter-channel tokens only, not total Nebius cloud demand or revenue.</p>
+<p><strong>OpenAI revenue status:</strong> No new disclosure since the WSJ&#x27;s November 30 figure (~$50B annualized run rate, reported December 3); this session&#x27;s searches found no newer company disclosure.</p>
+<p><strong>Ramp weekly API spending:</strong></p>
+<img alt="Ramp weekly API spending index through 2026-12-18" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiB2aWV3Qm94PSIwIDAgNzYwIDMyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2NyaXB0aW9uIiBkYXRhLXdlZWstZW5kaW5nPSIyMDI2LTEyLTE4IiBkYXRhLW9wZW5haS1zaGFyZT0iMzguOCUiPgo8dGl0bGUgaWQ9InRpdGxlIj5SYW1wIHdlZWtseSBBUEkgc3BlbmRpbmc8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzY3JpcHRpb24iPldlZWtseSBtb2RlbC1hdHRyaWJ1dGVkIEFQSSBzcGVuZGluZyBpbiBSYW1wJiN4Mjc7cyBjb25uZWN0ZWQgYWNjb3VudHMuIFRvdGFsIHNwZW5kaW5nIGZvciB0aGUgd2VlayBlbmRpbmcgSmFuIDksIDIwMjYgZXF1YWxzIDEwMC4gSW4gdGhlIHdlZWsgZW5kaW5nIERlYyAxOCwgMjAyNiwgdG90YWwgc3BlbmRpbmcgd2FzIDQ1Ni42IGluZGV4IHBvaW50cyBhbmQgT3BlbkFJIHNwZW5kaW5nIHdhcyAxNzcuMy48L2Rlc2M+CjxyZWN0IHdpZHRoPSI3NjAiIGhlaWdodD0iMzIyIiByeD0iMTAiIGZpbGw9IiMxMzE4MjIiLz4KPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiI+Cjx0ZXh0IHg9IjI0IiB5PSIyOSIgZm9udC1zaXplPSIyMSIgZmlsbD0iI2U2ZTllZiI+UmFtcCB3ZWVrbHkgQVBJIHNwZW5kaW5nPC90ZXh0Pgo8dGV4dCB4PSIyNCIgeT0iNTEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkluZGV4LCB3ZWVrIGVuZGluZyBKYW4gOSwgMjAyNiB0b3RhbCA9IDEwMDwvdGV4dD4KPHRleHQgeD0iNzM2IiB5PSI1MSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+VGhyb3VnaCBEZWMgMTgsIDIwMjY8L3RleHQ+CjxsaW5lIHgxPSI1MyIgeDI9Ijc1IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNzdiNmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KPHRleHQgeD0iODEiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5BbGwgcHJvdmlkZXJzPC90ZXh0Pgo8bGluZSB4MT0iMTY2IiB4Mj0iMTg4IiB5MT0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNWVlMmI1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgo8dGV4dCB4PSIxOTQiIHk9Ijc0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZTZlOWVmIj5PcGVuQUk8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI4Mi4wMCIgeTI9IjI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyODYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjI0Mi4wMCIgeTI9IjI0Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIyNDYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjEwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iMjAyLjAwIiB5Mj0iMjAyLjAwIiBzdHJva2U9IiMzMDM5NGEiLz4KPHRleHQgeD0iNDQiIHk9IjIwNi4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+MjAwPC90ZXh0Pgo8bGluZSB4MT0iNTIiIHgyPSI3MjAiIHkxPSIxNjIuMDAiIHkyPSIxNjIuMDAiIHN0cm9rZT0iIzMwMzk0YSIvPgo8dGV4dCB4PSI0NCIgeT0iMTY2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj4zMDA8L3RleHQ+CjxsaW5lIHgxPSI1MiIgeDI9IjcyMCIgeTE9IjEyMi4wMCIgeTI9IjEyMi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSIxMjYuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPjQwMDwvdGV4dD4KPGxpbmUgeDE9IjUyIiB4Mj0iNzIwIiB5MT0iODIuMDAiIHkyPSI4Mi4wMCIgc3Ryb2tlPSIjMzAzOTRhIi8+Cjx0ZXh0IHg9IjQ0IiB5PSI4Ni4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+NTAwPC90ZXh0Pgo8dGV4dCB4PSI1Mi4wMCIgeT0iMzA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYWFiM2MyIj5KYW4gOTwvdGV4dD4KPHRleHQgeD0iMjE1LjU5IiB5PSIzMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNhYWIzYzIiPkFwciAzPC90ZXh0Pgo8dGV4dCB4PSIzNzkuMTgiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+SnVuIDI2PC90ZXh0Pgo8dGV4dCB4PSI1NTYuNDEiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+U2VwIDI1PC90ZXh0Pgo8dGV4dCB4PSI3MjAuMDAiIHk9IjMwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2FhYjNjMiI+RGVjIDE4PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjQyLjAwIEw2NS42MywyMzcuOTMgTDc5LjI3LDIzNC4zNyBMOTIuOTAsMjI3LjQ5IEwxMDYuNTMsMjIzLjQ3IEwxMjAuMTYsMjA3LjU4IEwxMzMuODAsMjA0LjI0IEwxNDcuNDMsMTg3LjIwIEwxNjEuMDYsMTgyLjczIEwxNzQuNjksMTgyLjgzIEwxODguMzMsMTkxLjY1IEwyMDEuOTYsMjAwLjc4IEwyMTUuNTksMTk4Ljk3IEwyMjkuMjIsMTk4LjQ4IEwyNDIuODYsMTk0LjYzIEwyNTYuNDksMTg3LjY0IEwyNzAuMTIsMTc5LjMyIEwyODMuNzYsMTc1Ljg5IEwyOTcuMzksMTYyLjMzIEwzMTEuMDIsMTYzLjI3IEwzMjQuNjUsMTcwLjI4IEwzMzguMjksMTcyLjM1IEwzNTEuOTIsMTY3LjE5IEwzNjUuNTUsMTczLjA4IEwzNzkuMTgsMTY3LjM0IEwzOTIuODIsMTcxLjA2IEw0MDYuNDUsMTQ2LjUzIEw0MjAuMDgsMTI5Ljg0IEw0MzMuNzEsMTIxLjY0IEw0NDcuMzUsMTA4LjcxIEw0NjAuOTgsMTE3LjA4IEw0NzQuNjEsMTE4Ljg1IEw0ODguMjQsMTIxLjk1IEw1MDEuODgsMTI2Ljg5IEw1MTUuNTEsMTI2LjI3IEw1MjkuMTQsMTMxLjAxIEw1NDIuNzgsMTA5Ljk3IEw1NTYuNDEsMTE1LjIxIEw1NzAuMDQsMTI0LjE2IEw1ODMuNjcsMTI0LjE1IEw1OTcuMzEsMTI2LjE1IEw2MTAuOTQsMTI0LjIwIEw2MjQuNTcsMTA1LjU2IEw2MzguMjAsMTAzLjQxIEw2NTEuODQsMTEyLjQzIEw2NjUuNDcsMTAwLjU0IEw2NzkuMTAsMTIzLjA2IEw2OTIuNzMsOTkuOTAgTDcwNi4zNyw5MS40MiBMNzIwLjAwLDk5LjM3IiBmaWxsPSJub25lIiBzdHJva2U9IiM3N2I2ZmYiIHN0cm9rZS13aWR0aD0iMi44Ii8+CjxjaXJjbGUgY3g9IjcyMCIgY3k9Ijk5LjM3IiByPSIzLjUiIGZpbGw9IiM3N2I2ZmYiLz4KPHRleHQgeD0iNzI3IiB5PSIxMDMuMzciIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNlNmU5ZWYiPjQ1Ni42PC90ZXh0Pgo8cGF0aCBkPSJNNTIuMDAsMjY0Ljc2IEw2NS42MywyNjIuODYgTDc5LjI3LDI2MS41NiBMOTIuOTAsMjU5LjAxIEwxMDYuNTMsMjU3Ljk5IEwxMjAuMTYsMjU4LjI4IEwxMzMuODAsMjU3LjMyIEwxNDcuNDMsMjU3Ljk1IEwxNjEuMDYsMjU4LjA1IEwxNzQuNjksMjU1LjI4IEwxODguMzMsMjU1LjI3IEwyMDEuOTYsMjU3Ljg0IEwyMTUuNTksMjU3LjQyIEwyMjkuMjIsMjU4LjIyIEwyNDIuODYsMjU3LjQwIEwyNTYuNDksMjU1Ljg3IEwyNzAuMTIsMjQ5LjY5IEwyODMuNzYsMjUwLjE1IEwyOTcuMzksMjQ2LjE5IEwzMTEuMDIsMjQ0LjcxIEwzMjQuNjUsMjQ2Ljg0IEwzMzguMjksMjQ4LjYwIEwzNTEuOTIsMjQ2LjUyIEwzNjUuNTUsMjQ1Ljg0IEwzNzkuMTgsMjQzLjMyIEwzOTIuODIsMjQ4Ljk1IEw0MDYuNDUsMjM5LjMxIEw0MjAuMDgsMjIzLjg0IEw0MzMuNzEsMjIxLjMwIEw0NDcuMzUsMjI1LjgyIEw0NjAuOTgsMjI4LjUzIEw0NzQuNjEsMjI4LjQ0IEw0ODguMjQsMjI5LjMwIEw1MDEuODgsMjMzLjE5IEw1MTUuNTEsMjMyLjY5IEw1MjkuMTQsMjIyLjM4IEw1NDIuNzgsMjA2LjYxIEw1NTYuNDEsMjA5Ljk3IEw1NzAuMDQsMjE2LjUwIEw1ODMuNjcsMjIwLjA4IEw1OTcuMzEsMjIyLjQ2IEw2MTAuOTQsMjIwLjgzIEw2MjQuNTcsMjEwLjAwIEw2MzguMjAsMjA1LjkyIEw2NTEuODQsMjIxLjM1IEw2NjUuNDcsMjEzLjYwIEw2NzkuMTAsMjI0Ljg1IEw2OTIuNzMsMjE4LjUzIEw3MDYuMzcsMjEyLjQwIEw3MjAuMDAsMjExLjA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZWUyYjUiIHN0cm9rZS13aWR0aD0iMi44IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iMjExLjA3IiByPSIzLjUiIGZpbGw9IiM1ZWUyYjUiLz4KPHRleHQgeD0iNzI3IiB5PSIyMTUuMDciIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNlNmU5ZWYiPjE3Ny4zPC90ZXh0Pgo8L2c+PC9zdmc+" style="display:block;max-width:100%;height:auto;margin:12px 0">
+<p>Week ending 2026-12-18. OpenAI accounted for 38.8% of tracked spend. <a href="https://ramp.com/data/ai-index?detail=maker&amp;metric=token-spend&amp;mode=volume">Ramp AI Index</a></p>
+<h2 id="thesis-prediction-deltas">Thesis / Prediction Deltas</h2>
+<p>No prediction probability changes. P063 holds at 88% (pending automatic enactment ~1/2/2027, no new statement located); P064 holds at 40% (no new substantiation for the SpaceX $250B figure). Three new evidence entries logged to <code>theses/computational-abundance.md</code> (Disconfirming Evidence Tracker, sub-thesis #5 informal: the Oracle/Broadcom Jalapeño financing; a new watch item on the AI-security/moat axis: Google&#x27;s Gemini code-theft disclosure) and to the Supporting Evidence Tracker (SK Hynix&#x27;s new DUV order, memory-moat/physical-layer axis). No change to the 40/35/25 demand-regime weights.</p>
+<h2 id="next-seven-days">Next Seven Days</h2>
+<table>
+<thead><tr><th>Date / time</th><th>Catalyst</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>On or around 2027-01-02</td><td>Chip export-control bill&#x27;s automatic-enactment deadline</td><td>Becomes law unless a pocket veto applies</td></tr>
+<tr><td>2027-01-03</td><td>New Democratic-majority Congress convenes</td><td>Veto-override arithmetic (largely moot given the non-veto path)</td></tr>
+<tr><td>Early Jan 2027</td><td>TSMC December monthly revenue</td><td>First read on whether Q4 is tracking its $52.3-54.3B guide</td></tr>
+</tbody>
+</table>
+<h2 id="data-quality">Data Quality</h2>
+<p>IBKR wire enrichment unavailable; public/primary baseline completed. Several leads this session traced back to recycled or weakly-sourced framing and were excluded accordingly: a &quot;Samsung worst quarter in 26 years&quot; narrative (today&#x27;s actual Seoul close for Samsung/SK Hynix was a modest -2.76%/-2.85%, inconsistent with a dramatic new selloff — appears to be backward-looking quarter-end commentary, not a new catalyst); an ABC News &quot;classified hearing&quot; piece that is follow-up commentary on Jensen Huang&#x27;s already-logged December 10 closed-door House Intelligence session, not a new hearing; and a HuggingNews item on Megaspeed shipping &quot;$780M&quot; of Blackwell chips despite a no-sell list, which appears to recycle the New York Times&#x27; late-November investigation (reported there at ~$787-800M) rather than report new shipments. A reported TSMC 2027 price-hike &quot;finalization&quot; (Economic Daily News, 12/28, secondhand via Taiwanese trade press) was not included as a standalone item — it confirms, rather than adds to, the 5-10% advanced-node increase first reported in July 2026, and is not yet confirmed by TSMC itself.</p>
+
+<footer>
+Generated from <code>2026-12-30-update.md</code> by <code>scripts/build_report.py</code>.
+</footer>
+
+</div>
+</body>
+</html>
